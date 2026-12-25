@@ -1,0 +1,129 @@
+{
+  "instit": [
+    [
+      "ANC-AD · Agència Nacional de Ciberseguretat d’Andorra",
+      "https://www.anc.ad/"
+    ],
+    [
+      "CCN-CERT",
+      "https://www.ccn-cert.cni.es/"
+    ]
+  ],
+  "france": [
+    {
+      "id": "FR-CERT",
+      "desc": "frCyber",
+      "note": "frNote",
+      "links": [
+        [
+          "fr",
+          "ANSSI · Agence nationale de la sécurité des systèmes d’information",
+          "https://cyber.gouv.fr/"
+        ],
+        [
+          "fr",
+          "CERT-FR · Centre gouvernemental de veille, d’alerte et de réponse aux attaques informatiques",
+          "https://cert.cyber.gouv.fr/"
+        ]
+      ],
+      "bulletins": [
+        [
+          "fr",
+          "Alertes de sécurité",
+          "https://cert.cyber.gouv.fr/alerte/"
+        ],
+        [
+          "fr",
+          "Avis de sécurité",
+          "https://cert.cyber.gouv.fr/avis/"
+        ]
+      ]
+    },
+    {
+      "id": "FR-DGSE",
+      "desc": "frDgse",
+      "links": [
+        [
+          "fr",
+          "DGSE · Direction générale de la sécurité extérieure",
+          "https://www.dgse.gouv.fr/fr"
+        ]
+      ]
+    }
+  ],
+  "canada": [
+    {
+      "id": "CA-CYBER",
+      "desc": "caCyber",
+      "links": [
+        [
+          "en",
+          "Canadian Centre for Cyber Security",
+          "https://www.cyber.gc.ca/en"
+        ],
+        [
+          "fr",
+          "Centre canadien pour la cybersécurité",
+          "https://www.cyber.gc.ca/fr"
+        ]
+      ],
+      "bulletins": [
+        [
+          "en",
+          "Alerts and advisories",
+          "https://www.cyber.gc.ca/en/alerts-advisories"
+        ],
+        [
+          "fr",
+          "Alertes et avis",
+          "https://www.cyber.gc.ca/fr/alertes-avis"
+        ]
+      ],
+      "note": "caNote"
+    },
+    {
+      "id": "CA-DSG",
+      "desc": "caDsg",
+      "links": [
+        [
+          "en",
+          "Digital Services Group (DSG)",
+          "https://www.canada.ca/en/department-national-defence/corporate/organizational-structure/digital-services-group-dsg.html"
+        ],
+        [
+          "fr",
+          "Groupe des services numériques (GSN)",
+          "https://www.canada.ca/fr/ministere-defense-nationale/organisation/structure-organisationnelle/groupe-services-numeriques-gsn.html"
+        ]
+      ]
+    }
+  ],
+  "tech": [
+    [
+      "Red Hat Security Data",
+      "https://access.redhat.com/security/data"
+    ],
+    [
+      "CVE Program",
+      "https://www.cve.org/"
+    ],
+    [
+      "CERT-EU",
+      "https://cert.europa.eu/"
+    ]
+  ],
+  "habits": [
+    [
+      "INCIBE / IS4K",
+      "https://www.incibe.es/"
+    ],
+    [
+      "Own Your Online",
+      "https://www.ownyouronline.govt.nz/"
+    ],
+    [
+      "FTC en español",
+      "https://consumidor.ftc.gov/alertas-para-consumidores"
+    ]
+  ]
+}

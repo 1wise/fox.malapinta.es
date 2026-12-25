@@ -1,0 +1,487 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fox-guild.alert.v1 · G1 DEMO",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "formato": {
+          "const": "fox-guild.alert.v1"
+        },
+        "demo": {
+          "const": true
+        },
+        "id": {
+          "const": "urn:fox-malapinta:g1:HAB-DEMO-01"
+        },
+        "codigo": {
+          "const": "HAB-DEMO-01"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "idioma": {
+          "const": "es"
+        },
+        "categoria": {
+          "const": "acceso"
+        },
+        "prioridadEditorial": {
+          "const": "alta"
+        },
+        "severidadTecnica": {
+          "const": null
+        },
+        "estado": {
+          "const": "abierto"
+        },
+        "fuente": {
+          "const": "BUZ-01"
+        },
+        "licencia": {
+          "const": "Ficción propia para uso educativo local"
+        },
+        "fecha": {
+          "const": "2026-12-21"
+        },
+        "actualizado": {
+          "const": "2026-12-21"
+        },
+        "procedencia": {
+          "const": [
+            {
+              "id": "BUZ-01",
+              "tipo": "original",
+              "de": null
+            }
+          ]
+        },
+        "retirada": {
+          "const": null
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "resumen": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "pendiente": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "hecho": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "declaracion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "observacion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "contradiccion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "medida": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "inicio": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "medio": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "fin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        }
+      },
+      "required": [
+        "formato",
+        "demo",
+        "id",
+        "codigo",
+        "revision",
+        "idioma",
+        "categoria",
+        "prioridadEditorial",
+        "severidadTecnica",
+        "estado",
+        "fuente",
+        "licencia",
+        "fecha",
+        "actualizado",
+        "procedencia",
+        "retirada",
+        "titulo",
+        "resumen",
+        "pendiente",
+        "hecho",
+        "declaracion",
+        "observacion",
+        "contradiccion",
+        "medida",
+        "inicio",
+        "medio",
+        "fin"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "formato": {
+          "const": "fox-guild.alert.v1"
+        },
+        "demo": {
+          "const": true
+        },
+        "id": {
+          "const": "urn:fox-malapinta:g1:ADM-DEMO-01"
+        },
+        "codigo": {
+          "const": "ADM-DEMO-01"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "idioma": {
+          "const": "es"
+        },
+        "categoria": {
+          "const": "cambio"
+        },
+        "prioridadEditorial": {
+          "const": "media"
+        },
+        "severidadTecnica": {
+          "const": null
+        },
+        "estado": {
+          "const": "revision"
+        },
+        "fuente": {
+          "const": "PAQ-01"
+        },
+        "licencia": {
+          "const": "Ficción propia para uso educativo local"
+        },
+        "fecha": {
+          "const": "2026-12-22"
+        },
+        "actualizado": {
+          "const": "2026-12-22"
+        },
+        "procedencia": {
+          "const": [
+            {
+              "id": "PAQ-01",
+              "tipo": "original",
+              "de": null
+            }
+          ]
+        },
+        "retirada": {
+          "const": null
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "resumen": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "pendiente": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "hecho": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "declaracion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "observacion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "contradiccion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "medida": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "inicio": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "medio": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "fin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        }
+      },
+      "required": [
+        "formato",
+        "demo",
+        "id",
+        "codigo",
+        "revision",
+        "idioma",
+        "categoria",
+        "prioridadEditorial",
+        "severidadTecnica",
+        "estado",
+        "fuente",
+        "licencia",
+        "fecha",
+        "actualizado",
+        "procedencia",
+        "retirada",
+        "titulo",
+        "resumen",
+        "pendiente",
+        "hecho",
+        "declaracion",
+        "observacion",
+        "contradiccion",
+        "medida",
+        "inicio",
+        "medio",
+        "fin"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "formato": {
+          "const": "fox-guild.alert.v1"
+        },
+        "demo": {
+          "const": true
+        },
+        "id": {
+          "const": "urn:fox-malapinta:g1:ECHO-DEMO-01"
+        },
+        "codigo": {
+          "const": "ECHO-DEMO-01"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "idioma": {
+          "const": "es"
+        },
+        "categoria": {
+          "const": "mensajes"
+        },
+        "prioridadEditorial": {
+          "const": "baja"
+        },
+        "severidadTecnica": {
+          "const": null
+        },
+        "estado": {
+          "const": "cotejo"
+        },
+        "fuente": {
+          "const": "SRC-A"
+        },
+        "licencia": {
+          "const": "Ficción propia para uso educativo local"
+        },
+        "fecha": {
+          "const": "2026-12-23"
+        },
+        "actualizado": {
+          "const": "2026-12-23"
+        },
+        "procedencia": {
+          "const": [
+            {
+              "id": "SRC-A",
+              "tipo": "original",
+              "de": null
+            },
+            {
+              "id": "PUB-B",
+              "tipo": "resumen",
+              "de": "SRC-A"
+            },
+            {
+              "id": "PUB-C",
+              "tipo": "traduccion",
+              "de": "SRC-A"
+            }
+          ]
+        },
+        "retirada": {
+          "const": null
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "resumen": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "pendiente": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "hecho": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "declaracion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "observacion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "contradiccion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "medida": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "inicio": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "medio": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        },
+        "fin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 750,
+          "pattern": "^[^<>\\x00-\\x1F]*\\S[^<>\\x00-\\x1F]*$"
+        }
+      },
+      "required": [
+        "formato",
+        "demo",
+        "id",
+        "codigo",
+        "revision",
+        "idioma",
+        "categoria",
+        "prioridadEditorial",
+        "severidadTecnica",
+        "estado",
+        "fuente",
+        "licencia",
+        "fecha",
+        "actualizado",
+        "procedencia",
+        "retirada",
+        "titulo",
+        "resumen",
+        "pendiente",
+        "hecho",
+        "declaracion",
+        "observacion",
+        "contradiccion",
+        "medida",
+        "inicio",
+        "medio",
+        "fin"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

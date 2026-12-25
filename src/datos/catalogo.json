@@ -1,0 +1,120 @@
+{
+  "formato": "fox-guild.catalog.demo.g1",
+  "avisos": [
+    {
+      "formato": "fox-guild.alert.v1",
+      "demo": true,
+      "id": "urn:fox-malapinta:g1:HAB-DEMO-01",
+      "codigo": "HAB-DEMO-01",
+      "revision": 1,
+      "idioma": "es",
+      "categoria": "acceso",
+      "prioridadEditorial": "alta",
+      "severidadTecnica": null,
+      "estado": "abierto",
+      "fuente": "BUZ-01",
+      "licencia": "Ficción propia para uso educativo local",
+      "fecha": "2026-12-21",
+      "actualizado": "2026-12-21",
+      "procedencia": [
+        {
+          "id": "BUZ-01",
+          "tipo": "original",
+          "de": null
+        }
+      ],
+      "retirada": null,
+      "titulo": "Un mensaje pide las claves de acceso",
+      "resumen": "Un mensaje con el sello del taller pide volver a iniciar sesión antes del cierre. El enlace conduce a una dirección desconocida.",
+      "pendiente": "Confirmar quién envió el mensaje por un canal que ya se conocía.",
+      "hecho": "La copia del mensaje incluye un plazo y un botón de acceso.",
+      "declaracion": "El remitente dice que la cuenta se cerrará esta tarde.",
+      "observacion": "En el tablón del taller no figura ningún cambio de acceso.",
+      "contradiccion": "El sello coincide con el del taller, pero la dirección del enlace no coincide con la del directorio. La ausencia de un aviso tampoco descarta un cambio.",
+      "medida": "Dejar el enlace sin abrir y no introducir claves. Consultar al taller por el canal habitual. Si ya se han facilitado datos, pedir ayuda al responsable de la cuenta.",
+      "inicio": "Llega el mensaje al buzón del taller.",
+      "medio": "Se compara la dirección visible con el directorio en papel.",
+      "fin": "Se solicita confirmación por el teléfono del directorio. La respuesta queda pendiente."
+    },
+    {
+      "formato": "fox-guild.alert.v1",
+      "demo": true,
+      "id": "urn:fox-malapinta:g1:ADM-DEMO-01",
+      "codigo": "ADM-DEMO-01",
+      "revision": 1,
+      "idioma": "es",
+      "categoria": "cambio",
+      "prioridadEditorial": "media",
+      "severidadTecnica": null,
+      "estado": "revision",
+      "fuente": "PAQ-01",
+      "licencia": "Ficción propia para uso educativo local",
+      "fecha": "2026-12-22",
+      "actualizado": "2026-12-22",
+      "procedencia": [
+        {
+          "id": "PAQ-01",
+          "tipo": "original",
+          "de": null
+        }
+      ],
+      "retirada": null,
+      "titulo": "Una actualización por comprobar",
+      "resumen": "El inventario de la imprenta indica que el paquete ficticio Tinta está al día. Un aviso de mantenimiento recomienda otra edición.",
+      "pendiente": "Verificar la versión activa y repetir una impresión de prueba tras el cambio.",
+      "hecho": "El inventario del lunes registra Tinta 2.6 en la prensa de pruebas.",
+      "declaracion": "La hoja de mantenimiento recomienda Tinta 2.7 para esa prensa.",
+      "observacion": "La marca verde del panel corresponde a la última consulta del lunes.",
+      "contradiccion": "El panel dice «al día», aunque el aviso se publicó después de la consulta. La marca no demuestra qué versión está activa hoy.",
+      "medida": "Comparar el aviso con la versión instalada en la prensa correcta. Si procede, aplicar la actualización autorizada, volver a leer la versión y cotejar una nueva impresión con la muestra.",
+      "inicio": "El inventario registra la versión 2.6.",
+      "medio": "Se distribuye la recomendación de la versión 2.7.",
+      "fin": "El taller reserva la prensa para revisar el cambio. No hay todavía una lectura posterior."
+    },
+    {
+      "formato": "fox-guild.alert.v1",
+      "demo": true,
+      "id": "urn:fox-malapinta:g1:ECHO-DEMO-01",
+      "codigo": "ECHO-DEMO-01",
+      "revision": 1,
+      "idioma": "es",
+      "categoria": "mensajes",
+      "prioridadEditorial": "baja",
+      "severidadTecnica": null,
+      "estado": "cotejo",
+      "fuente": "SRC-A",
+      "licencia": "Ficción propia para uso educativo local",
+      "fecha": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "procedencia": [
+        {
+          "id": "SRC-A",
+          "tipo": "original",
+          "de": null
+        },
+        {
+          "id": "PUB-B",
+          "tipo": "resumen",
+          "de": "SRC-A"
+        },
+        {
+          "id": "PUB-C",
+          "tipo": "traduccion",
+          "de": "SRC-A"
+        }
+      ],
+      "retirada": null,
+      "titulo": "Dos publicaciones, una sola fuente",
+      "resumen": "Dos boletines anuncian que el reloj del archivo omite un minuto al mediodía. Ambos citan el mismo parte.",
+      "pendiente": "Determinar si el salto se repite y qué relojes resultan afectados.",
+      "hecho": "PUB-B resume el parte SRC-A. PUB-C traduce ese mismo parte.",
+      "declaracion": "SRC-A afirma que todos los relojes del archivo saltan de las 11:59 a las 12:01.",
+      "observacion": "Los dos boletines repiten la misma hora y citan el mismo folio. Ninguno aporta una medición propia.",
+      "contradiccion": "La cabecera habla de todos los relojes. El parte solo identifica el de la sala norte.",
+      "medida": "Contar los orígenes antes de publicar. Contrastar registros independientes de cada sala y limitar la conclusión a los relojes observados.",
+      "inicio": "SRC-A registra un salto en la sala norte.",
+      "medio": "PUB-B resume el parte sin tomar una nueva medida.",
+      "fin": "PUB-C traduce el original. La traducción conserva su procedencia."
+    }
+  ]
+}

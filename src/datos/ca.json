@@ -1,0 +1,50 @@
+{
+  "HAB-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:HAB-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Un missatge demana les claus d’accés",
+    "resumen": "Un missatge amb el segell del taller demana tornar a iniciar sessió abans de tancar. L’enllaç porta a una adreça desconeguda.",
+    "pendiente": "Confirmar qui ha enviat el missatge per un canal ja conegut.",
+    "hecho": "La còpia del missatge inclou un termini i un botó d’accés.",
+    "declaracion": "El remitent diu que el compte es tancarà aquesta tarda.",
+    "observacion": "Al tauler del taller no hi consta cap canvi d’accés.",
+    "contradiccion": "El segell coincideix amb el del taller, però l’adreça de l’enllaç és diferent de la del directori. L’absència d’un avís tampoc descarta un canvi.",
+    "medida": "Deixar l’enllaç sense obrir i evitar introduir-hi claus. Consultar el taller pel canal habitual. Si ja s’han facilitat dades, demanar ajuda al responsable del compte.",
+    "inicio": "Arriba el missatge a la bústia del taller.",
+    "medio": "Es compara l’adreça visible amb el directori en paper.",
+    "fin": "Es demana confirmació pel telèfon del directori. La resposta queda pendent."
+  },
+  "ADM-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:ADM-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Una actualització per comprovar",
+    "resumen": "L’inventari de la impremta indica que el paquet fictici Tinta està al dia. Un avís de manteniment recomana una altra edició.",
+    "pendiente": "Verificar la versió activa i repetir una impressió de prova després del canvi.",
+    "hecho": "L’inventari de dilluns registra Tinta 2.6 a la premsa de proves.",
+    "declaracion": "El full de manteniment recomana Tinta 2.7 per a aquesta premsa.",
+    "observacion": "La marca verda del tauler correspon a la darrera consulta de dilluns.",
+    "contradiccion": "El tauler diu «al dia», però l’avís es va publicar després de la consulta. La marca no demostra quina versió està activa avui.",
+    "medida": "Comparar l’avís amb la versió instal·lada a la premsa correcta. Si escau, aplicar l’actualització autoritzada, tornar a llegir la versió i comparar una impressió nova amb la mostra.",
+    "inicio": "L’inventari registra la versió 2.6.",
+    "medio": "Es distribueix la recomanació de la versió 2.7.",
+    "fin": "El taller reserva la premsa per revisar el canvi. Encara no hi ha cap lectura posterior."
+  },
+  "ECHO-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:ECHO-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Dues publicacions, una sola font",
+    "resumen": "Dos butlletins anuncien que el rellotge de l’arxiu se salta un minut al migdia. Tots dos citen el mateix comunicat.",
+    "pendiente": "Determinar si el salt es repeteix i quins rellotges en queden afectats.",
+    "hecho": "PUB-B resumeix el comunicat SRC-A. PUB-C tradueix aquest mateix comunicat.",
+    "declaracion": "SRC-A afirma que tots els rellotges de l’arxiu salten de les 11:59 a les 12:01.",
+    "observacion": "Els dos butlletins repeteixen la mateixa hora i citen el mateix foli. Cap dels dos aporta una mesura pròpia.",
+    "contradiccion": "La capçalera parla de tots els rellotges. El comunicat només identifica el de la sala nord.",
+    "medida": "Comptar els orígens abans de publicar. Contrastar registres independents de cada sala i limitar la conclusió als rellotges observats.",
+    "inicio": "SRC-A registra un salt a la sala nord.",
+    "medio": "PUB-B resumeix el comunicat sense prendre una altra mesura.",
+    "fin": "PUB-C tradueix l’original. La traducció conserva la procedència."
+  }
+}

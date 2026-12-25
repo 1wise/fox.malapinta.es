@@ -1,0 +1,50 @@
+{
+  "HAB-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:HAB-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "A message asks for login details",
+    "resumen": "A message bearing the workshop seal asks readers to sign in again before closing time. The link leads to an unfamiliar address.",
+    "pendiente": "Confirm who sent the message through a previously known channel.",
+    "hecho": "The message contains a deadline and a sign-in button.",
+    "declaracion": "The sender says the account will close this afternoon.",
+    "observacion": "The workshop board lists no change to sign-in procedures.",
+    "contradiccion": "The seal matches the workshop’s, yet the link differs from the directory entry. A missing notice alone cannot rule out a change.",
+    "medida": "Leave the link unopened and do not enter credentials. Contact the workshop through its usual channel. If details have already been shared, ask the account manager for help.",
+    "inicio": "The message arrives in the workshop inbox.",
+    "medio": "The visible address is compared with the paper directory.",
+    "fin": "A call is made to the number in the directory. A reply is pending."
+  },
+  "ADM-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:ADM-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "An update to verify",
+    "resumen": "The print shop inventory lists the fictional Ink package as current. A maintenance notice recommends a different edition.",
+    "pendiente": "Verify the active version and run another test print after the change.",
+    "hecho": "Monday’s inventory records Ink 2.6 on the test press.",
+    "declaracion": "The maintenance sheet recommends Ink 2.7 for that press.",
+    "observacion": "The green mark on the dashboard dates from Monday’s last check.",
+    "contradiccion": "The dashboard reads “up to date”, yet the notice arrived later. The mark cannot establish which version is active today.",
+    "medida": "Compare the notice with the version installed on the correct press. If appropriate, apply the approved update, read the version again and compare a new print with the sample.",
+    "inicio": "The inventory records version 2.6.",
+    "medio": "The recommendation for version 2.7 arrives.",
+    "fin": "The shop schedules a review. A follow-up reading is still missing."
+  },
+  "ECHO-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:ECHO-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Two publications, one source",
+    "resumen": "Two bulletins report that the archive clock skips a minute at noon. Both cite the same report.",
+    "pendiente": "Determine whether the jump recurs and which clocks are affected.",
+    "hecho": "PUB-B summarises report SRC-A. PUB-C translates that same report.",
+    "declaracion": "SRC-A claims that all archive clocks jump from 11:59 to 12:01.",
+    "observacion": "Both bulletins repeat the same time and cite the same page. Neither records a measurement of its own.",
+    "contradiccion": "The headline mentions all clocks. The report identifies only the north room clock.",
+    "medida": "Count the origins before publishing. Compare independent records from each room and limit the conclusion to the clocks observed.",
+    "inicio": "SRC-A records a jump in the north room.",
+    "medio": "PUB-B summarises the report without taking a new measurement.",
+    "fin": "PUB-C translates the original. The translation retains its provenance."
+  }
+}

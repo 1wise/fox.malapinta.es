@@ -1,0 +1,50 @@
+{
+  "HAB-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:HAB-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Un message réclame des identifiants",
+    "resumen": "Un message portant le sceau de l’atelier demande une nouvelle connexion avant la fermeture. Le lien mène à une adresse inconnue.",
+    "pendiente": "Confirmer l’identité de l’expéditeur par un canal déjà connu.",
+    "hecho": "La copie du message comporte une échéance et un bouton de connexion.",
+    "declaracion": "L’expéditeur annonce la fermeture du compte dans l’après-midi.",
+    "observacion": "Le tableau de l’atelier ne mentionne aucun changement des modalités d’accès.",
+    "contradiccion": "Le sceau correspond à celui de l’atelier, mais l’adresse du lien diffère de celle de l’annuaire. L’absence d’avis ne suffit pas à exclure un changement.",
+    "medida": "Laisser le lien fermé et ne saisir aucun identifiant. Contacter l’atelier par le canal habituel. Si des informations ont déjà été transmises, demander l’aide du responsable du compte.",
+    "inicio": "Le message arrive dans la boîte de réception de l’atelier.",
+    "medio": "L’adresse affichée est comparée à celle de l’annuaire papier.",
+    "fin": "Un appel au numéro de l’annuaire demande confirmation. La réponse reste en attente."
+  },
+  "ADM-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:ADM-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Une mise à jour à vérifier",
+    "resumen": "D’après l’inventaire de l’imprimerie, le logiciel fictif Tinta est à jour. Un avis de maintenance recommande une autre version.",
+    "pendiente": "Vérifier la version active et refaire un essai d’impression après la modification.",
+    "hecho": "L’inventaire de lundi indique que la presse d’essai utilise Tinta 2.6.",
+    "declaracion": "La fiche de maintenance recommande Tinta 2.7 pour cette presse.",
+    "observacion": "Le voyant vert du tableau de bord correspond à la dernière vérification de lundi.",
+    "contradiccion": "Le tableau de bord indique « à jour », mais l’avis a été publié après la vérification. Le voyant ne prouve pas quelle version fonctionne aujourd’hui.",
+    "medida": "Comparer l’avis à la version installée sur la presse concernée. Si nécessaire, appliquer la mise à jour autorisée, relire le numéro de version et comparer une nouvelle impression à l’échantillon.",
+    "inicio": "L’inventaire mentionne la version 2.6.",
+    "medio": "La recommandation de passer à la version 2.7 est diffusée.",
+    "fin": "L’atelier réserve la presse pour vérifier le changement. Aucun relevé ultérieur n’est encore disponible."
+  },
+  "ECHO-DEMO-01": {
+    "original": "urn:fox-malapinta:g1:ECHO-DEMO-01",
+    "revisionOrigen": 1,
+    "asistida": true,
+    "titulo": "Deux publications, une seule source",
+    "resumen": "Deux bulletins signalent que l’horloge des archives saute une minute à midi. Tous deux citent le même rapport.",
+    "pendiente": "Déterminer si le saut se reproduit et quelles horloges sont concernées.",
+    "hecho": "PUB-B résume le rapport SRC-A. PUB-C traduit ce même rapport.",
+    "declaracion": "Selon SRC-A, toutes les horloges des archives passent de 11 h 59 à 12 h 01.",
+    "observacion": "Les deux bulletins indiquent la même heure et citent le même feuillet. Aucun ne fournit de mesure indépendante.",
+    "contradiccion": "Le titre mentionne toutes les horloges. Le rapport identifie uniquement celle de la salle nord.",
+    "medida": "Compter les sources avant de publier. Recouper les relevés indépendants de chaque salle et limiter la conclusion aux horloges observées.",
+    "inicio": "SRC-A signale un saut dans la salle nord.",
+    "medio": "PUB-B résume le rapport sans effectuer de nouvelle mesure.",
+    "fin": "PUB-C traduit l’original. La traduction conserve sa provenance."
+  }
+}

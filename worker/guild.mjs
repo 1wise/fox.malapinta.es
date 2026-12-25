@@ -1,6 +1,9 @@
-// Timestamp: 2026-12-25 | Version: G1.3 | Author & Credits: https://www.alawise.es/1-s
+// Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
 // Trust identity only at the Sites gateway. This module also runs against
 // an isolated SQLite adapter in tests, without a gateway or real accounts.
+import {revisarAvatar} from './avatar.mjs';
+import {proyectos} from './proyectos.mjs';
+import {libros} from './libros.mjs';
 const campos='ref,alias,estado,rol,honor,rev,alta,cambio';
 const roles=['apprentice','analyst','reviewer','admin','owner'];
 const estados=['pending','active','rejected','suspended'];
@@ -22,6 +25,7 @@ export async function gestionar(req,env){
   catch(err){
     // Do not send constraint details, SQL or identity headers to visitors.
     if(/unique constraint failed: guild_members.clave/i.test(String(err)))return error('taken',409);
+    if(/unique constraint failed: guild_projects/i.test(String(err)))return error('duplicate',409);
     if(/unique constraint/i.test(String(err)))return conflicto();
     return error('unavailable',503);
   }
@@ -42,6 +46,9 @@ async function servir(req,env){
   const yo=await sql(`SELECT ${campos} FROM guild_members WHERE sid=?`,sid).first();
   const dueno=titular&&yo?.rol==='owner';
   const admin=yo?.estado==='active'&&(dueno||yo.rol==='admin');
+  if(vista==='avatar')return revisarAvatar(req,{yo,admin,dueno,sid,sql,param,lectura});
+  if(vista==='cv')return proyectos(req,{yo,admin,sql,responder,error,param,lectura,sid});
+  if(vista==='books')return libros(req,{yo,admin,sql,db,responder,error,param,lectura,sid});
   if(lectura){
     if(vista==='me'){
       const activar=titular&&!yo&&!(await sql("SELECT 1 FROM guild_members WHERE rol='owner'").first());

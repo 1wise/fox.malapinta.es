@@ -1,4 +1,4 @@
-// Timestamp: 2026-12-25 | Version: G1.3 | Author & Credits: https://www.alawise.es/1-s
+// Timestamp: 2026-12-25 | Version: G1.8 | Author & Credits: https://www.alawise.es/1-s
 'use strict';
 // Only mount in the online edition. Keep account state out of the notebook,
 // local storage, public downloads and navigation history.
@@ -19,7 +19,7 @@ function iniciarCuenta(raiz,{t,lang,icon,link,sello,esc}){
   const signIn=`<a class="btn red" href="/signin-with-chatgpt?return_to=%2Fcuenta%2F" target="_top">${icon('account')}${c.signIn}</a>`;
   const signOut=`<a class="text" href="/signout-with-chatgpt?return_to=%2F" target="_top">${c.signOut}</a>`;
   const titulo=(txt,desc='')=>`<div class="intro"><div><h1>${txt}</h1>${desc?`<p>${desc}</p>`:''}</div>${ses.auth?signOut:''}</div>`;
-  const lateral=()=>`<aside class="privacidad">${sello()}<h2>${c.dataTitle}</h2><p>${c.data}</p>${link('com',t.conduct,'text','charter')}</aside>`;
+  const lateral=()=>`<aside class="privacidad">${sello()}<h2>${c.dataTitle}</h2><p>${c.data}</p>${link('cv',t.cv,'text','git')}<br>${link('books',t.libros.title,'text','books')}<br>${link('com',t.conduct,'text','charter')}</aside>`;
   const aliasForm=u=>`<form data-form="${u?'rename':'apply'}">
     <label>${c.alias}<input name="alias" autocomplete="off" required minlength="3" maxlength="28" value="${esc(u?.alias||'')}" aria-describedby="alias-tip" spellcheck="false"></label>
     <p id="alias-tip">${c.aliasHint}</p>
@@ -40,7 +40,7 @@ function iniciarCuenta(raiz,{t,lang,icon,link,sello,esc}){
       <p>${c[u.estado+'Text']}</p>
       <dl class="roles"><dt>${c.position}</dt><dd>${nombre(u.rol)}</dd>
         <dt>${c.since}</dt><dd>${fecha(u.alta)}</dd><dt>${c.reference}</dt><dd>${ficha(u)}</dd></dl>
-      ${u.estado!=='suspended'?`<details><summary>${c.alias}</summary>${aliasForm(u)}</details>`:''}
+      ${u.estado==='active'?link('cv',t.cv,'btn red','git'):''}${u.estado!=='suspended'?`<details><summary>${c.alias}</summary>${aliasForm(u)}</details>`:''}
       <div class="acciones">${boton('export',icon('download')+c.exportProfile,'text')}
         ${u.rol!=='owner'&&u.estado!=='suspended'?boton('leave',u.estado==='pending'?c.withdraw:c.leave,'text riesgo'):''}</div>
       </section>${lateral()}</div>`;
@@ -150,5 +150,5 @@ function iniciarCuenta(raiz,{t,lang,icon,link,sello,esc}){
   cargar();
 }
 // Reload a restored account tab after the gateway session may have changed.
-window.addEventListener('pageshow',e=>{if(e.persisted&&document.querySelector('#socios'))location.reload()});
-window.addEventListener('pagehide',()=>document.querySelector('#socios')?.replaceChildren());
+window.addEventListener('pageshow',e=>{if(e.persisted&&document.querySelector('#socios,#cv'))location.reload()});
+window.addEventListener('pagehide',()=>document.querySelector('#socios,#cv')?.replaceChildren());

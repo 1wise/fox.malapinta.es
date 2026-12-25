@@ -1,4 +1,4 @@
-// Timestamp: 2026-12-25 | Version: G1.4 | Author & Credits: https://www.alawise.es/1-s
+// Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
 import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -47,17 +47,29 @@ for(const [p,h] of Object.entries(data('manifiesto').archivos))assert.equal(sha(
 const file=text('guild-offline.html');
 assert.ok(!/<script[^>]*\bsrc=|url\((?!data:)|<link[^>]*href="(?!data:)/i.test(file.split('<script>')[0]));
 assert.ok(file.includes("connect-src 'none'"));
+for(const img of ['valle','estampas'])
+  assert.ok(file.includes('url(data:image/webp;base64,'+readFileSync(dir+'img/'+img+'.webp').toString('base64')+')'));
+// The home page and the offline reader use the same working catalog.
+function comprobarPanel(html,lang){
+  const t=data('i18n/'+lang);
+  assert.equal((html.match(/data-act="ver-caso"/g)||[]).length,casos.length);
+  for(const c of casos)assert.ok(html.includes('data-id="'+c.codigo+'"'));
+  for(const s of [t.pending,t.inspect,t.verLib,t.practicas,t.charter,t.com,'ANC-AD','CCN-CERT','CERT-FR','cyber.gc.ca/','id="resumen"'])
+    assert.ok(html.includes(s),s);
+  assert.equal((html.match(/class="institucion"/g)||[]).length,4);
+  assert.ok(!/\bNOC\b|data-node=|data-noc=|Mbps|Gbps/.test(html));
+}
 const code=file.split('<script>')[1].split('</script>')[0];
 assert.ok(file.includes("'sha256-"+sha(code,'base64')+"'"));
 // Reopen the exact inlined code without a network, a storage API or an origin.
 for(const lang of ['es','ca','fr','en']){
-  for(const route of ['','tablon','analista','academia','carta','comunidad','biblioteca','federacion','descargas']){
+  for(const route of ['','tablon','analista','academia','carta','comunidad','biblioteca','libros','linux','trayectoria','avatar','federacion','descargas']){
     const path=(route?route+'/':'')+'index.html';
     assert.ok(existsSync(dir+path));
-    const root={addEventListener(){}};
+    const root={addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}};
     const ctx={location:{hash:'#/'+(route?route+'/':'')},window:{addEventListener(){}},
-      document:{documentElement:{},querySelector:()=>root,addEventListener(){}},
-      localStorage:{getItem:()=>JSON.stringify({lang})},URL,Intl,TextEncoder};
+      document:{documentElement:{},querySelector:s=>["#libros","#cv"].includes(s)?{addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}}:root,addEventListener(){}},
+      localStorage:{getItem:k=>k.includes('books')||k.includes('cv')?null:JSON.stringify({lang})},URL,Intl,TextEncoder};
     runInNewContext(code,ctx,{timeout:1500});
     assert.ok(root.innerHTML.includes('<h1>')&&!root.innerHTML.includes('undefined'),path);
     assert.equal(ctx.document.documentElement.lang,lang);
@@ -68,6 +80,12 @@ for(const lang of ['es','ca','fr','en']){
     for(const href of ['#/descargas/','#/academia/','https://github.com/1wise/fox.malapinta.es',
         'https://fox.t42.pro/descargas.html','https://www.alawise.es/1-s'])
       assert.ok(pie.includes('href="'+href+'"'),href);
+    if(route==='linux'){
+      assert.equal((root.innerHTML.match(/data-pieza="/g)||[]).length,5);
+      assert.ok(root.innerHTML.includes('debian.org/devel/wnpp/')&&root.innerHTML.includes(trad.oficio.test));
+    }
+    if(['academia','carta','biblioteca',''].includes(route))assert.ok(root.innerHTML.split('<main')[1].split('</main>')[0].includes('#/linux/'));
+    if(!route)comprobarPanel(root.innerHTML,lang);
     if(route==='descargas'){
       assert.ok(root.innerHTML.includes('git clone https://github.com/1wise/fox.malapinta.es.git'));
       assert.ok(root.innerHTML.includes('data-res="datos/catalogo.json"'));
@@ -109,23 +127,45 @@ for(const lang of ['es','ca','fr','en']){
         }
       }
     }
+    if(route==='avatar')assert.ok(root.innerHTML.includes(trad.av.choose)&&root.innerHTML.includes('data-res="avatar/ejemplo.json"'));
     if(route==='analista')assert.ok(root.innerHTML.includes('PUB-C'));
   }
 }
 // Exercise the deployed routing mode without real identities or network requests.
-const online=['datos','control','app'].map(k=>text(k+'.js')).join('\n');
+const online=['datos','control','ficha','oficio','curriculum','libros','avatar','canal','app'].map(k=>text(k+'.js')).join('\n');
 for(const lang of ['es','ca','fr','en']){
-  for(const path of ['','tablon','analista','academia','carta','comunidad','biblioteca','federacion','cuenta','descargas']){
-    const root={addEventListener(){}}, url='/'+(path?path+'/':'');
+  for(const path of ['','tablon','analista','academia','carta','comunidad','biblioteca','libros','linux','trayectoria','avatar','federacion','cuenta','descargas']){
+    const root={addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}}, url='/'+(path?path+'/':'');
     const ctx={location:{pathname:url},window:{addEventListener(){}},iniciarCuenta(){},
-      document:{documentElement:{},currentScript:{src:'https://example.invalid/app.js'},querySelector:()=>root,addEventListener(){}},
-      localStorage:{getItem:()=>JSON.stringify({lang})},URL,Intl,TextEncoder};
+      document:{documentElement:{},currentScript:{src:'https://example.invalid/app.js'},querySelector:s=>["#libros","#cv"].includes(s)?{addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}}:root,addEventListener(){}},
+      localStorage:{getItem:k=>k.includes('books')||k.includes('cv')?null:JSON.stringify({lang})},URL,Intl,TextEncoder};
     runInNewContext(online,ctx,{timeout:1500});
     const pie=root.innerHTML.split('<footer>')[1];
     for(const href of ['/descargas/','/academia/','https://github.com/1wise/fox.malapinta.es','https://github.com/1wise/fox.malapinta.es/archive/refs/heads/main.zip'])
       assert.ok(pie.includes('href="'+href+'"'),href);
     assert.ok(!pie.includes('undefined'));
+    if(!path)comprobarPanel(root.innerHTML,lang);
     if(path==='descargas')assert.ok(root.innerHTML.includes('data-res="guild-offline.html"'));
   }
 }
-console.log('G1 OK · JSON, filters, provenance, notes, hashes, 36 offline views, 40 online views and footer links');
+// Changing the selection must update both the download and the link to the desk.
+// A partial collection never shows the old selection from another catalog.
+for(const lang of ['es','ca','fr','en']){
+  const estado={lang,sel:casos[2].codigo,cat:{...cat,avisos:casos.slice(0,2)}};
+  const cambios=[],resumen={},eventos={};
+  const root={addEventListener(k,cb){eventos[k]=cb}};
+  const botones=estado.cat.avisos.map(f=>({dataset:{id:f.codigo},setAttribute(k,v){this[k]=v}}));
+  const ctx={location:{hash:'#/'},window:{addEventListener(){},matchMedia:()=>({matches:false})},
+    document:{documentElement:{},querySelector:s=>s==='#resumen'?resumen:root,querySelectorAll:()=>botones,addEventListener(){}},
+    localStorage:{getItem:()=>JSON.stringify(estado),setItem:(k,v)=>cambios.push(JSON.parse(v))},URL,Intl,TextEncoder};
+  runInNewContext(code,ctx,{timeout:1500});
+  assert.ok(root.innerHTML.includes(casos[0].codigo));
+  assert.ok(!root.innerHTML.includes(casos[2].codigo));
+  const el={dataset:{act:'ver-caso',id:casos[1].codigo}};
+  eventos.click({target:{closest:s=>s==='.skip'?null:el}});
+  assert.deepEqual(botones.map(b=>b['aria-pressed']),['false','true']);
+  assert.equal(cambios.at(-1).sel,casos[1].codigo);
+  assert.equal(resumen.innerHTML.split('data-id="'+casos[1].codigo+'"').length,3);
+  assert.ok(resumen.innerHTML.includes(casos[1].fuente));
+}
+console.log('G1.9 OK · Guild home, JSON, filters, provenance, notes, hashes, 52 offline views, 56 online views and footer links');

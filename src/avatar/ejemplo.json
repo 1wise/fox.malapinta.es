@@ -1,0 +1,27 @@
+{
+  "formato": "fox-guild.avatar.v1",
+  "lote": "AV-20261226-01",
+  "casos": [
+    {
+      "codigo": "AV-NUBE-001",
+      "revision": 1,
+      "fecha": "2026-12-26",
+      "idioma": "es",
+      "categoria": "continuidad",
+      "titulo": "¿Quién puede recuperar el cuaderno?",
+      "resumen": "Un taller guarda su cuaderno en la nube. Ayer alguien borró un capítulo y hoy todos los dispositivos muestran la misma versión incompleta.",
+      "pendiente": "¿Qué conserva el proveedor, durante cuánto tiempo y quién tiene permiso para recuperar la versión de ayer?",
+      "medida": "Consultar el acuerdo de servicio. Con un cuaderno ficticio, recuperar una versión anterior en otra carpeta y comprobar si contiene el capítulo. Anotar quién pudo hacerlo y cuánto tardó.",
+      "fuente": {
+        "titulo": "Cloud shared responsibility model: Guidance for individuals and small and medium businesses",
+        "autor": "Australian Signals Directorate · Australian Cyber Security Centre",
+        "url": "https://www.cyber.gov.au/sites/default/files/2025-10/Cloud%20shared%20responsibility%20model%20-%20Guidance%20for%20individuals%20and%20small%20and%20medium%20business.pdf",
+        "licencia": "CC BY 4.0",
+        "urlLicencia": "https://creativecommons.org/licenses/by/4.0/",
+        "prueba": "https://www.cyber.gov.au/sites/default/files/2025-10/Cloud%20shared%20responsibility%20model%20-%20Guidance%20for%20individuals%20and%20small%20and%20medium%20business.pdf#page=5",
+        "cambios": "Adaptación al castellano de las preguntas de la página 3 sobre copias y restauración. El taller y la prueba práctica son ficticios.",
+        "avisos": "© Commonwealth of Australia 2025. Se han excluido escudos, logotipos y materiales de terceros. Véanse los avisos de la página 5. Información general, sin aval institucional."
+      }
+    }
+  ]
+}

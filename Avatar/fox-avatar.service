@@ -1,0 +1,27 @@
+# Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
+[Unit]
+Description=Submit the staged Fox Guild case batch for review
+Wants=network-online.target
+After=network-online.target
+# Weeks without eligible sources must not create empty submissions.
+ConditionPathExists=/var/lib/fox-avatar/lote.json
+ConditionPathIsSymbolicLink=!/var/lib/fox-avatar/lote.json
+
+[Service]
+Type=oneshot
+User=fox-avatar
+Group=fox-avatar
+WorkingDirectory=/var/lib/fox-avatar
+Environment=PATH=/usr/bin:/usr/local/bin
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/fox-avatar
+ReadOnlyPaths=/var/lib/fox-avatar/clave
+# Use the unchanged G1.9 client. A failed upload keeps the exact input in place.
+ExecStart=/usr/bin/env node /opt/fox-avatar/enviar.mjs --send lote.json clave
+# The operator stages a new file only in an empty slot. Preserve every receipt's input.
+ExecStartPost=/usr/bin/mv --backup=numbered -- lote.json archivo/enviado.json
+TimeoutStartSec=60s

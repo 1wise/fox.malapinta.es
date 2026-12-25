@@ -1,0 +1,13 @@
+# Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
+[Unit]
+Description=Weekly Fox Guild case delivery
+
+[Timer]
+# Follow Andorran civil time even when the sender uses a different zone.
+OnCalendar=Mon *-*-* 06:15:00 Europe/Andorra
+AccuracySec=1s
+Persistent=true
+Unit=fox-avatar.service
+
+[Install]
+WantedBy=timers.target

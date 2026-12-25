@@ -8,6 +8,8 @@ El Guild es una institución independiente dedicada al análisis defensivo. La d
 
 ## Casos de Avatar
 
+**[Avatar · Preparar el primer lote y las entregas semanales](Avatar/README.md)** · [Operador · Registrar la huella y activar el envío](Avatar/OPERACION.md)
+
 El [canal del Guild](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/) admite lotes periódicos `fox-guild.avatar.v1` con material CC BY 4.0. La muestra sobre recuperación de copias se inspira en la guía del Australian Signals Directorate citada en `src/avatar/ejemplo.json`. La muestra se abre localmente y no forma parte del tablón publicado.
 
 El [kit de Linux](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/kit.zip) incluye el [procedimiento de configuración](src/avatar/README.md), el esquema, el cliente y la muestra. La distribución completa también contiene el kit en `public/avatar/kit.zip`. El remitente genera su clave en el equipo emisor. El titular del Guild registra la huella. La base de datos guarda la huella y los lotes, incluidos los rechazados y retirados. No enviar información privada. Cada lote pasa por revisión de la administración antes de aparecer en el Tablón. La vista autónoma incluye el validador y la muestra, sin cuentas ni acceso a la cola.

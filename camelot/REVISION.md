@@ -11,3 +11,6 @@ La ruta /revision/ se incluye exclusivamente en el build nativo. El menú Más l
 
 ## G1.13 · catálogo conceptual aprobado de Avatar
 El atlas público /catalogo-top144/ conserva los 288 códigos originales y distingue las 24 familias de alertas y 22 de mantenimiento. Se publica como vocabulario de selección, no como una relación de 288 incidentes acreditados. Los dos JSON normalizados no contienen las cifras de mantenimiento, sucesión o bus factor sin fuentes; no se atribuye licencia ni procedencia externa no comprobada. La revisión individual y la biblioteca ya publicada quedan independientes.
+
+## G1.14 · Top144 en las colecciones habituales
+El tablón, Alertas y Mantenimiento presentan directamente 144 posiciones por colección en la edición nativa. La búsqueda por rama y código, selección, navegación y lectura conservan las familias de Avatar. El botón «Ver las 20 fichas anteriores» mantiene la colección Top20 y su progreso independiente. Los scripts y CSS del build nativo llevan un identificador de versión para evitar servir una navegación antigua desde caché. Prueba: `node --test camelot/test-top144-collections.mjs`.

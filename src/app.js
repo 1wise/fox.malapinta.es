@@ -113,7 +113,7 @@ function pie(){
     <div class="foot-text"><span>${t.demo} ${t.privacy}</span><div>${externo(aula,'OpenMinds · 1wise')}<small>${archivo?t.local:t.proto} · 2026</small></div></div></div></footer>`;
 }
 const barra=()=>Colecciones.barra({t,icon,link});
-const panel=k=>Colecciones.modelo({t,k,esc,icon,link,recurso,lang,ruta});
+const panel=k=>Colecciones.modelo({t,k,esc,icon,link,recurso,lang,ruta,cambiar:()=>pintar()});
 function descargas(){
   return titulo('downloads',t.downloadLead,'lib')+`<div class="rows descargas">
     <article><h2>${t.local}</h2><div><p>${t.offlineP}</p>

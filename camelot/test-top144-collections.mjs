@@ -17,7 +17,7 @@ test('El tablón y las dos rutas nativas muestran 144 sin alterar Top20',()=>{
  const pm=context.C.modelo({...opts,k:'maintenance'}).pagina();
  assert(pm.includes('Canales oficiales de mantenimiento'));
  assert(pm.includes('https://lists.postgresql.org/'));
- assert.equal(context.D.maintenanceChannels.proyectos.length,6);
+ assert.equal(context.D.maintenanceChannels.proyectos.length,17);
  assert.equal(context.D.alertas.avisos.length,20);assert.equal(context.D.mantenimiento.piezas.length,20);
- assert.match(read('public-native/alertas/index.html'),/colecciones\.js\?v=g115/);
+ assert.match(read('public-native/alertas/index.html'),/colecciones\.js\?v=g116/);
 });

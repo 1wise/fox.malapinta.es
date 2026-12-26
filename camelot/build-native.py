@@ -34,7 +34,7 @@ labels={
 atlas_labels={'es':'Alertas Top144','ca':'Alertes Top144','fr':'Alertes Top144','en':'Alerts Top144'}
 for lang,(label,erase) in labels.items():
     d['ui'][lang]['alerts']=atlas_labels[lang]
-    d['ui'][lang]['proto']=d['ui'][lang]['proto'].replace('G1.10','G1.15 Camelot · canales de mantenimiento')
+    d['ui'][lang]['proto']=d['ui'][lang]['proto'].replace('G1.10','G1.16 Camelot · canales de mantenimiento')
     c=d['ui'][lang]['cuenta']
     c['signIn']=label
     c['erase']=c['erase'].replace(
@@ -48,14 +48,14 @@ for name in ('cuentas.js','libros.js'):
     p=out/name
     p.write_text(p.read_text().replace('/signin-with-chatgpt','/auth/login').replace('/signout-with-chatgpt','/auth/logout'))
 p=out/'app.js'
-p.write_text(p.read_text().replace('Fox Malapinta Guild · G1.10','Fox Malapinta Guild · G1.15 Camelot · canales de mantenimiento'))
+p.write_text(p.read_text().replace('Fox Malapinta Guild · G1.10','Fox Malapinta Guild · G1.16 Camelot · canales de mantenimiento'))
 for p in out.rglob('index.html'):
     html=p.read_text().replace('<meta name="referrer" content="no-referrer">','<meta name="referrer" content="same-origin">')
-    html=re.sub(r'(src|href)="([^"]+\.(?:js|css))"',lambda m:m.group(1)+'="'+m.group(2)+'?v=g115"',html)
+    html=re.sub(r'(src|href)="([^"]+\.(?:js|css))"',lambda m:m.group(1)+'="'+m.group(2)+'?v=g116"',html)
     p.write_text(html)
 p=out/'manifiesto.json'
 m=json.loads(p.read_text())
-m['edicion']='G1.15-camelot-canales-mantenimiento'
+m['edicion']='G1.16-camelot-canales-mantenimiento'
 m['archivos']={f.relative_to(out).as_posix():hashlib.sha256(f.read_bytes()).hexdigest()
     for f in sorted(out.rglob('*')) if f.is_file() and f!=p}
 p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

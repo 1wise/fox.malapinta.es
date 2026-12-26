@@ -26,7 +26,7 @@ export function crear({dbPath,origin,root=fileURLToPath(new URL('../public-nativ
   if(parsed.origin!==origin||!(parsed.protocol==='https:'||['http://127.0.0.1','http://localhost'].some(s=>origin.startsWith(s+':'))))throw Error('Invalid GUILD_ORIGIN');
   const {db,DB}=abrir(dbPath);
   const manifest=JSON.parse(readFileSync(resolve(root,'manifiesto.json'),'utf8'));
-  if(manifest.edicion!=='G1.11-camelot-rc1')throw Error('Run camelot/build-native.py first');
+  if(!['G1.11-camelot-rc1','G1.12-camelot-review'].includes(manifest.edicion))throw Error('Run camelot/build-native.py first');
   const files=new Set([...Object.keys(manifest.archivos),'manifiesto.json']);
   let windowStart=0,attempts=0;
   const throttle=()=>{

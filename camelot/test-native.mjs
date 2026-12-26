@@ -58,7 +58,9 @@ try{
   assert.equal((await get('/cuenta/')).status,200);
   assert.equal((await get('/.git/config')).status,404);
   assert.match(await (await get('/cuentas.js')).text(),/\/auth\/login/);
-  assert.equal((await (await get('/manifiesto.json')).json()).edicion,'G1.11-camelot-rc1');
+  assert.equal((await (await get('/manifiesto.json')).json()).edicion,'G1.12-camelot-review');
+  assert.equal((await get('/revision/')).status,200);
+  assert.equal((await get('/revision/top144-alertas-criticas.json')).status,404);
   assert.deepEqual(await me(null),{auth:false});
   assert.deepEqual(await (await get('/api/guild',null,{'oai-authenticated-user-id':'fake','oai-authenticated-user-email':'owner@camelot.invalid'})).json(),{auth:false});
   assert.equal((await me(owner)).activar,true);

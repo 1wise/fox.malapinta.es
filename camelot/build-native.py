@@ -33,6 +33,8 @@ for name in ('cuentas.js','libros.js'):
     p.write_text(p.read_text().replace('/signin-with-chatgpt','/auth/login').replace('/signout-with-chatgpt','/auth/logout'))
 p=out/'app.js'
 p.write_text(p.read_text().replace('Fox Malapinta Guild · G1.10','Fox Malapinta Guild · G1.11 Camelot RC1'))
+for p in out.rglob('index.html'):
+    p.write_text(p.read_text().replace('<meta name="referrer" content="no-referrer">','<meta name="referrer" content="same-origin">'))
 p=out/'manifiesto.json'
 m=json.loads(p.read_text())
 m['edicion']='G1.11-camelot-rc1'

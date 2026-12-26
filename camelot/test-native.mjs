@@ -36,6 +36,15 @@ try{
   const ownerSecret=await provision(app.db,'test-owner',true);
   const aSecret=await provision(app.db,'test-alice'),bSecret=await provision(app.db,'test-bob');
   await start();
+  const form=await get('/auth/login');
+  assert.equal(form.headers.get('referrer-policy'),'same-origin');
+  const accountPage=await get('/cuenta/');
+  assert.equal(accountPage.headers.get('referrer-policy'),'same-origin');
+  assert.match(await accountPage.text(),/<meta name="referrer" content="same-origin">/);
+  const opaque=await fetch(origin+'/auth/login',{method:'POST',redirect:'manual',
+    headers:{connection:'close',origin:'null','Content-Type':'application/x-www-form-urlencoded'},
+    body:new URLSearchParams({login:'test-owner',password:ownerSecret})});
+  assert.equal(opaque.status,403);assert.equal(opaque.headers.get('set-cookie'),null);
   const bad=await fetch(origin+'/auth/login',{method:'POST',redirect:'manual',
     headers:{connection:'close',origin:'https://evil.invalid','Content-Type':'application/x-www-form-urlencoded'},
     body:new URLSearchParams({login:'test-owner',password:ownerSecret})});

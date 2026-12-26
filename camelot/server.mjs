@@ -8,7 +8,7 @@ import {authenticate,identity,logout,setCookie,clearCookie} from './auth.mjs';
 import {gestionar} from '../worker/guild.mjs';
 import {canal} from '../worker/avatar.mjs';
 const secure={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',
-  'Referrer-Policy':'no-referrer','X-Frame-Options':'DENY','Cross-Origin-Resource-Policy':'same-origin'};
+  'Referrer-Policy':'same-origin','X-Frame-Options':'DENY','Cross-Origin-Resource-Policy':'same-origin'};
 const pages=new Set(['/','/cuenta/','/libros/','/trayectoria/','/avatar/']);
 const dest=s=>pages.has(s)?s:'/cuenta/';
 const html=(title,body,status=200)=>new Response(

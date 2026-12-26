@@ -8,3 +8,6 @@ La ruta /revision/ se incluye exclusivamente en el build nativo. El menú Más l
 - No importar datos personales ni secretos. Exportar el cuaderno antes de borrar el almacenamiento.
 ## Pruebas
 `python3 camelot/build-native.py` y `node --test camelot/test-review.mjs`.
+
+## G1.13 · catálogo conceptual aprobado de Avatar
+El atlas público /catalogo-top144/ conserva los 288 códigos originales y distingue las 24 familias de alertas y 22 de mantenimiento. Se publica como vocabulario de selección, no como una relación de 288 incidentes acreditados. Los dos JSON normalizados no contienen las cifras de mantenimiento, sucesión o bus factor sin fuentes; no se atribuye licencia ni procedencia externa no comprobada. La revisión individual y la biblioteca ya publicada quedan independientes.

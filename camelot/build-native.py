@@ -15,6 +15,9 @@ d['revisionLocal']=True
 (out/'revision').mkdir(exist_ok=True)
 for name in ('index.html','review.css','review.js','review-core.js'):
     shutil.copyfile(root/'src'/'revision'/name,out/'revision'/name)
+(out/'catalogo-top144').mkdir(exist_ok=True)
+for name in ('index.html','catalogo.js','catalogo.css','top144-alertas.json','top144-mantenimiento.json'):
+    shutil.copyfile(root/'src'/'catalogo-top144'/name,out/'catalogo-top144'/name)
 labels={
 'es':('Entrar en Camelot','La identidad de acceso local y el cuaderno no se eliminan.'),
 'ca':('Entra a Camelot','La identitat d’accés local i el quadern no s’eliminen.'),
@@ -22,7 +25,7 @@ labels={
 'en':('Sign in to Camelot','The local login and notebook remain intact.')
 }
 for lang,(label,erase) in labels.items():
-    d['ui'][lang]['proto']=d['ui'][lang]['proto'].replace('G1.10','G1.12 Camelot · revisión local')
+    d['ui'][lang]['proto']=d['ui'][lang]['proto'].replace('G1.10','G1.13 Camelot · catálogo Avatar')
     c=d['ui'][lang]['cuenta']
     c['signIn']=label
     c['erase']=c['erase'].replace(
@@ -36,12 +39,12 @@ for name in ('cuentas.js','libros.js'):
     p=out/name
     p.write_text(p.read_text().replace('/signin-with-chatgpt','/auth/login').replace('/signout-with-chatgpt','/auth/logout'))
 p=out/'app.js'
-p.write_text(p.read_text().replace('Fox Malapinta Guild · G1.10','Fox Malapinta Guild · G1.12 Camelot · revisión local'))
+p.write_text(p.read_text().replace('Fox Malapinta Guild · G1.10','Fox Malapinta Guild · G1.13 Camelot · catálogo Avatar'))
 for p in out.rglob('index.html'):
     p.write_text(p.read_text().replace('<meta name="referrer" content="no-referrer">','<meta name="referrer" content="same-origin">'))
 p=out/'manifiesto.json'
 m=json.loads(p.read_text())
-m['edicion']='G1.12-camelot-review'
+m['edicion']='G1.13-camelot-catalogo'
 m['archivos']={f.relative_to(out).as_posix():hashlib.sha256(f.read_bytes()).hexdigest()
     for f in sorted(out.rglob('*')) if f.is_file() and f!=p}
 p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

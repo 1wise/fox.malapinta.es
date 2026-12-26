@@ -58,7 +58,8 @@ try{
   assert.equal((await get('/cuenta/')).status,200);
   assert.equal((await get('/.git/config')).status,404);
   assert.match(await (await get('/cuentas.js')).text(),/\/auth\/login/);
-  assert.equal((await (await get('/manifiesto.json')).json()).edicion,'G1.12-camelot-review');
+  assert.equal((await (await get('/manifiesto.json')).json()).edicion,'G1.13-camelot-catalogo');
+  assert.equal((await get('/catalogo-top144/')).status,200);
   assert.equal((await get('/revision/')).status,200);
   assert.equal((await get('/revision/top144-alertas-criticas.json')).status,404);
   assert.deepEqual(await me(null),{auth:false});

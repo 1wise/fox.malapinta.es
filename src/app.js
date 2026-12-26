@@ -74,7 +74,7 @@ const zorro=`<svg class="fox" aria-hidden="true" viewBox="0 0 52 50">
   <path fill="#ff5367" d="M21 34h10l-5 5z"/></svg>`;
 const marca=()=>link('home',zorro+`<span>Fox Malapinta<small>IT Breach Intelligence Guild</small></span>`,'brand');
 const dibujo=k=>icon(k);
-const revisionLink=()=>GUILD.revisionLocal?`<a href="${base}revision/">Mesa editorial · Top144</a>`:'';
+const revisionLink=()=>GUILD.revisionLocal?`<a href="${base}catalogo-top144/">Catálogo Top144 · Avatar</a><a href="${base}revision/">Mesa editorial</a>`:'';
 const principales=['home','board','desk','lib','books'],otras=['alerts','maintenance','avatar','linux','cv','academy','fed','com','charter','downloads'];
 const miCuenta=()=>archivo?`<a class="btn red" href="https://fox-malapinta-guild.workspace-441958.chatgpt.site/cuenta/" target="_blank" rel="noopener noreferrer">${t.cuenta.online}</a>`:link('account',t.account,'btn red','account');
 function cabecera(){

@@ -1,0 +1,4 @@
+.catalogo-filters{grid-template-columns:2fr 1fr 1fr}
+.catalogo-codes{display:flex;flex-wrap:wrap;gap:8px}
+.catalogo-codes .badge{font-size:.86rem;white-space:nowrap}
+@media(max-width:650px){.catalogo-filters{grid-template-columns:1fr}}

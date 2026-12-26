@@ -1,0 +1,182 @@
+{
+  "formato": "fox-guild.mantenimiento-canales.v1",
+  "descripcion": "Directorio de enlaces oficiales; cotejo documental fechado, no registro de suscripciones ni prueba de salud del proyecto. Los títulos se vinculan por coincidencia exacta y no sustituyen la taxonomía.",
+  "proyectos": [
+    {
+      "id": "postgresql",
+      "nombre": "PostgreSQL",
+      "coincidenciasExactas": [
+        "PostgreSQL (datos)",
+        "PostgreSQL / MySQL"
+      ],
+      "estado": "verificado",
+      "canales": [
+        {
+          "id": "pgsql-hackers",
+          "tipo": "lista_desarrolladores",
+          "titulo": "pgsql-hackers",
+          "urlCanal": "https://www.postgresql.org/list/pgsql-hackers/",
+          "urlSuscripcion": "https://lists.postgresql.org/",
+          "metodoSuscripcion": "formulario_web",
+          "urlFuente": "https://www.postgresql.org/list/",
+          "verificadoEl": "2026-12-26",
+          "nota": "Elige la lista pgsql-hackers en el gestor oficial."
+        },
+        {
+          "id": "pgsql-announce",
+          "tipo": "boletin",
+          "titulo": "pgsql-announce",
+          "urlCanal": "https://www.postgresql.org/list/pgsql-announce/",
+          "urlSuscripcion": "https://lists.postgresql.org/",
+          "metodoSuscripcion": "formulario_web",
+          "urlFuente": "https://www.postgresql.org/list/",
+          "verificadoEl": "2026-12-26",
+          "nota": "Anuncios del proyecto; elige pgsql-announce."
+        }
+      ]
+    },
+    {
+      "id": "linux-kernel",
+      "nombre": "Linux kernel",
+      "coincidenciasExactas": [
+        "Linux Kernel LTS (sistemas)",
+        "Linux Kernel (ramas LTS)"
+      ],
+      "estado": "verificado",
+      "canales": [
+        {
+          "id": "kernel-lists",
+          "tipo": "lista_desarrolladores",
+          "titulo": "Listas de desarrollo del kernel",
+          "urlCanal": "https://subspace.kernel.org/vger.kernel.org.html",
+          "urlSuscripcion": "https://subspace.kernel.org/subscribing.html",
+          "metodoSuscripcion": "instrucciones_correo",
+          "urlFuente": "https://subspace.kernel.org/subscribing.html",
+          "verificadoEl": "2026-12-26",
+          "nota": "Elegir la lista en el directorio oficial. Las instrucciones explican correo, digest y lectura de archivos sin suscripción."
+        }
+      ]
+    },
+    {
+      "id": "openssl",
+      "nombre": "OpenSSL",
+      "coincidenciasExactas": [
+        "OpenSSL (analisis_riesgos)",
+        "OpenSSL"
+      ],
+      "estado": "verificado",
+      "canales": [
+        {
+          "id": "openssl-announce",
+          "tipo": "boletin",
+          "titulo": "openssl-announce",
+          "urlCanal": "https://openssl-library.org/community/mailinglists/",
+          "urlSuscripcion": "https://openssl-library.org/community/mailinglists/",
+          "metodoSuscripcion": "formulario_web",
+          "urlFuente": "https://openssl-library.org/community/mailinglists/",
+          "verificadoEl": "2026-12-26",
+          "nota": "La página oficial incluye un formulario de anuncios y enlaza sus listas."
+        },
+        {
+          "id": "openssl-project",
+          "tipo": "lista_desarrolladores",
+          "titulo": "openssl-project",
+          "urlCanal": "https://openssl-library.org/community/mailinglists/",
+          "urlSuscripcion": null,
+          "metodoSuscripcion": "no_verificado",
+          "urlFuente": "https://openssl-library.org/community/mailinglists/",
+          "verificadoEl": "2026-12-26",
+          "nota": "La página oficial enlaza el grupo para debate del proyecto. No se ha comprobado una URL directa de alta para este grupo."
+        }
+      ]
+    },
+    {
+      "id": "rsync",
+      "nombre": "rsync",
+      "coincidenciasExactas": [
+        "rsync/backup (datos)",
+        "rsync / backup tools"
+      ],
+      "estado": "verificado",
+      "canales": [
+        {
+          "id": "rsync",
+          "tipo": "lista_desarrolladores",
+          "titulo": "rsync · uso y desarrollo",
+          "urlCanal": "https://rsync.samba.org/lists.html",
+          "urlSuscripcion": "https://lists.samba.org/mailman/listinfo/rsync",
+          "metodoSuscripcion": "formulario_web",
+          "urlFuente": "https://rsync.samba.org/lists.html",
+          "verificadoEl": "2026-12-26",
+          "nota": "La lista incluye discusión sobre uso y desarrollo de rsync, no otros programas de copia."
+        },
+        {
+          "id": "rsync-announce",
+          "tipo": "boletin",
+          "titulo": "rsync-announce",
+          "urlCanal": "https://rsync.samba.org/lists.html",
+          "urlSuscripcion": "https://lists.samba.org/mailman/listinfo/rsync-announce",
+          "metodoSuscripcion": "formulario_web",
+          "urlFuente": "https://rsync.samba.org/lists.html",
+          "verificadoEl": "2026-12-26",
+          "nota": "Anuncios de versiones y avisos de seguridad. Es una lista de bajo volumen."
+        }
+      ]
+    },
+    {
+      "id": "mysql",
+      "nombre": "MySQL",
+      "coincidenciasExactas": [
+        "MySQL (datos)",
+        "PostgreSQL / MySQL"
+      ],
+      "estado": "verificado",
+      "canales": [
+        {
+          "id": "mysql-discussions",
+          "tipo": "foro_desarrolladores",
+          "titulo": "MySQL Community Discussions",
+          "urlCanal": "https://github.com/mysql/mysql-community/discussions",
+          "urlSuscripcion": null,
+          "metodoSuscripcion": "no_verificado",
+          "urlFuente": "https://dev.mysql.com/community/contributing/",
+          "verificadoEl": "2026-12-26",
+          "nota": "La guía de contribución identifica este foro de desarrollo; la URL de alta específica no se ha comprobado."
+        }
+      ]
+    },
+    {
+      "id": "certbot",
+      "nombre": "Certbot",
+      "coincidenciasExactas": [
+        "certbot (analisis_riesgos)",
+        "certbot / ACME client"
+      ],
+      "estado": "verificado",
+      "canales": [
+        {
+          "id": "certbot-chat",
+          "tipo": "foro_desarrolladores",
+          "titulo": "Certbot · EFF Mattermost",
+          "urlCanal": "https://opensource.eff.org/eff-open-source/channels/certbot",
+          "urlSuscripcion": null,
+          "metodoSuscripcion": "no_verificado",
+          "urlFuente": "https://certbot.eff.org/pages/contribute",
+          "verificadoEl": "2026-12-26",
+          "nota": "Canal de colaboradores enlazado en la guía oficial. No se ha comprobado un formulario directo de suscripción."
+        },
+        {
+          "id": "certbot-forum",
+          "tipo": "foro_usuarios",
+          "titulo": "Comunidad Let’s Encrypt / Certbot",
+          "urlCanal": "https://community.letsencrypt.org/",
+          "urlSuscripcion": null,
+          "metodoSuscripcion": "no_verificado",
+          "urlFuente": "https://certbot.eff.org/pages/contribute",
+          "verificadoEl": "2026-12-26",
+          "nota": "Foro de ayuda enlazado por Certbot; no constituye por sí solo un canal de anuncios de desarrolladores."
+        }
+      ]
+    }
+  ]
+}

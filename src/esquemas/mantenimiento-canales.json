@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fox Malapinta · canales de mantenimiento",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "formato",
+    "descripcion",
+    "proyectos"
+  ],
+  "properties": {
+    "formato": {
+      "const": "fox-guild.mantenimiento-canales.v1"
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "proyectos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "nombre",
+          "coincidenciasExactas",
+          "estado",
+          "canales"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "coincidenciasExactas": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "maxItems": 40
+          },
+          "estado": {
+            "enum": [
+              "verificado",
+              "sin_canal_verificado"
+            ]
+          },
+          "canales": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "tipo",
+                "titulo",
+                "urlCanal",
+                "urlSuscripcion",
+                "metodoSuscripcion",
+                "urlFuente",
+                "verificadoEl",
+                "nota"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+                },
+                "tipo": {
+                  "enum": [
+                    "boletin",
+                    "lista_desarrolladores",
+                    "foro_desarrolladores",
+                    "foro_usuarios",
+                    "rss",
+                    "avisos"
+                  ]
+                },
+                "titulo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 180
+                },
+                "urlCanal": {
+                  "type": "string",
+                  "maxLength": 1000,
+                  "pattern": "^https://[A-Za-z0-9.-]+(?:/[^\\s<>?@\\\\]*)?$",
+                  "format": "uri"
+                },
+                "urlSuscripcion": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "maxLength": 1000,
+                      "pattern": "^https://[A-Za-z0-9.-]+(?:/[^\\s<>?@\\\\]*)?$",
+                      "format": "uri"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "metodoSuscripcion": {
+                  "enum": [
+                    "formulario_web",
+                    "instrucciones_correo",
+                    "rss",
+                    "no_verificado"
+                  ]
+                },
+                "urlFuente": {
+                  "type": "string",
+                  "maxLength": 1000,
+                  "pattern": "^https://[A-Za-z0-9.-]+(?:/[^\\s<>?@\\\\]*)?$",
+                  "format": "uri"
+                },
+                "verificadoEl": {
+                  "type": "string",
+                  "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$",
+                  "format": "date"
+                },
+                "nota": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 600
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "metodoSuscripcion": {
+                        "const": "no_verificado"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "urlSuscripcion": {
+                        "type": "null"
+                      }
+                    }
+                  },
+                  "else": {
+                    "properties": {
+                      "urlSuscripcion": {
+                        "type": "string",
+                        "maxLength": 1000,
+                        "pattern": "^https://[A-Za-z0-9.-]+(?:/[^\\s<>?@\\\\]*)?$",
+                        "format": "uri"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "maxItems": 20
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "estado": {
+                  "const": "verificado"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "canales": {
+                  "minItems": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "canales": {
+                  "maxItems": 0
+                }
+              }
+            }
+          }
+        ]
+      },
+      "maxItems": 200
+    }
+  }
+}

@@ -1,1 +1,10 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "formato": "fox-guild.casos-formativos-144.v1",
+  "descripcion": "144 casos base formativos multidisciplinares (datos, sistemas, monitorización, análisis de riesgos) para árboles de María. Escala √144=12. Ficción educativa.",
+  "fecha": "2026-12-26",
+  "total": 144,
+  "casos": [
+    {"codigo": "FORM-001", "disciplinaPrincipal": "datos", "disciplinasCruzadas": ["sistemas", "monitorizacion"], "titulo": "Caso formativo 001 · datos", "resumen": "Escenario educativo 1 centrado en datos con cruce multidisciplinar para árbol formativo.", "pendiente": "¿Qué evidencia observable permite distinguir hecho, duda y comprobación reproducible?", "medida": "Registrar la observación, contrastar con la fuente de referencia y anotar el resultado de la prueba de laboratorio.", "prioridad": "alta", "tableroSugerido": "1-1"},
+    {"codigo": "FORM-002", "disciplinaPrincipal": "sistemas", "disciplinasCruzadas": ["monitorizacion", "analisis_riesgos"], "titulo": "Caso formativo 002 · sistemas", "resumen": "Escenario educativo 2 centrado en sistemas con cruce multidisciplinar para árbol formativo.", "pendiente": "¿Qué evidencia observable permite distinguir hecho, duda y comprobación reproducible?", "medida": "Registrar la observación, contrastar con la fuente de referencia y anotar el resultado de la prueba de laboratorio.", "prioridad": "alta", "tableroSugerido": "1-2"}
+  ]
+}

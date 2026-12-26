@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Build a distinct native preview. The Sites and standalone builds stay intact."""
+import hashlib, json, pathlib, shutil, subprocess, sys
+root=pathlib.Path(__file__).resolve().parent.parent
+subprocess.run([sys.executable,str(root/'build.py')],check=True)
+src=root/'public'
+out=root/'public-native'
+if out.is_symlink(): raise RuntimeError('Unexpected output link')
+if out.exists(): shutil.rmtree(out)
+shutil.copytree(src,out)
+p=out/'datos.js'
+prefix,raw=p.read_text().split('const GUILD=',1)
+d=json.loads(raw.rstrip().removesuffix(';'))
+labels={
+'es':('Entrar en Camelot','La identidad de acceso local y el cuaderno no se eliminan.'),
+'ca':('Entra a Camelot','La identitat d’accés local i el quadern no s’eliminen.'),
+'fr':('Se connecter à Camelot','L’identité locale et le carnet restent intacts.'),
+'en':('Sign in to Camelot','The local login and notebook remain intact.')
+}
+for lang,(label,erase) in labels.items():
+    d['ui'][lang]['proto']=d['ui'][lang]['proto'].replace('G1.10','G1.11 Camelot RC1')
+    c=d['ui'][lang]['cuenta']
+    c['signIn']=label
+    c['erase']=c['erase'].replace(
+        {'es':'La cuenta de ChatGPT y el cuaderno local seguirán intactos.',
+        'ca':'El compte de ChatGPT i el quadern local es mantindran intactes.',
+        'fr':'Le compte ChatGPT et le carnet local resteront intacts.',
+        'en':'Your ChatGPT account and local notebook will stay intact.'}[lang],erase)
+    (out/'i18n'/f'{lang}.json').write_text(json.dumps(d['ui'][lang],ensure_ascii=False,indent=2)+'\n')
+p.write_text(prefix+'const GUILD='+json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';')
+for name in ('cuentas.js','libros.js'):
+    p=out/name
+    p.write_text(p.read_text().replace('/signin-with-chatgpt','/auth/login').replace('/signout-with-chatgpt','/auth/logout'))
+p=out/'app.js'
+p.write_text(p.read_text().replace('Fox Malapinta Guild · G1.10','Fox Malapinta Guild · G1.11 Camelot RC1'))
+p=out/'manifiesto.json'
+m=json.loads(p.read_text())
+m['edicion']='G1.11-camelot-rc1'
+m['archivos']={f.relative_to(out).as_posix():hashlib.sha256(f.read_bytes()).hexdigest()
+    for f in sorted(out.rglob('*')) if f.is_file() and f!=p}
+p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+print('Native preview:',out,len(m['archivos'])+1,'files')

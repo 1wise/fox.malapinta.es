@@ -1,0 +1,32 @@
+[Unit]
+Description=Fox Malapinta Guild - Camelot private staging
+After=network.target
+
+[Service]
+Type=simple
+User=foxguild
+Group=foxguild
+WorkingDirectory=/opt/fox-guild/stage
+Environment=GUILD_DB=/var/lib/fox-guild-stage/guild.sqlite
+Environment=GUILD_ORIGIN=http://127.0.0.1:8046
+Environment=GUILD_PORT=8046
+Environment=GUILD_AVATAR_LOCAL=0
+ExecStart=/usr/bin/node /opt/fox-guild/stage/camelot/server.mjs
+StateDirectory=fox-guild-stage
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+IPAddressDeny=any
+IPAddressAllow=localhost
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

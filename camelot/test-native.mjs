@@ -53,7 +53,7 @@ try{
     headers:{connection:'close',origin,'Content-Type':'application/x-www-form-urlencoded'},
     body:new URLSearchParams({login:'test-owner',password:'not-a-valid-credential'})});
   assert.equal(wrong.status,401);assert.equal(wrong.headers.get('set-cookie'),null);
-  const aUser=await login('test-alice',aSecret),bUser=await login('test-bob',bSecret),owner=await login('test-owner',ownerSecret);
+  let aUser=await login('test-alice',aSecret),bUser=await login('test-bob',bSecret),owner=await login('test-owner',ownerSecret);
   assert.equal((await get('/')).status,200);
   assert.equal((await get('/cuenta/')).status,200);
   assert.equal((await get('/.git/config')).status,404);
@@ -83,8 +83,13 @@ try{
   assert.equal((await get('/api/guild?view=books&scope=mine&id='+id,owner)).status,404);
   assert.equal((await get('/api/guild?view=books&scope=mine&id='+id,aUser)).status,200);
   await post('/api/avatar',{},null,503);
+  await stop();app=crear({dbPath,origin});await start();
+  assert.equal((await me(aUser)).yo.estado,'active');
   const copy=join(temp,'backup.sqlite');await copia(app.db,copy);
+  assert.equal((await me(aUser)).yo.estado,'active'); // snapshot never logs out live account
   await stop();app=crear({dbPath:copy,origin});await start();
+  for(const stale of [aUser,bUser,owner])assert.deepEqual(await me(stale),{auth:false});
+  aUser=await login('test-alice',aSecret);bUser=await login('test-bob',bSecret);owner=await login('test-owner',ownerSecret);
   assert.equal((await me(aUser)).yo.estado,'active');
   assert.equal((await (await get('/api/guild?view=books&scope=mine&id='+id,aUser)).json()).libro.texto,libro.texto);
   assert.equal((await get('/api/guild?view=books&scope=mine&id='+id,bUser)).status,404);

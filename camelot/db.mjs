@@ -1,8 +1,8 @@
 // G1.11-camelot-rc1 | https://www.alawise.es/1-s
 import {DatabaseSync, backup} from 'node:sqlite';
-import {readFileSync, readdirSync, chmodSync} from 'node:fs';
+import {readFileSync, readdirSync, chmodSync, mkdtempSync, rmSync, linkSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
-import {resolve} from 'node:path';
+import {resolve,dirname,join} from 'node:path';
 const migrations=fileURLToPath(new URL('../drizzle/',import.meta.url));
 export function abrir(path){
   process.umask(0o077);
@@ -49,6 +49,19 @@ export function abrir(path){
   return {db,DB};
 }
 export async function copia(db,path){
-  await backup(db,resolve(path));
-  chmodSync(resolve(path),0o600);
+  // Complete and sanitize a private snapshot before publishing its filename.
+  // Do not change the live sessions. A disaster restore must require sign-in.
+  const target=resolve(path), tmp=mkdtempSync(join(dirname(target),'.fox-backup-'));
+  const staging=join(tmp,'snapshot.sqlite');
+  try {
+    await backup(db,staging);
+    chmodSync(staging,0o600);
+    const archived=new DatabaseSync(staging);
+    try {
+      archived.exec('PRAGMA journal_mode=DELETE; PRAGMA secure_delete=ON; DELETE FROM local_session; VACUUM;');
+      if(archived.prepare('PRAGMA integrity_check').get().integrity_check!=='ok'||archived.prepare('PRAGMA foreign_key_check').all().length)
+        throw Error('Invalid snapshot');
+    } finally {archived.close()}
+    linkSync(staging,target); // refuses to overwrite any existing backup
+  } finally {rmSync(tmp,{recursive:true,force:true})}
 }

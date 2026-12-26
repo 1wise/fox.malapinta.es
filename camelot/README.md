@@ -36,7 +36,7 @@ for t in test-guild.mjs test-libros.mjs test-oficio.mjs test-avatar.mjs test-col
 El primer test arranca HTTP local, crea identidades ficticias, activa titular,
 aprueba aprendices, deposita un libro, intenta leerlo con otro aprendiz y con
 el titular, rechaza una cabecera de identidad falsificada y un origen ajeno,
-restaura una copia SQLite y verifica que se conserva el libro, cierra y rota
+reinicia, restaura una copia SQLite, exige nuevo acceso y verifica que se conserva el libro, cierra y rota
 sesiones. No prueba la UI en el navegador real ni la configuración de Fedora.
 
 ## Instalar en Camelot exclusivamente para pruebas privadas
@@ -93,7 +93,7 @@ sudo -u foxguild env GUILD_DB=/var/lib/fox-guild-stage/guild.sqlite \
  node /opt/fox-guild/stage/camelot/admin.mjs backup /var/lib/fox-guild-stage/backup/ensayo.sqlite
 ```
 
-SQLite backup API garantiza una copia consistente aun con WAL. No copiar sólo
+SQLite backup API garantiza una copia consistente aun con WAL. La copia se sanea sin sesiones, sin interrumpir las sesiones vivas. Al recuperar una copia antigua se exige nuevo acceso y hay que reconciliar las rotaciones de credenciales, bajas y decisiones de permisos posteriores a esa copia antes de reabrir. No copiar sólo
 el .sqlite vivo con cp. La copia contiene identidades, depósitos y verificadores:
 mantener permisos 0600 y no subirla a Git. La RC restaura y prueba sobre otra
 base; no sustituir una base activa sin detener el servicio y validar la copia.
@@ -113,3 +113,21 @@ La RC no constituye un servicio de identidad auditado ni listo para registro
 público. El acceso público nativo necesitará una configuración Nginx de proxy
 con HTTPS, límites de peticiones, sin cabeceras de identidad externas y con
 un plan de rollback.
+
+## Producción: distinguir publicación, datos y retorno
+
+La unidad `fox-guild.service` usa un árbol raíz y una base nueva, separados del
+ensayo, y escucha sólo en 127.0.0.1:8047. La plantilla Nginx
+`fox.malapinta.es.nginx.conf` conserva el challenge ACME y el certificado
+existentes; revisar su compatibilidad con la configuración local antes de
+activarla. Con SELinux activo, verificar el permiso de proxy necesario para
+ese destino local; no deshabilitar SELinux ni abrir el puerto en el firewall.
+La ingestión externa de Avatar permanece deshabilitada.
+
+La apertura inicial es sólo por credenciales aleatorias emitidas por consola;
+no es autorregistro público. Sites conserva sus datos y no se importa de forma
+implícita. Resolver primero cualquier perfil o depósito real existente allí.
+Después de habilitar datos reales en Camelot, un rollback de código o routing
+no debe sustituir ni recuperar una base antigua ni dirigir silenciosamente a
+otro servicio de identidad. Cerrar temporalmente las escrituras de cuenta si
+el backend no está disponible; preservar la SQLite actual.

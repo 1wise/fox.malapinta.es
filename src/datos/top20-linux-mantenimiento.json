@@ -1,0 +1,207 @@
+{
+  "formato": "fox-guild.top20-linux-mantenimiento.v1",
+  "descripcion": "20 piezas críticas del entorno Linux con asistencia educativa de mantenimiento y sucesión. Ficción propia o patrones públicos para uso local.",
+  "fecha": "2026-12-26",
+  "piezas": [
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-01",
+      "nombre": "Linux Kernel (ramas LTS)",
+      "categoria": "kernel",
+      "estadoMantenimiento": "lts",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Ramas antiguas alcanzan EOL con CVE sin parche upstream", "Backports de distro no equivalen a kernel.org"],
+      "accionesEducativas": ["Comprobar uname -r", "Contrastar con ciclo de vida de la distro", "Verificar aplicación de parches vía repositorio"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-02",
+      "nombre": "OpenSSL",
+      "categoria": "crypto",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Versiones fuera de soporte dejan de recibir análisis", "Dependencia en imágenes de contenedor"],
+      "accionesEducativas": ["Identificar versión instalada o en imagen", "Contrastar con aviso del proyecto y de la distro"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-03",
+      "nombre": "systemd",
+      "categoria": "init",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Cambios en unidades pueden romper servicios", "Dependencia central de arranque y gestión"],
+      "accionesEducativas": ["Revisar unidades personalizadas", "Comprobar journal por fallos de arranque"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-04",
+      "nombre": "OpenSSH",
+      "categoria": "acceso",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Configuraciones antiguas permiten autenticación débil", "CVE en versiones no actualizadas"],
+      "accionesEducativas": ["Revisar sshd_config", "Verificar versión y autenticación por clave"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-05",
+      "nombre": "glibc",
+      "categoria": "librerías",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 4, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Vulnerabilidades afectan a casi todo el sistema", "Actualizaciones requieren reinicio o cuidado"],
+      "accionesEducativas": ["Comprobar versión de glibc", "Contrastar con avisos de la distro"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-06",
+      "nombre": "sudo",
+      "categoria": "acceso",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Reglas demasiado permisivas", "CVE de elevación"],
+      "accionesEducativas": ["Revisar /etc/sudoers y drop-ins", "Verificar versión"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-07",
+      "nombre": "PAM",
+      "categoria": "acceso",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Configuración incorrecta bloquea o permite acceso", "Módulos desactualizados"],
+      "accionesEducativas": ["Revisar archivos en /etc/pam.d", "Probar autenticación en laboratorio"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-08",
+      "nombre": "iptables / nftables",
+      "categoria": "networking",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Reglas abiertas por error", "Migración incompleta de iptables a nftables"],
+      "accionesEducativas": ["Listar reglas activas", "Documentar origen de cada regla"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-09",
+      "nombre": "rsyslog / journald",
+      "categoria": "logging",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Logs se llenan o se rotan demasiado pronto", "Pérdida de evidencia"],
+      "accionesEducativas": ["Verificar retención", "Comprobar que se registran eventos de auth"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-10",
+      "nombre": "cron / systemd timers",
+      "categoria": "scheduling",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 1, "planSucesion": "ausente"},
+      "riesgosPrincipales": ["Tareas críticas dejan de ejecutarse", "Scripts con bus factor 1"],
+      "accionesEducativas": ["Listar crontabs y timers", "Verificar última ejecución exitosa"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-11",
+      "nombre": "Docker / containerd",
+      "categoria": "contenedores",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Imágenes con paquetes EOL", "Runtime desactualizado"],
+      "accionesEducativas": ["Revisar imágenes base", "Comprobar versión del runtime"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-12",
+      "nombre": "Nginx / Apache",
+      "categoria": "web",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Configuración TLS débil", "Módulos desactualizados"],
+      "accionesEducativas": ["Revisar configuración TLS", "Verificar versión y módulos"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-13",
+      "nombre": "PostgreSQL / MySQL",
+      "categoria": "datos",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Versiones fuera de soporte", "Backups no probados"],
+      "accionesEducativas": ["Comprobar versión", "Verificar última copia de seguridad restaurable"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-14",
+      "nombre": "GRUB / bootloader",
+      "categoria": "arranque",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Actualización rompe el arranque", "Configuración incorrecta"],
+      "accionesEducativas": ["Verificar configuración de arranque", "Probar recuperación en laboratorio"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-15",
+      "nombre": "SELinux / AppArmor",
+      "categoria": "seguridad",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Políticas en modo permisivo", "Denegaciones no revisadas"],
+      "accionesEducativas": ["Comprobar modo (enforcing)", "Revisar logs de denegaciones"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-16",
+      "nombre": "fail2ban / CrowdSec",
+      "categoria": "protección",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 1, "planSucesion": "ausente"},
+      "riesgosPrincipales": ["No está activo", "Reglas desactualizadas"],
+      "accionesEducativas": ["Verificar estado del servicio", "Revisar bans recientes"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-17",
+      "nombre": "certbot / ACME client",
+      "categoria": "certificados",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Renovación automática falla", "Certificados caducados"],
+      "accionesEducativas": ["Comprobar certificados y fechas", "Probar renovación en laboratorio"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-18",
+      "nombre": "rsync / backup tools",
+      "categoria": "backup",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 1, "planSucesion": "ausente"},
+      "riesgosPrincipales": ["Scripts personalizados sin mantenedor", "Copias no verificadas"],
+      "accionesEducativas": ["Revisar scripts de backup", "Probar restauración de muestra"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-19",
+      "nombre": "udev / hardware rules",
+      "categoria": "hardware",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
+      "riesgosPrincipales": ["Reglas personalizadas dejan de funcionar", "Dispositivos no reconocidos"],
+      "accionesEducativas": ["Revisar reglas en /etc/udev", "Probar dispositivos críticos"]
+    },
+    {
+      "schema": "fox-guild.linux-critica.v1",
+      "codigo": "LINUX-20",
+      "nombre": "Civil Infrastructure Platform (CIP) kernel",
+      "categoria": "industrial",
+      "estadoMantenimiento": "activo",
+      "factorSucesion": {"busFactor": 5, "planSucesion": "documentado"},
+      "riesgosPrincipales": ["Dependencia de continuidad de miembros", "Soporte limitado a configuraciones concretas"],
+      "accionesEducativas": ["Comparar modelo SLTS con LTS estándar", "Registrar fecha de fin de soporte prevista"]
+    }
+  ]
+}

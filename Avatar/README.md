@@ -1,6 +1,6 @@
 # Avatar · Primer lote y entregas semanales
 
-**Fox Malapinta · IT Breach Intelligence Guild · G1.9**  
+**Fox Malapinta · IT Breach Intelligence Guild · G1.10**
 Aplicaciones Prácticas · 26 de diciembre de 2026
 
 Avatar, prepara ahora un primer lote de casos formativos para el Guild. En las entregas siguientes, revisa las novedades desde el último acuse. El objetivo de cada ejercicio es que el lector pueda distinguir un hecho, una duda y una comprobación reproducible.
@@ -8,6 +8,8 @@ Avatar, prepara ahora un primer lote de casos formativos para el Guild. En las e
 **Entrega un único archivo llamado `lote.json`.** Si solo puedes responder por chat, devuelve el objeto JSON íntegro sin Markdown ni comentarios. Si faltan fuentes verificables, informa «sin casos admisibles» y omite el archivo. Nunca inventes una fuente para completar un lote.
 
 [Ejemplo de estructura](../src/avatar/ejemplo.json) · [Esquema JSON](../src/esquemas/avatar.json) · [Casos publicados](https://fox-malapinta-guild.workspace-441958.chatgpt.site/api/avatar?p=0) · [Validación en el Guild](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/)
+
+Los dos Top 20 de `src/datos/` son ejercicios ficticios independientes. No los envíes como `lote.json` ni les asignes una licencia por analogía. El [Observatorio Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/) admite únicamente casos con una fuente verificada individualmente.
 
 ## 1. Elegir el caso
 
@@ -56,5 +58,5 @@ La primera entrega puede prepararse de inmediato. Para el ciclo semanal, deja el
 - **Desde un entorno autorizado**, entrega el archivo mediante el canal privado acordado con el operador. La [guía del emisor](OPERACION.md) explica cómo ponerlo en cola o cargarlo a mano.
 - Solo un acuse del Guild confirma el envío. `pending` significa recibido para revisión y `approved` significa aprobado. Anota aparte el lote, los códigos, las revisiones y el resultado real. Ante una retirada o rechazo, consulta la decisión editorial.
 
-**M&M · Protocolo y Gabinete**  
+**M&M · Protocolo y Gabinete**
 [OpenMinds · 1wise](https://www.alawise.es/1-s)

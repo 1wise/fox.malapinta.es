@@ -1,4 +1,4 @@
-// Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
+// Timestamp: 2026-12-26 | Version: G1.10 | Author & Credits: https://www.alawise.es/1-s
 'use strict';
 // Preview and publication have separate containers. No local file, account
 // detail or pending draft is ever stored in the shared practice catalog.
@@ -8,13 +8,14 @@ const Canal=(()=>{
     return `<div class="intro intro-oficio"><div><h1>${t.avatar}</h1><p>${a.lead}</p></div>
       ${archivo?externo(sede+'avatar/',t.webGet,'text'):link('account',t.account,'text','account')}</div>
       <div class="av" id="av"><div class="split"><div>
+      <section class="box"><h2>${a.public}</h2>
+        <div id="av-public" aria-live="polite">${archivo?a.offline:t.cuenta.wait}</div></section>
       <section class="box av-check"><h2>${a.validate}</h2><p>${a.hint}</p>
         <div class="actions"><button class="btn red" data-av="file">${icon('upload')}${a.choose}</button>
         <input type="file" accept=".json,application/json" hidden id="av-file">
         <button class="btn" data-av="example">${icon('checklist')}${a.example}</button></div>
         <div id="av-preview" aria-live="polite"></div>
-      </section><section class="box"><h2>${a.public}</h2>
-        <div id="av-public" aria-live="polite">${archivo?a.offline:t.cuenta.wait}</div></section>
+      </section>
         </div><aside><section class="box av-kit"><div class="av-mark">CC BY 4.0</div><h2>${a.kit}</h2>
         <p>${a.info}</p><div class="actions">
         ${archivo?externo(sede+'avatar/kit.zip',a.get+' · ZIP','btn'):`<a download href="/avatar/kit.zip" class="btn">${icon('download')}${a.get} · ZIP</a>`}
@@ -43,7 +44,7 @@ const Canal=(()=>{
         <div class="av-source"><b>${t.origin} · ${esc(f.autor)}</b><p>${ref(f.url,f.titulo)}</p>
         <p>${externo(f.urlLicencia,f.licencia)} · ${ref(f.prueba,a.proof)}</p>
         <p>${a.changes} · ${esc(f.cambios)}</p><p>${esc(f.avisos)}</p>
-        <p>${t.theme} · ${esc(t[c.categoria]||a[c.categoria])} · ${c.idioma.toUpperCase()}</p></div>
+        <p>${t.theme} · ${esc(c.categoria==='linux'?t.maintenance:t[c.categoria]||a[c.categoria])} · ${c.idioma.toUpperCase()}</p></div>
         ${publica?boton('download',t.file,c.codigo,'text'):''}</details>`;
     }
     async function api(url,pet){
@@ -57,7 +58,7 @@ const Canal=(()=>{
       try{
         const d=await api('/api/avatar?p='+p);
         actual=el.id==='av'?d.casos:d.casos.slice(0,3);
-        zona.innerHTML=(actual.length?actual.map(c=>ficha(c,true)).join(''):`<p>${a.empty}</p>`)
+        zona.innerHTML=(actual.length?actual.map((c,i)=>ficha(c,true,el.id==='av'&&i===0)).join(''):`<p>${a.empty}</p>`)
           +(el.id==='av'?nav(d,'public'):link('avatar',t.avatar,'text','external'));
       }catch{zona.textContent=a.err}
     }

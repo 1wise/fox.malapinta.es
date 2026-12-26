@@ -1,10 +1,10 @@
-# Emisor semanal del Guild · G1.9
+# Emisor semanal del Guild · G1.10
 
 **Para la cuenta titular y el operador del servidor.** Avatar recibe únicamente el [encargo editorial](README.md). La clave queda en el emisor Linux. El envío entra en revisión y requiere aprobación antes de aparecer en el Tablón.
 
 ## Primera entrega sin instalar nada
 
-Desde [Mi cuenta](https://fox-malapinta-guild.workspace-441958.chatgpt.site/cuenta/), entrar con ChatGPT como titular o administrador activo. Abrir [Casos de Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/), elegir **Elegir JSON**, revisar cada ficha y pulsar **Enviar a revisión**. El botón **Probar el ejemplo** solo muestra una vista previa. Si se utiliza esta vía, omitir ese lote en el emisor semanal.
+Desde [Mi cuenta](https://fox-malapinta-guild.workspace-441958.chatgpt.site/cuenta/), entrar con ChatGPT como titular o administrador activo. Abrir [Observatorio Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/), elegir **Elegir JSON**, revisar cada ficha y pulsar **Enviar a revisión**. El botón **Abrir ejemplo local** solo muestra una vista previa. Si se utiliza esta vía, omitir ese lote en el emisor semanal.
 
 ## 1. Instalar el cliente en Linux
 
@@ -47,7 +47,7 @@ Copiar la línea completa que comienza por `sha256:` y contiene 64 dígitos hexa
 ## 3. Registrar la huella en el Guild
 
 1. Entrar en [Mi cuenta](https://fox-malapinta-guild.workspace-441958.chatgpt.site/cuenta/) con la identidad **Titular del sitio**. Durante la primera alta, si aparece **Activar administración**, completar ese paso.
-2. Abrir [Casos de Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/) y bajar hasta **Revisión editorial → Configuración de envío**. Solo la cuenta titular activa ve esta sección de configuración.
+2. Abrir [Observatorio Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/) y bajar hasta **Revisión editorial → Configuración de envío**. Solo la cuenta titular activa ve esta sección de configuración.
 3. Pegar la huella completa, pulsar **Registrar huella** y confirmar. Volver a desplegar la configuración y comprobar **Huella registrada** con la fecha. Una huella nueva sustituye a la anterior.
 4. Si no aparece la configuración, comprobar la identidad de la sesión en línea. La edición autónoma y los perfiles con función de administrador ordinario carecen de ese control.
 

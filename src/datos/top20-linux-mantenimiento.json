@@ -1,7 +1,8 @@
 {
   "formato": "fox-guild.top20-linux-mantenimiento.v1",
-  "descripcion": "20 piezas críticas del entorno Linux con asistencia educativa de mantenimiento y sucesión. Ficción propia o patrones públicos para uso local.",
+  "descripcion": "20 prácticas de continuidad en un laboratorio ficticio. Los nombres identifican tecnologías reales. El estado, el factor de sucesión y el plan describen solo al equipo simulado del ejercicio.",
   "fecha": "2026-12-26",
+  "demo": true,
   "piezas": [
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -10,8 +11,10 @@
       "categoria": "kernel",
       "estadoMantenimiento": "lts",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
-      "riesgosPrincipales": ["Ramas antiguas alcanzan EOL con CVE sin parche upstream", "Backports de distro no equivalen a kernel.org"],
-      "accionesEducativas": ["Comprobar uname -r", "Contrastar con ciclo de vida de la distro", "Verificar aplicación de parches vía repositorio"]
+      "riesgosPrincipales": ["La rama del laboratorio se acerca al fin de su soporte", "La versión puede ocultar correcciones incorporadas por la distribución"],
+      "accionesEducativas": ["Registrar la versión del núcleo en ejecución y la revisión completa del paquete", "Comprobar el calendario de soporte de la distribución", "Cotejar el aviso aplicable con el historial de correcciones del paquete"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -21,7 +24,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Versiones fuera de soporte dejan de recibir análisis", "Dependencia en imágenes de contenedor"],
-      "accionesEducativas": ["Identificar versión instalada o en imagen", "Contrastar con aviso del proyecto y de la distro"]
+      "accionesEducativas": ["Identificar versión instalada o en imagen", "Contrastar con aviso del proyecto y de la distro"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -31,7 +36,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Cambios en unidades pueden romper servicios", "Dependencia central de arranque y gestión"],
-      "accionesEducativas": ["Revisar unidades personalizadas", "Comprobar journal por fallos de arranque"]
+      "accionesEducativas": ["Revisar unidades personalizadas", "Comprobar journal por fallos de arranque"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -41,7 +48,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Configuraciones antiguas permiten autenticación débil", "CVE en versiones no actualizadas"],
-      "accionesEducativas": ["Revisar sshd_config", "Verificar versión y autenticación por clave"]
+      "accionesEducativas": ["Revisar sshd_config", "Verificar versión y autenticación por clave"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -51,7 +60,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 4, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Vulnerabilidades afectan a casi todo el sistema", "Actualizaciones requieren reinicio o cuidado"],
-      "accionesEducativas": ["Comprobar versión de glibc", "Contrastar con avisos de la distro"]
+      "accionesEducativas": ["Comprobar versión de glibc", "Contrastar con avisos de la distro"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -61,7 +72,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Reglas demasiado permisivas", "CVE de elevación"],
-      "accionesEducativas": ["Revisar /etc/sudoers y drop-ins", "Verificar versión"]
+      "accionesEducativas": ["Revisar /etc/sudoers y drop-ins", "Verificar versión"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -71,7 +84,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Configuración incorrecta bloquea o permite acceso", "Módulos desactualizados"],
-      "accionesEducativas": ["Revisar archivos en /etc/pam.d", "Probar autenticación en laboratorio"]
+      "accionesEducativas": ["Revisar archivos en /etc/pam.d", "Probar autenticación en laboratorio"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -81,7 +96,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Reglas abiertas por error", "Migración incompleta de iptables a nftables"],
-      "accionesEducativas": ["Listar reglas activas", "Documentar origen de cada regla"]
+      "accionesEducativas": ["Listar reglas activas", "Documentar origen de cada regla"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -91,7 +108,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Logs se llenan o se rotan demasiado pronto", "Pérdida de evidencia"],
-      "accionesEducativas": ["Verificar retención", "Comprobar que se registran eventos de auth"]
+      "accionesEducativas": ["Verificar retención", "Comprobar que se registran eventos de auth"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -101,7 +120,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 1, "planSucesion": "ausente"},
       "riesgosPrincipales": ["Tareas críticas dejan de ejecutarse", "Scripts con bus factor 1"],
-      "accionesEducativas": ["Listar crontabs y timers", "Verificar última ejecución exitosa"]
+      "accionesEducativas": ["Inventariar las tareas programadas y su finalidad", "Comprobar el último resultado satisfactorio y el próximo horario", "Pedir a otra persona que reproduzca la comprobación con la ficha disponible"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -111,7 +132,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Imágenes con paquetes EOL", "Runtime desactualizado"],
-      "accionesEducativas": ["Revisar imágenes base", "Comprobar versión del runtime"]
+      "accionesEducativas": ["Revisar imágenes base", "Comprobar versión del runtime"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -121,7 +144,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Configuración TLS débil", "Módulos desactualizados"],
-      "accionesEducativas": ["Revisar configuración TLS", "Verificar versión y módulos"]
+      "accionesEducativas": ["Revisar configuración TLS", "Verificar versión y módulos"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -131,7 +156,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 3, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Versiones fuera de soporte", "Backups no probados"],
-      "accionesEducativas": ["Comprobar versión", "Verificar última copia de seguridad restaurable"]
+      "accionesEducativas": ["Comprobar versión", "Verificar última copia de seguridad restaurable"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -141,7 +168,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Actualización rompe el arranque", "Configuración incorrecta"],
-      "accionesEducativas": ["Verificar configuración de arranque", "Probar recuperación en laboratorio"]
+      "accionesEducativas": ["Verificar configuración de arranque", "Probar recuperación en laboratorio"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -151,7 +180,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Políticas en modo permisivo", "Denegaciones no revisadas"],
-      "accionesEducativas": ["Comprobar modo (enforcing)", "Revisar logs de denegaciones"]
+      "accionesEducativas": ["Identificar el mecanismo activo en el laboratorio y el modo de la política o perfil aplicable", "Contrastar una denegación de prueba con el comportamiento previsto sin desactivar las protecciones"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -160,8 +191,10 @@
       "categoria": "protección",
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 1, "planSucesion": "ausente"},
-      "riesgosPrincipales": ["No está activo", "Reglas desactualizadas"],
-      "accionesEducativas": ["Verificar estado del servicio", "Revisar bans recientes"]
+      "riesgosPrincipales": ["El servicio previsto podría estar detenido en el laboratorio", "El equipo de relevo desconoce las excepciones vigentes"],
+      "accionesEducativas": ["Comprobar el estado del servicio elegido", "Revisar bloqueos y excepciones en registros ficticios", "Documentar cómo puede el relevo reconocer un bloqueo indebido y recuperar el acceso autorizado"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -171,7 +204,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Renovación automática falla", "Certificados caducados"],
-      "accionesEducativas": ["Comprobar certificados y fechas", "Probar renovación en laboratorio"]
+      "accionesEducativas": ["Comprobar certificados y fechas", "Probar renovación en laboratorio"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -181,7 +216,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 1, "planSucesion": "ausente"},
       "riesgosPrincipales": ["Scripts personalizados sin mantenedor", "Copias no verificadas"],
-      "accionesEducativas": ["Revisar scripts de backup", "Probar restauración de muestra"]
+      "accionesEducativas": ["Identificar la tarea de copia, su alcance y su última ejecución", "Restaurar una muestra ficticia en una ubicación aislada", "Comparar la muestra con el original y dejar al relevo el resultado y el tiempo empleado"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -191,7 +228,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 2, "planSucesion": "informal"},
       "riesgosPrincipales": ["Reglas personalizadas dejan de funcionar", "Dispositivos no reconocidos"],
-      "accionesEducativas": ["Revisar reglas en /etc/udev", "Probar dispositivos críticos"]
+      "accionesEducativas": ["Revisar reglas en /etc/udev", "Probar dispositivos críticos"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     },
     {
       "schema": "fox-guild.linux-critica.v1",
@@ -201,7 +240,9 @@
       "estadoMantenimiento": "activo",
       "factorSucesion": {"busFactor": 5, "planSucesion": "documentado"},
       "riesgosPrincipales": ["Dependencia de continuidad de miembros", "Soporte limitado a configuraciones concretas"],
-      "accionesEducativas": ["Comparar modelo SLTS con LTS estándar", "Registrar fecha de fin de soporte prevista"]
+      "accionesEducativas": ["Comparar modelo SLTS con LTS estándar", "Registrar fecha de fin de soporte prevista"],
+      "demo": true,
+      "ambito": "laboratorio-simulado"
     }
   ]
 }

@@ -1,12 +1,22 @@
 # Fox Malapinta · IT Breach Intelligence Guild
 
-**Edición G1.9 · 26 de diciembre de 2026**
+**Edición G1.10 · 26 de diciembre de 2026**
 
 El Guild es una institución independiente dedicada al análisis defensivo. La distinción honorífica del juego es independiente de los permisos del Guild. La distribución incluye el servidor de cuentas, el esquema vacío de la base de datos y los materiales educativos. Los proyectos externos conservan su propia distribución.
 
 [Sitio público](https://fox-malapinta-guild.workspace-441958.chatgpt.site/) · [Descargas](https://fox-malapinta-guild.workspace-441958.chatgpt.site/descargas/) · [Academia del Guild](https://fox-malapinta-guild.workspace-441958.chatgpt.site/academia/)
 
-## Casos de Avatar
+## Colecciones de la G1.10
+
+- [Alertas educativas](https://fox-malapinta-guild.workspace-441958.chatgpt.site/alertas/) reúne 20 ejercicios ficticios de observación y respuesta. La prioridad editorial marca el orden de estudio. Se puede contrastar el hecho con la pregunta antes de desplegar la medida defensiva.
+- [Mantenimiento Linux](https://fox-malapinta-guild.workspace-441958.chatgpt.site/mantenimiento/) propone 20 prácticas. Los estados, factores de sucesión y planes se refieren a equipos simulados. Hay enlaces al taller para las piezas compartidas. Se mantienen las cinco fichas originales y su conexión con la trayectoria. Una nota independiente sobre OpenWeather distingue la [convocatoria de Fedora de 2025](https://www.mail-archive.com/devel-announce%40lists.fedoraproject.org/msg03498.html) para el [paquete](https://packages.fedoraproject.org/pkgs/gnome-shell-extension-openweather/gnome-shell-extension-openweather/) del mantenimiento de la [extensión de GNOME](https://extensions.gnome.org/extension/750/openweather/).
+- [Observatorio Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/) muestra solo casos de fuentes CC BY 4.0 aprobados. El ejemplo se abre en local. La publicación, los permisos y la revisión siguen requiriendo la sede en línea.
+
+Las dos colecciones de prácticas permiten buscar por texto, filtrar, marcar fichas estudiadas y descargar los JSON de cada ficha o colección. Las marcas permanecen en el navegador. La interfaz está disponible en cuatro idiomas y estas 40 fichas conservan su texto original en castellano.
+
+`src/colecciones.js` utiliza los ficheros `src/datos/top20-alertas-criticas.json` y `src/datos/top20-linux-mantenimiento.json`. La compilación incorpora ambos a la web, el manifiesto, la edición autónoma y el ZIP. Son conjuntos de ejercicios con formato propio. El catálogo DEMO clásico conserva sus tres casos y el contrato de entrega semanal sigue siendo `fox-guild.avatar.v1`.
+
+## Observatorio Avatar
 
 **[Avatar · Preparar el primer lote y las entregas semanales](Avatar/README.md)** · [Operador · Registrar la huella y activar el envío](Avatar/OPERACION.md)
 
@@ -68,7 +78,7 @@ La Academia ofrece tres casos de análisis y una práctica de mantenimiento Linu
 
 ## Abrir sin red
 
-Tras compilar, o al utilizar la distribución que ya incluye la carpeta pública, abrir `public/guild-offline.html` directamente en el navegador con JavaScript habilitado. Incluye los tres expedientes DEMO, el cuaderno, los esquemas, las fuentes tipográficas y las imágenes. Los enlaces a instituciones externas requieren conexión. El archivo funciona con navegación por fragmentos y sin peticiones de datos. En entornos que bloquean el almacenamiento local, los cambios duran hasta cerrar la pestaña.
+Tras compilar, o al utilizar la distribución que ya incluye la carpeta pública, abrir `public/guild-offline.html` directamente en el navegador con JavaScript habilitado. Incluye los tres expedientes DEMO, las 40 fichas de práctica, el cuaderno, los esquemas, las fuentes tipográficas y las imágenes. Los enlaces a instituciones externas requieren conexión. El archivo funciona con navegación por fragmentos y sin peticiones de datos. En entornos que bloquean el almacenamiento local, los cambios duran hasta cerrar la pestaña.
 
 ## Mi cuenta y gestión de usuarios
 
@@ -93,6 +103,7 @@ node test-guild.mjs
 node test-libros.mjs
 node test-oficio.mjs
 node test-avatar.mjs
+node test-colecciones.mjs
 GUILD_EXPORT=../salida python3 build.py
 ```
 
@@ -134,7 +145,7 @@ El cuaderno guarda un borrador y hasta diez versiones por caso y revisión en el
 
 `manifiesto.json` contiene SHA-256 de todos los archivos públicos salvo el propio manifiesto. Dentro del HTML autónomo el manifiesto se limita a los tres documentos JSON originales que pueden descargarse desde Federación. Ninguno está firmado. Los valores permiten cotejar copias y la veracidad del contenido exige una revisión independiente.
 
-`node test.mjs` cubre la ida y vuelta de los JSON, entradas dañadas, duplicados, límites, filtros, notas, procedencia, hashes y la portada del Guild en los cuatro idiomas. Comprueba trece vistas autónomas y catorce vistas de la aplicación web sin peticiones externas. `node test-oficio.mjs` prueba los enlaces, las fechas, el aislamiento de fichas, los permisos de revisión, las exportaciones y las bajas. `node test-libros.mjs` comprueba la importación, la separación de perfiles, los duplicados, los límites, la revisión por otra persona y la retirada de ediciones con cuentas ficticias. Para la revisión visual, comprobar la navegación con teclado, cambiar el idioma con filtros activos y volver a abrir la edición autónoma.
+`node test.mjs` cubre la ida y vuelta de los JSON, entradas dañadas, duplicados, límites, filtros, notas, procedencia, hashes y la portada del Guild en los cuatro idiomas. Comprueba quince vistas autónomas y dieciséis vistas de la aplicación web sin peticiones externas. `node test-oficio.mjs` prueba los enlaces, las fechas, el aislamiento de fichas, los permisos de revisión, las exportaciones y las bajas. `node test-libros.mjs` comprueba la importación, la separación de perfiles, los duplicados, los límites, la revisión por otra persona y la retirada de ediciones con cuentas ficticias. Para la revisión visual, comprobar la navegación con teclado, cambiar el idioma con filtros activos y volver a abrir la edición autónoma.
 
 ## Créditos
 

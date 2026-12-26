@@ -1,4 +1,4 @@
-# Avatar · Fox Malapinta Guild · G1.9
+# Avatar · Fox Malapinta Guild · G1.10
 
 El canal recibe casos defensivos para la Biblioteca y el Tablón. Un envío aceptado espera revisión. La clave de entrega solo permite proponer lotes. Los libros, las fichas personales y los permisos del Guild quedan fuera de este canal.
 
@@ -7,7 +7,7 @@ El canal recibe casos defensivos para la Biblioteca y el Tablón. Un envío acep
 1. Descomprimir el kit en un directorio privado, fuera del servidor web. Usar Linux y Node.js 24. Los archivos `enviar.mjs`, `avatar.js` y `package.json` deben estar juntos. No requiere instalar dependencias.
 2. Comprobar la muestra con `node enviar.mjs --check ejemplo.json`. Es un ejercicio ficticio. La comprobación es local. No enviar la muestra como si fuese un incidente real.
 3. Crear `lote.json` con la misma estructura y otros identificadores. Usar `avatar.json` como esquema y verificar con `node enviar.mjs --check lote.json`. Un error como `$.casos[1].fuente.prueba` señala el segundo caso.
-4. Para una carga puntual, una cuenta administradora puede abrir [Casos de Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/), seleccionar el archivo y enviarlo a revisión. La vista previa local no transmite el archivo.
+4. Para una carga puntual, una cuenta administradora puede abrir [Observatorio Avatar](https://fox-malapinta-guild.workspace-441958.chatgpt.site/avatar/), seleccionar el archivo y enviarlo a revisión. La vista previa local no transmite el archivo.
 
 ## Regla editorial para Avatar
 
@@ -27,7 +27,7 @@ cd /opt/fox-avatar
 node enviar.mjs --init /var/lib/fox-avatar/clave
 ```
 
-Se crea un archivo de permisos 0600 sin sobrescribir otro existente. La única salida es la huella `sha256:…`. La cuenta titular del Guild registra **solo la huella** en Casos de Avatar → Configuración de envío. Para volver a verla, ejecutar `node enviar.mjs --fingerprint /var/lib/fox-avatar/clave`. Registrar otra huella sustituye inmediatamente la anterior. Revocar corta los próximos envíos. No copiar la clave en el JSON ni en un chat.
+Se crea un archivo de permisos 0600 sin sobrescribir otro existente. La única salida es la huella `sha256:…`. La cuenta titular del Guild registra **solo la huella** en Observatorio Avatar → Configuración de envío. Para volver a verla, ejecutar `node enviar.mjs --fingerprint /var/lib/fox-avatar/clave`. Registrar otra huella sustituye inmediatamente la anterior. Revocar corta los próximos envíos. No copiar la clave en el JSON ni en un chat.
 
 Avatar debe escribir un fichero temporal y renombrarlo a `/var/lib/fox-avatar/lote.json` solo al finalizar el lote. Esta línea de crontab de usuario es un ejemplo opcional para los lunes a las 06:15, según la hora del equipo emisor.
 

@@ -1,4 +1,4 @@
-// Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
+// Timestamp: 2026-12-26 | Version: G1.10 | Author & Credits: https://www.alawise.es/1-s
 import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -63,7 +63,7 @@ const code=file.split('<script>')[1].split('</script>')[0];
 assert.ok(file.includes("'sha256-"+sha(code,'base64')+"'"));
 // Reopen the exact inlined code without a network, a storage API or an origin.
 for(const lang of ['es','ca','fr','en']){
-  for(const route of ['','tablon','analista','academia','carta','comunidad','biblioteca','libros','linux','trayectoria','avatar','federacion','descargas']){
+  for(const route of ['','tablon','analista','academia','carta','comunidad','biblioteca','libros','linux','trayectoria','alertas','mantenimiento','avatar','federacion','descargas']){
     const path=(route?route+'/':'')+'index.html';
     assert.ok(existsSync(dir+path));
     const root={addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}};
@@ -127,14 +127,19 @@ for(const lang of ['es','ca','fr','en']){
         }
       }
     }
+    if(route==='alertas'||route==='mantenimiento'){
+      assert.equal((root.innerHTML.match(/data-ref-cl=/g)||[]).length,20);
+      assert.ok(root.innerHTML.includes(route==='alertas'?'CRIT-01':'LINUX-01'));
+      assert.ok(root.innerHTML.includes('#/avatar/'));
+    }
     if(route==='avatar')assert.ok(root.innerHTML.includes(trad.av.choose)&&root.innerHTML.includes('data-res="avatar/ejemplo.json"'));
     if(route==='analista')assert.ok(root.innerHTML.includes('PUB-C'));
   }
 }
 // Exercise the deployed routing mode without real identities or network requests.
-const online=['datos','control','ficha','oficio','curriculum','libros','avatar','canal','app'].map(k=>text(k+'.js')).join('\n');
+const online=['datos','control','ficha','oficio','curriculum','libros','avatar','canal','colecciones','app'].map(k=>text(k+'.js')).join('\n');
 for(const lang of ['es','ca','fr','en']){
-  for(const path of ['','tablon','analista','academia','carta','comunidad','biblioteca','libros','linux','trayectoria','avatar','federacion','cuenta','descargas']){
+  for(const path of ['','tablon','analista','academia','carta','comunidad','biblioteca','libros','linux','trayectoria','alertas','mantenimiento','avatar','federacion','cuenta','descargas']){
     const root={addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}}, url='/'+(path?path+'/':'');
     const ctx={location:{pathname:url},window:{addEventListener(){}},iniciarCuenta(){},
       document:{documentElement:{},currentScript:{src:'https://example.invalid/app.js'},querySelector:s=>["#libros","#cv"].includes(s)?{addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return this}}:root,addEventListener(){}},
@@ -145,6 +150,10 @@ for(const lang of ['es','ca','fr','en']){
       assert.ok(pie.includes('href="'+href+'"'),href);
     assert.ok(!pie.includes('undefined'));
     if(!path)comprobarPanel(root.innerHTML,lang);
+    if(path==='alertas'||path==='mantenimiento'){
+      assert.equal((root.innerHTML.match(/data-ref-cl=/g)||[]).length,20);
+      assert.ok(!root.innerHTML.includes('undefined'));
+    }
     if(path==='descargas')assert.ok(root.innerHTML.includes('data-res="guild-offline.html"'));
   }
 }
@@ -168,4 +177,4 @@ for(const lang of ['es','ca','fr','en']){
   assert.equal(resumen.innerHTML.split('data-id="'+casos[1].codigo+'"').length,3);
   assert.ok(resumen.innerHTML.includes(casos[1].fuente));
 }
-console.log('G1.9 OK · Guild home, JSON, filters, provenance, notes, hashes, 52 offline views, 56 online views and footer links');
+console.log('G1.10 OK · Guild home, JSON, filters, provenance, notes, hashes, 60 offline views, 64 online views and footer links');

@@ -1,10 +1,10 @@
-// Timestamp: 2026-12-26 | Version: G1.9 | Author & Credits: https://www.alawise.es/1-s
+// Timestamp: 2026-12-26 | Version: G1.10 | Author & Credits: https://www.alawise.es/1-s
 (() => {
 'use strict';
 const {ui,cat:original,trad,esq,fuentes,img,recursos}=GUILD;
 const $=s=>document.querySelector(s),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const raiz=$('#site'),archivo=!!img, base=archivo?'':new URL('.',document.currentScript.src).pathname;
-const rutas={home:'',board:'tablon/',desk:'analista/',lib:'biblioteca/',books:'libros/',linux:'linux/',cv:'trayectoria/',avatar:'avatar/',academy:'academia/',fed:'federacion/',com:'comunidad/',charter:'carta/',downloads:'descargas/'};
+const rutas={home:'',board:'tablon/',desk:'analista/',lib:'biblioteca/',books:'libros/',linux:'linux/',cv:'trayectoria/',alerts:'alertas/',maintenance:'mantenimiento/',avatar:'avatar/',academy:'academia/',fed:'federacion/',com:'comunidad/',charter:'carta/',downloads:'descargas/'};
 if(!archivo)rutas.account='cuenta/';
 const ruta=k=>archivo?'#/'+rutas[k]:base+rutas[k];
 const actual=()=>{
@@ -74,7 +74,7 @@ const zorro=`<svg class="fox" aria-hidden="true" viewBox="0 0 52 50">
   <path fill="#ff5367" d="M21 34h10l-5 5z"/></svg>`;
 const marca=()=>link('home',zorro+`<span>Fox Malapinta<small>IT Breach Intelligence Guild</small></span>`,'brand');
 const dibujo=k=>icon(k);
-const principales=['home','board','desk','lib','books'],otras=['linux','cv','avatar','academy','fed','com','charter','downloads'];
+const principales=['home','board','desk','lib','books'],otras=['alerts','maintenance','avatar','linux','cv','academy','fed','com','charter','downloads'];
 const miCuenta=()=>archivo?`<a class="btn red" href="https://fox-malapinta-guild.workspace-441958.chatgpt.site/cuenta/" target="_blank" rel="noopener noreferrer">${t.cuenta.online}</a>`:link('account',t.account,'btn red','account');
 function cabecera(){
   return `<a href="#main" class="skip">${t.skip}</a><header class="top"><div class="wrap top-row">
@@ -100,7 +100,7 @@ function pie(){
   return `<footer><div class="wrap"><div class="foot-top">${marca()}<nav aria-label="${t.menu}">${['charter','fed','com','lib'].map(k=>link(k)).join('')}</nav></div>
     <nav class="foot-links" aria-label="${t.foundations}">
       <div><h2>${link('downloads',t.downloads,'','download')}</h2>
-        ${archivo?externo(sede+'descargas/',t.webGet):link('downloads','Fox Malapinta Guild · G1.9')}
+        ${archivo?externo(sede+'descargas/',t.webGet):link('downloads','Fox Malapinta Guild · G1.10')}
         ${externo('https://fox.t42.pro/descargas.html','Fox · Mama Office')}</div>
       <div><h2>${icon('git')}${t.repository}</h2>
         ${externo(repo,'1wise/fox.malapinta.es','repo-name')}
@@ -111,12 +111,15 @@ function pie(){
     </nav>
     <div class="foot-text"><span>${t.demo} ${t.privacy}</span><div>${externo(aula,'OpenMinds · 1wise')}<small>${archivo?t.local:t.proto} · 2026</small></div></div></div></footer>`;
 }
+const barra=()=>Colecciones.barra({t,icon,link});
+const panel=k=>Colecciones.modelo({t,k,esc,icon,link,recurso,lang,ruta});
 function descargas(){
   return titulo('downloads',t.downloadLead,'lib')+`<div class="rows descargas">
     <article><h2>${t.local}</h2><div><p>${t.offlineP}</p>
-      <div class="actions">${archivo?externo(sede+'descargas/',t.webGet,'btn red'):recurso('guild-offline.html','HTML · G1.9','btn red')}
+      <div class="actions">${archivo?externo(sede+'descargas/',t.webGet,'btn red'):recurso('guild-offline.html','HTML · G1.10','btn red')}
       ${recurso('datos/catalogo.json',t.initial+' · JSON')}
       ${recurso('manifiesto.json','SHA-256','text')}</div></div></article>
+    <article><h2>${t.cl.title}</h2><div><p>${t.cl.desc}</p><div class="actions">${Colecciones.descargas({t,recurso})}</div></div></article>
     <article><h2>${t.avatar}</h2><div><p>${t.av.info}</p><div class="actions">
       ${link('avatar',t.avatar,'btn','upload')}${recurso('avatar/ejemplo.json',t.av.sample)}</div></div></article>
     <article><h2>${t.repository}</h2><div><h3>${externo(repo,'1wise/fox.malapinta.es')}</h3><p>${t.gitInfo}</p>
@@ -173,6 +176,7 @@ function portada(){
       <div class="actions">${link('charter',t.charter,'btn','charter')}${link('com',t.com,'text','people')}${link('linux',t.linux,'text','tool')}</div>
     </div>
   </section>
+  <div class="wrap cl-portada">${barra()}</div>
   <div class="wrap columnas">
     <section class="area avisos">${cab('board','bell',`<span class="demo-etiqueta" title="${t.demo}">DEMO</span>`)}
       <div class="bandeja">${lista.map(avisoBreve).join('')}</div>
@@ -300,7 +304,7 @@ function coleccion(){
   return `<div class="intro libros-intro"><div><h1>${t.libros.title}</h1><p>${t.libros.lead}</p></div>
     ${link('lib',t.lib,'text','lib')}</div><div id="libros" class="libros"><div data-bmsg role="status">${t.cuenta.wait}</div></div>`;
 }
-const vistas={avatar:()=>Canal.pagina({t,archivo,icon,link,externo,sede,recurso}),linux:()=>Oficio.linux({t,icon,link,externo,esc}),
+const vistas={alerts:()=>panel('alerts').pagina(),maintenance:()=>panel('maintenance').pagina(),avatar:()=>Canal.pagina({t,archivo,icon,link,externo,sede,recurso}),linux:()=>Oficio.linux({t,icon,link,externo,esc}),
   cv:()=>`<div class="intro intro-oficio"><div><h1>${t.cv}</h1><p>${t.oficio.cvLead}</p></div>${archivo?'':link('account',t.account,'text','account')}</div><div id="cv" class="curriculum"></div>`,
   books:coleccion,downloads:descargas,account:()=>`<div id="socios" class="socios"><p role="status">${t.cuenta.wait}</p></div>`,home:portada,board:tablon,desk:mesa,lib:biblioteca,com:comunidad,fed:federacion,charter:carta,academy:academia};
 function pintar(){
@@ -308,7 +312,10 @@ function pintar(){
   document.documentElement.lang=lang;
   document.documentElement.dir= /^(ar|he|fa|ur)(-|$)/i.test(lang)?'rtl':'ltr';
   document.title=(pag==='home'?'Fox Malapinta · IT Breach Intelligence Guild':t[pag]+' · Fox Malapinta');
-  raiz.innerHTML=cabecera()+`<main id="main" tabindex="-1" class="${pag==='home'?'':'wrap inside'}">${vistas[pag]()}</main>`+pie();
+  const coleccion=['alerts','maintenance'].includes(pag);
+  const accesos=coleccion||['board','lib','linux','academy','avatar','downloads'].includes(pag)?barra():'';
+  raiz.innerHTML=cabecera()+`<main id="main" tabindex="-1" class="${pag==='home'?'':'wrap inside'}">${accesos}${vistas[pag]()}</main>`+pie();
+  if(coleccion)panel(pag).iniciar($('#cl-panel'),bajar);
   if(pag==='avatar'||pag==='board')Canal.iniciar($(pag==='avatar'?'#av':'#av-board'),{t,archivo,esc,bajar,link,lang});
   if(pag==='books')Libros.iniciar($('#libros'),{t,lang,icon,esc,link,archivo,bajar,sede,salirLibro});
   if(pag==='linux')Oficio.iniciarLinux($('#oficio'),{t,pintar,bajar,abrirProyecto:k=>{piezaNueva=k;abrir('cv')}});

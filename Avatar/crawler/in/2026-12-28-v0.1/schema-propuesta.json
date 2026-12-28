@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Propuesta documental Fox Ask-Jeeves",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "sourceId", "estadoRevision"],
+  "properties": {
+    "id": { "type": "string" },
+    "sourceId": { "type": "string" },
+    "urlCanonico": { "type": ["string", "null"] },
+    "idioma": { "type": "string" },
+    "titulo": { "type": ["string", "null"] },
+    "licencia": { "type": ["string", "null"] },
+    "estadoDocumental": { "type": "string" },
+    "estadoRevision": { "const": "pending_review" },
+    "disciplina": { "type": ["string", "null"] },
+    "hashFicha": { "type": "string" }
+  }
+}

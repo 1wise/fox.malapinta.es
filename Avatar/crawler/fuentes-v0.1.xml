@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sourceRegistry schemaVersion="0.1" reviewedOn="2026-12-28" productionEnabled="false">
+  <!-- Registro inicial de descubrimiento; ninguna entrada habilita red automáticamente.
+       access/rights son decisiones separadas. No equivalen a permiso de publicación. -->
+  <source id="itu-cirt-directory" region="world" country="INT" lang="en" kind="directory" state="discovery">
+    <publisher>ITU</publisher><home>https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CIRTs/List-of-National-CIRTs.aspx</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="first-irt-directory" region="world" country="INT" lang="en" kind="directory" state="discovery">
+    <publisher>FIRST</publisher><home>https://www.first.org/members/teams/</home>
+    <channel type="documentation">https://www.first.org/global/irt-database</channel>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="es-ccn-cert" region="europe" country="ES" lang="es" kind="national-cert" state="permission-pending">
+    <publisher>CCN-CERT</publisher><home>https://www.ccn-cert.cni.es/</home>
+    <rights status="written-permission-required" evidence="https://www.ccn-cert.cni.es/ca/avis-legal.html"/><access status="pending"/>
+  </source>
+  <source id="ad-anc" region="europe" country="AD" lang="ca" kind="national-cert" state="permission-pending">
+    <publisher>ANC-AD / CSIRT-AD</publisher><home>https://www.anc.ad/</home>
+    <rights status="written-permission-required" evidence="https://www.anc.ad/avis-legal/"/><access status="pending"/>
+  </source>
+  <source id="fr-cert-avis" region="europe" country="FR" lang="fr" kind="national-cert" state="pilot-candidate">
+    <publisher>ANSSI / CERT-FR</publisher><home>https://cert.cyber.gouv.fr/</home>
+    <channel type="rss">https://cert.cyber.gouv.fr/avis/feed/</channel>
+    <access status="documented-feed" evidence="https://cert.cyber.gouv.fr/flux-rss/"/>
+    <rights status="conditional" licence="LO-2.0" evidence="https://cert.cyber.gouv.fr/mentions-legales/"/>
+  </source>
+  <source id="fr-cert-recommandations" region="europe" country="FR" lang="fr" kind="national-cert" state="pilot-candidate">
+    <publisher>ANSSI / CERT-FR</publisher><home>https://cert.cyber.gouv.fr/</home>
+    <channel type="rss">https://cert.cyber.gouv.fr/dur/feed/</channel>
+    <access status="documented-feed" evidence="https://cert.cyber.gouv.fr/flux-rss/"/>
+    <rights status="conditional" licence="LO-2.0" evidence="https://cert.cyber.gouv.fr/mentions-legales/"/>
+  </source>
+  <source id="eu-cert" region="europe" country="EU" lang="en" kind="regional-cert" state="discovery">
+    <publisher>CERT-EU</publisher><home>https://cert.europa.eu/publications/security-advisories/</home>
+    <access status="pending"/><rights status="conditional" licence="CC-BY-4.0" evidence="https://cert.europa.eu/legal-notice"/>
+  </source>
+  <source id="ca-cyber-centre" region="americas" country="CA" lang="en" kind="national-cert" state="permission-pending">
+    <publisher>Canadian Centre for Cyber Security</publisher><home>https://www.cyber.gc.ca/en/alerts-advisories/</home>
+    <access status="pending"/><rights status="conditional" evidence="https://www.cse-cst.gc.ca/en/corporate-information/terms-and-conditions"/>
+  </source>
+  <source id="us-cisa" region="americas" country="US" lang="en" kind="national-cert" state="discovery">
+    <publisher>CISA</publisher><home>https://www.cisa.gov/news-events/cybersecurity-advisories</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="br-cert" region="americas" country="BR" lang="pt" kind="national-cert" state="discovery">
+    <publisher>CERT.br</publisher><home>https://cert.br/</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="br-cert-cartilha" region="americas" country="BR" lang="pt" kind="education" state="discovery">
+    <publisher>CERT.br / NIC.br</publisher><home>https://cartilha.cert.br/</home>
+    <access status="pending"/><rights status="no-derivatives" licence="CC-BY-NC-ND-4.0" evidence="https://cartilha.cert.br/cc/"/>
+  </source>
+  <source id="jp-jpcert" region="asia-pacific" country="JP" lang="ja" kind="national-cert" state="discovery">
+    <publisher>JPCERT/CC</publisher><home>https://www.jpcert.or.jp/english/</home>
+    <channel type="documentation">https://www.jpcert.or.jp/m/rss/</channel>
+    <access status="documented-feed" evidence="https://www.jpcert.or.jp/m/rss/"/><rights status="unverified"/>
+  </source>
+  <source id="au-acsc" region="asia-pacific" country="AU" lang="en" kind="national-cert" state="discovery">
+    <publisher>Australian Cyber Security Centre</publisher><home>https://www.cyber.gov.au/sign-up-for-alerts</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="za-cshub" region="africa" country="ZA" lang="en" kind="national-cert" state="discovery">
+    <publisher>Cybersecurity Hub</publisher><home>https://www.cybersecurityhub.gov.za/</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="redhat-security-data" region="world" country="INT" lang="en" kind="vendor" state="pilot-candidate">
+    <publisher>Red Hat, Inc.</publisher><home>https://access.redhat.com/security/data</home>
+    <channel type="documentation">https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/overview</channel>
+    <access status="documented-api" evidence="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/overview"/>
+    <rights status="conditional" licence="CC-BY-4.0" evidence="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/legal-notice"/>
+  </source>
+</sourceRegistry>

@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": "0.4",
+  "reviewedOn": "2026-12-29",
+  "scope": "Directorio humano: suscripción voluntaria en páginas oficiales; no autoriza rastreo, ingestión, reproducción ni redistribución; no se realizó alta o prueba de entrega.",
+  "sources": [
+    {
+      "sourceId": "itu-cirt-directory",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://www.itu.int/hub/news/itu-newsletter-subscribe/",
+          "evidence": "https://www.itu.int/hub/news/itu-newsletter-subscribe/",
+          "scope": "Boletín general UIT, no alertas CIRT específicas"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "first-irt-directory",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://www.first.org/newsroom/newsletters/",
+          "evidence": "https://www.first.org/newsroom/newsletters/",
+          "scope": "FIRST Post, newsletter general mediante RSS"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "es-ccn-cert",
+      "status": "documented-pending",
+      "channels": [],
+      "note": "El CCN documentó boletines por correo; enlace de alta actual no comprobado.",
+      "evidence": "https://www.ccn-cert.cni.es/publico/dmpublidocuments/Memoria-Anual-CCN-web.pdf#page=31"
+    },
+    {
+      "sourceId": "ad-anc",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://www.anc.ad/subscripcio-a-butlleti/",
+          "evidence": "https://www.anc.ad/subscripcio-a-butlleti/",
+          "scope": "Butlletí d’alertes; formulario público"
+        },
+        {
+          "kind": "email",
+          "url": "https://www.anc.ad/serveis/subscripcio-alertes-per-empreses/",
+          "evidence": "https://www.anc.ad/serveis/subscripcio-alertes-per-empreses/",
+          "scope": "Alertas para empresas; condiciones del formulario"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "fr-cert-avis",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://cert.cyber.gouv.fr/avis/feed/",
+          "evidence": "https://www.cert.cyber.gouv.fr/flux-rss/",
+          "scope": "Avisos de seguridad"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "fr-cert-recommandations",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://cert.cyber.gouv.fr/dur/feed/",
+          "evidence": "https://www.cert.cyber.gouv.fr/flux-rss/",
+          "scope": "Recomendaciones y actualizaciones"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "eu-cert",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://cert.europa.eu/publications/security-advisories/",
+          "evidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+          "scope": "RSS por categoría; elegir icono RSS"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "ca-cyber-centre",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://www.cyber.gc.ca/en/contact-cyber-centre",
+          "evidence": "https://www.cyber.gc.ca/en/contact-cyber-centre",
+          "scope": "RSS de alerts and advisories, enlace documentado en página de contacto"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "us-cisa",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://public.govdelivery.com/accounts/USDHSCISA/subscriber/new?preferences=true",
+          "evidence": "https://public.govdelivery.com/accounts/USDHSCISA/subscriber/new?preferences=true",
+          "scope": "Alta oficial en GovDelivery para alertas y notificaciones"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "br-cert",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://listas.cert.br/mailman/listinfo/certbr-anuncios",
+          "evidence": "https://cert.br/contato/",
+          "scope": "Anuncios de documentos, eventos y cursos; no equivale a alertas CVE"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "br-cert-cartilha",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://listas.cert.br/mailman/listinfo/certbr-anuncios",
+          "evidence": "https://cert.br/contato/",
+          "scope": "Lista general del editor; no newsletter exclusiva de Cartilha"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "jp-jpcert",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://www.jpcert.or.jp/announce.html",
+          "evidence": "https://www.jpcert.or.jp/announce.html",
+          "scope": "Lista de avisos y Weekly Report; instrucciones de alta en japonés"
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.jpcert.or.jp/m/rss/",
+          "evidence": "https://www.jpcert.or.jp/m/rss/",
+          "scope": "Documentación oficial de RSS"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "au-acsc",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://www.cyber.gov.au/sign-up-for-alerts",
+          "evidence": "https://www.cyber.gov.au/sign-up-for-alerts",
+          "scope": "Alertas de ciberseguridad por correo"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "za-cshub",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://www.cybersecurityhub.gov.za/"
+    },
+    {
+      "sourceId": "redhat-security-data",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://access.redhat.com/security/updates/advisory",
+          "evidence": "https://access.redhat.com/security/updates/advisory",
+          "scope": "Preferencias de errata; requiere cuenta de cliente Red Hat"
+        },
+        {
+          "kind": "rss",
+          "url": "https://access.redhat.com/security/updates/advisory",
+          "evidence": "https://access.redhat.com/security/updates/advisory",
+          "scope": "Página oficial que documenta RSS RHSA"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "ar-cert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://www.argentina.gob.ar/ciberseguridad/certar"
+    },
+    {
+      "sourceId": "co-colcert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://colcert.gov.co/800/w3-article-208774.html"
+    },
+    {
+      "sourceId": "cl-csirt-nacional",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://anci.gob.cl/"
+    },
+    {
+      "sourceId": "eg-cert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://egcert.eg/ar/"
+    },
+    {
+      "sourceId": "ke-csirt",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://ca.go.ke/cyber-security"
+    },
+    {
+      "sourceId": "ng-cert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://cert.gov.ng/advisories"
+    },
+    {
+      "sourceId": "sa-cert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://nca.gov.sa/ar/cert/"
+    },
+    {
+      "sourceId": "ae-cert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://tdra.gov.ae/ar/aecert/resource-center/security-alerts"
+    },
+    {
+      "sourceId": "kz-cert",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia.",
+      "evidence": "https://cert.gov.kz/"
+    },
+    {
+      "sourceId": "debian-security",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://lists.debian.org/debian-security-announce/",
+          "evidence": "https://www.debian.org/security/",
+          "scope": "Lista de avisos de seguridad Debian"
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.debian.org/security/",
+          "evidence": "https://www.debian.org/security/",
+          "scope": "Página oficial que documenta feed de avisos"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "kernel-lts",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://www.kernel.org/feeds/kdist.xml",
+          "evidence": "https://www.kernel.org/faq.html",
+          "scope": "Nuevas versiones kernel, no boletín específico de vulnerabilidades"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "intel-security",
+      "status": "unverified",
+      "channels": [],
+      "note": "Preferencias generales Intel no acreditan alertas de producto; CSAF es distinto de suscripción voluntaria.",
+      "evidence": "https://www.intel.com/content/www/us/en/support/articles/000089346/programs/intel-subscriptions-and-preferences.html"
+    },
+    {
+      "sourceId": "amd-security",
+      "status": "unverified",
+      "channels": [],
+      "note": "La suscripción de noticias corporativas no acredita alertas de Product Security.",
+      "evidence": "https://www.amd.com/en/resources/product-security.html"
+    },
+    {
+      "sourceId": "arm-security",
+      "status": "unverified",
+      "channels": [],
+      "note": "No se verificó suscripción pública específica de Product Security Center.",
+      "evidence": "https://developer.arm.com/arm-product-security-center"
+    },
+    {
+      "sourceId": "oracle-security-alerts",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "email",
+          "url": "https://www.oracle.com/security-alerts/securityemail.html",
+          "evidence": "https://www.oracle.com/security-alerts/securityemail.html",
+          "scope": "Notificaciones de alertas; requiere cuenta Oracle"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    },
+    {
+      "sourceId": "mongodb-security-bulletins",
+      "status": "verified",
+      "channels": [
+        {
+          "kind": "rss",
+          "url": "https://www.mongodb.com/resources/products/alerts/rss",
+          "evidence": "https://www.mongodb.com/resources/products/alerts",
+          "scope": "Enlace RSS del índice mixto; carga del feed no verificada"
+        }
+      ],
+      "note": null,
+      "evidence": null
+    }
+  ]
+}

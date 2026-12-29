@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sourceRegistry schemaVersion="0.1" reviewedOn="2026-12-29" productionEnabled="false">
+  <!-- Propuesta de ampliación. Ninguna fuente habilita red ni difusión.
+       Derechos no verificados. -->
+
+  <source id="oracle-security-alerts" region="world" country="INT" lang="en" kind="vendor" state="discovery">
+    <publisher>Oracle</publisher>
+    <home>https://www.oracle.com/security-alerts/</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+    <note>Critical Patch Updates y Security Alerts públicos. La publicación no concede derecho de redistribución. Canal automático no verificado.</note>
+  </source>
+
+  <source id="mongodb-security-bulletins" region="world" country="INT" lang="en" kind="vendor" state="discovery">
+    <publisher>MongoDB</publisher>
+    <home>https://www.mongodb.com/resources/products/mongodb-security-bulletins</home>
+    <channel type="rss">https://www.mongodb.com/alerts/rss</channel>
+    <access status="documented-feed" evidence="https://www.mongodb.com/alerts/rss"/>
+    <rights status="unverified"/>
+    <note>Feed RSS documentado. Evidencia de canal de lectura; no equivale a licencia de redistribución del contenido.</note>
+  </source>
+
+  <gap region="vendor-rights" note="Oracle y MongoDB: derechos de difusión no verificados. Permanecen deshabilitados."/>
+</sourceRegistry>

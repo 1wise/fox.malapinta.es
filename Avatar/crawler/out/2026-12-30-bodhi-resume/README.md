@@ -1,0 +1,13 @@
+# FOX NOC — histórico progresivo (corrección 0.2.20)
+El estado antiguo de Fedora indicaba 17 referencias de 20 resultados, de 28.324 comunicados por Bodhi. El programa actual ya dispone de cursor persistente. Esta corrección permite inicializarlo al migrar desde el muestreador antiguo, sin esperar un día adicional, y reintentar la misma página tras errores transitorios y 30 minutos de espera. Conserva 11 minutos entre consultas al proveedor, las pausas 403/429, 20 resultados por solicitud (100 es el máximo documentado, pero la consulta previa de 100 expiró), los registros y la publicación Git. No resetea la base ni fuerza peticiones.
+
+El recuento global de referencias no equivale a histórico completo. El total de Bodhi puede incluir otras familias, por ejemplo EPEL, que el filtro actual no incorpora. El filtro también es de actualizaciones estables; no se promete cobertura de retiradas, todas las versiones ni de todo el contenido. Páginas dinámicas pueden desplazarse; para cobertura histórica auditada se necesitan ventanas de fecha y reconciliación.
+
+## Siguiente arquitectura de archivo
+- NVD: [feeds oficiales JSON 2.0](https://nvd.nist.gov/vuln/data-feeds), ficheros anuales, verificación de META/SHA256 y actualización incremental por modificados; no recorrer una ventana de 14 días eternamente. La importación masiva requiere almacenamiento separado, proyección factual, consultas paginadas e índices persistentes. No cargar cientos de miles de fichas en una sola respuesta web ni en un único JSONL Git.
+- Debian: [Security Tracker](https://security-tracker.debian.org/tracker), base JSON y repositorio de seguridad documentados; DSA/DLA RSS cubren una ventana reciente. Preparar importación de identificadores, paquetes y estados por distribución, con derechos y referencias por editor.
+- Alpine: [SecDB](https://secdb.alpinelinux.org/) ofrece ramas históricas además de v3.25. Conservar la rama en la identidad de cada ficha y separar paquetes de CVE para evitar contabilizarlos como incidentes independientes.
+- Fedora: [API Bodhi](https://bodhi.readthedocs.io/en/26.4.0/python_bindings.html); completar páginas, con cursor y comparación de total informado, y establecer corte temporal/reconciliación.
+- CISA, openEuler y NVIDIA: índices oficiales masivos disponibles; revisar los metadatos pendientes y diferenciar registros de cuerpos completos. Canales RSS sin archivo autorizado: conservar histórico desde primera observación, no afirmar que es completo.
+
+Publicar por fuente/año con manifiestos, huellas, derechos y cobertura (primera/última fecha, registros únicos, pendientes, pausas y errores). No duplicar datos NVD por fabricante como si cada vista fuera otra vulnerabilidad. CC BY 4.0 solo para aportaciones originales FOX.

@@ -45,3 +45,5 @@ Prueba de escala sintética: 50.000 registros en 3,89 s de importación; página
 
 ### Corrección de enrutamiento
 Las rutas HTTPS del archivo usan coincidencias exactas y URI upstream explícita, con prueba independiente de HTML/JSON en la API privada y en cada vhost. No se altera ninguna otra ruta. Si un chequeo falla, imprime la URL y su código HTTP y revierte código y Nginx.
+
+La verificación HTTPS aguarda hasta 15 sondeos locales tras la recarga asíncrona de Nginx; conserva el rollback y ofrece diagnóstico limitado si persiste el 404.

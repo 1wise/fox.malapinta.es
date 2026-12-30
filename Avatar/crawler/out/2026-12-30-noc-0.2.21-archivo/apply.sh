@@ -16,7 +16,7 @@ v=$(curl -fsS --max-time 10 http://127.0.0.1:8790/health | python3 -c 'import sy
 if [[ "$v" == 0.2.21 ]]; then echo "FOX ARCHIVO 0.2.21 ya instalada";exit 0;fi
 [[ "$v" == 0.2.20 ]]
 (cd "$base" && sha256sum -c "$src/base.sha256" && sha256sum -c "$src/publisher.sha256")
-(cd "$base" && (sha256sum -c "$src/worker-original.sha256" || sha256sum -c "$src/worker-bodhi.sha256"))
+(cd "$base" && (sha256sum -c "$src/worker-original.sha256" >/dev/null 2>&1 || sha256sum -c "$src/worker-bodhi.sha256"))
 [[ ! -e "$base/fox_archive" ]]
 units=(fox-history-tick.service fox-history-tick.timer fox-history-export.service fox-history-export.timer)
 for u in "${units[@]}"; do [[ ! -e "/etc/systemd/system/$u" ]];done
@@ -66,7 +66,7 @@ done
 # Guard against concurrent configuration edits.
 cmp "$ask" "$backup/ask.conf";cmp "$guild" "$backup/guild.conf"
 (cd "$base" && sha256sum -c "$src/base.sha256" && sha256sum -c "$src/publisher.sha256")
-(cd "$base" && (sha256sum -c "$src/worker-original.sha256" || sha256sum -c "$src/worker-bodhi.sha256"))
+(cd "$base" && (sha256sum -c "$src/worker-original.sha256" >/dev/null 2>&1 || sha256sum -c "$src/worker-bodhi.sha256"))
 changed=1
 cp -r "$stage/fox_archive" "$base/"
 chown -R root:root "$base/fox_archive"
@@ -100,9 +100,24 @@ probe(){
 probe http://127.0.0.1:8790/noc-archivo.json "$stage/backend.json"
 probe http://127.0.0.1:8790/noc-archivo.html "$stage/backend.html"
 systemctl reload nginx
+# systemctl reload can return before Nginx workers adopt the new locations.
+# Probe only loopback with the correct SNI, and wait for the route to go live.
+probe_vhost(){
+ local url=$1 output=$2 domain=$3 code=000
+ for i in {1..15};do
+   code=$(curl --noproxy '*' -4sS --connect-timeout 2 --max-time 5 -o "$output" -w '%{http_code}' --resolve "$domain:443:127.0.0.1" "$url" 2>/dev/null) || code=000
+   if [[ "$code" == 200 ]];then echo "$url → HTTP 200 (intento $i)";return 0;fi
+   sleep 2
+ done
+ echo "$url → HTTP $code después de esperar la recarga" >&2
+ # Narrow diagnostics; no full configuration, credentials, or source data.
+ nginx -T 2>&1 | grep -E 'configuration file .*fox[.]|server_name .*fox[.]|location = /noc-archivo[.]|proxy_pass http://127[.]0[.]0[.]1:8790/noc-archivo' || true
+ systemctl show nginx -p MainPID -p ActiveState -p ExecReload --no-pager || true
+ return 1
+}
 for domain in fox.ask-jeeves.pro fox.malapinta.es;do
- probe "https://$domain/noc-archivo.json" "$stage/$domain.json" --resolve "$domain:443:127.0.0.1"
- probe "https://$domain/noc-archivo.html" "$stage/$domain.html" --resolve "$domain:443:127.0.0.1"
+ probe_vhost "https://$domain/noc-archivo.json" "$stage/$domain.json" "$domain"
+ probe_vhost "https://$domain/noc-archivo.html" "$stage/$domain.html" "$domain"
 done
 python3 - "$stage" <<'PY'
 import json,sys

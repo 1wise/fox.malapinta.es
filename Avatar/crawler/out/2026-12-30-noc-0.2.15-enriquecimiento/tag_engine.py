@@ -1,0 +1,88 @@
+"""Deterministic documentary tags. No network, models, execution or rights decisions."""
+from __future__ import annotations
+from functools import lru_cache
+from pathlib import Path
+import json, re, unicodedata, hashlib
+ROOT=Path(__file__).resolve().parent.parent
+ID=re.compile(r'[A-Za-z0-9_-]{1,64}\Z')
+def normalize(s):
+    s=''.join(c for c in unicodedata.normalize('NFKD',s.casefold()) if not unicodedata.combining(c))
+    return ' '.join(re.findall(r'[^\W_]+',s,flags=re.UNICODE))
+@lru_cache(maxsize=1)
+def registry():
+    tax_raw=(ROOT/'data/rag-tags-v1.3.json').read_bytes()
+    tax=json.loads(tax_raw)
+    raw=(ROOT/'data/tag-rules.json').read_bytes()
+    config=json.loads(raw)
+    labels=tax['labels']; seen=set(); compiled=[]
+    for r in config['rules']:
+        key=r['id']
+        if key in seen or key not in labels or not ID.fullmatch(key):raise ValueError('Invalid rule ID: '+key)
+        seen.add(key)
+        if any(k not in labels for k in r['implies']):raise ValueError('Unknown implied tag: '+key)
+        aliases=sorted({normalize(a) for a in r['aliases']},key=lambda x:(-len(x),x))
+        if not aliases or any(len(a)<3 or len(a)>120 for a in aliases):raise ValueError('Invalid alias: '+key)
+        # Match full words/phrases; no externally supplied regular expressions.
+        compiled.append((key,tuple(r['implies']),tuple((a,re.compile(r'(?<!\w)'+re.escape(a)+r'(?!\w)')) for a in aliases)))
+    return tax,config['version'],hashlib.sha256(raw+b'\0'+tax_raw).hexdigest(),compiled
+def classify(collection,existing=(),fields=None,source_ids=(),detail=False,channel=None,group=''):
+    tax,version,digest,rules=registry()
+    out={}
+    def add(tag,reason):
+        if isinstance(tag,str) and ID.fullmatch(tag):
+            out.setdefault(tag,set()).add(reason)
+    for tag in existing:add(tag,'editor-or-source')
+    for tag in ('procedencia','derechos'):add(tag,'documentary-metadata')
+    if collection=='atlas':
+        add('hipotesis','collection');add('formacion','collection')
+    elif collection=='observatorio':
+        add('observado','collection')
+        add('conjunto-datos' if channel in ('JSON','ALPINE') else 'api' if channel in ('NVD','INDEX','BODHI','NVD_GENERAL') else 'rss','channel')
+        if channel=='INDEX':add('csaf','channel')
+        add(('conjunto-datos' if channel=='ALPINE' else 'api') if detail else 'laguna','detail-status')
+    elif collection=='biblioteca':
+        add('referencia','collection')
+    else:raise ValueError('Unknown collection')
+    if channel in ('rss','email/rss'):add('rss','channel')
+    if channel=='api/csaf':add('api','channel');add('csaf','channel')
+    for sid in source_ids:
+        for tag in tax.get('sourceAdditions',{}).get(sid,[]):add(tag,'source-registry:'+sid)
+    if group=='Mantenimiento Linux':
+        add('mantenimiento','publisher-group');add('proyecto-libre','publisher-group')
+    fields=fields or {}
+    for field in ('title','summary','affected','risks','note'):
+        value=fields.get(field,'')
+        if not isinstance(value,str):continue
+        normalized=normalize(value[:16000])
+        for tag,implies,aliases in rules:
+            match=next((a for a,p in aliases if p.search(normalized)),None)
+            if match:
+                reason='lexical:'+field+':'+match
+                add(tag,reason)
+                for implied in implies:add(implied,'related:'+tag)
+    if collection=='observatorio' and fields.get('hasCve') is True:add('cve','structured-identifiers')
+    return {'tags':sorted(out),'tagEvidence':{k:sorted(v) for k,v in sorted(out.items())},'tagEngine':{'version':version,'configurationSha256':digest,'taxonomy':tax['version']}}
+def observe(e):
+    d=e.get('detail') or {}
+    fields={'title':e.get('title',''),'summary':d.get('summary','') or (e.get('document') or {}).get('excerpt',''),
+            'affected':' '.join(str(x.get(k) or '') for x in d.get('affected',[]) if isinstance(x,dict) for k in ('vendor','product')),
+            'risks':' '.join(x for x in d.get('risks',[]) if isinstance(x,str)),
+            'hasCve':any(isinstance(x,str) and re.fullmatch(r'CVE-\d{4}-\d{4,}',x) for x in d.get('cves',[]))}
+    n=e.get('nvdMetadata') or {}
+    if n:
+        fields['affected']+=' '+' '.join(str(x.get('vendor',''))+' '+str(x.get('product','')) for x in n.get('products',[]))
+        fields['hasCve']=True
+    tagged=classify('observatorio',e.get('tags',[]),fields,[e.get('sourceId')],bool(d or e.get('nvdMetadata') or e.get('securityFixes')),channel=e.get('channelFormat','RSS'))
+    topics=(e.get('document') or {}).get('topics',{})
+    for tag,reasons in topics.items():
+        if tag in registry()[0]['labels']:
+            tagged['tagEvidence'].setdefault(tag,[]).extend('document:'+r for r in reasons)
+    tagged['tagEvidence']={k:sorted(set(v)) for k,v in sorted(tagged['tagEvidence'].items())}
+    tagged['tags']=sorted(tagged['tagEvidence'])
+    return dict(e,**tagged)
+def bibliographic(p,x):
+    return dict(x,**classify('biblioteca',x.get('tags',[]),{'title':x.get('title',''),'note':x.get('note','')},p.get('sources',[]),group=p.get('group','')))
+def snapshot(data):
+    return dict(data,entries=[observe(e) for e in data['entries']])
+def library_view(data):
+    return dict(data,publishers=[dict(p,documents=[bibliographic(p,x) for x in p['documents']]) for p in data['publishers']])

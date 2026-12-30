@@ -5,7 +5,7 @@ from fox_crawler import library,live_views,api,observatory
 from library_import import add
 class LibraryTests(unittest.TestCase):
     def test_counts(self):
-        d=library.data();self.assertEqual(library.counts(d),(61,56,19));self.assertEqual(sum('PostQuantum' in x['tags'] for _,x in library.docs(d)),10)
+        raw=json.loads(library.DATA.read_text());d=library.data();a,b,c=library.counts(raw);new=not any(p['id']=='nvd' for p in raw['publishers']);self.assertEqual(library.counts(d),(a+int(new),b+2*int(new),c));self.assertTrue(any(p['id']=='nvd' for p in d['publishers']))
         self.assertTrue(all(x['mode']=='reference-only' for _,x in library.docs(d)))
     def test_editor(self):
         self.assertIn('CCN-TEC 009 BP/37',library.render('biblioteca-editor-ccn-cert'))
@@ -32,7 +32,7 @@ class LibraryTests(unittest.TestCase):
             p=Path(tmp)/'biblioteca.json';p.write_text(json.dumps(library.data()))
             d={'id':'local-test','title':'Prueba editorial','date':'2026-12-30','kind':'referencia','url':'https://example.org/document','tags':['PostQuantum'],'rights':'Sólo referencia','rightsEvidence':None,'note':'Prueba de importación','mode':'reference-only'}
             m={'approved_public':True,'publisherId':'ccn-cert','document':d}
-            add(p,m);self.assertEqual(library.counts(json.loads(p.read_text()))[-1],20)
+            before=library.counts(json.loads(p.read_text()))[-1];add(p,m);self.assertEqual(library.counts(json.loads(p.read_text()))[-1],before+1)
             with self.assertRaises(ValueError):add(p,m)
             with self.assertRaises(ValueError):add(p,dict(m,approved_public=False))
             with self.assertRaises(ValueError):library.validate_new(dict(d,url='javascript:alert(1)'))

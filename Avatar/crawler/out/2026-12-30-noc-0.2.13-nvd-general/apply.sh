@@ -13,6 +13,10 @@ data=(permisos-canales.json rag-tags-v1.3.json)
 tests=(test_round.py test_vendors.py test_library.py)
 (cd "$src" && sha256sum -c MANIFEST.sha256)
 (cd "$base" && sha256sum -c "$src/base.sha256")
+# Older production bundles did not install this optional historical test.
+if [[ -e "$base/tests/test_library.py" ]]; then
+ (cd "$base" && printf '%s\n' '0639657478488bce71b9a5da291543d9354e327c7cd7ac1639b6cb7eaf7af508  tests/test_library.py' | sha256sum -c -)
+fi
 test ! -e "$base/tests/test_nvd_general.py"
 systemctl is-active --quiet "$timer"
 stage=$(mktemp -d)
@@ -31,7 +35,7 @@ backup=/var/backups/fox-noc/nvd-general-$(date +%Y%m%d-%H%M%S)
 install -d -m700 "$backup"/{fox_crawler,data,tests}
 for f in "${files[@]}"; do cp -a "$base/fox_crawler/$f" "$backup/fox_crawler/"; done
 for f in "${data[@]}"; do cp -a "$base/data/$f" "$backup/data/"; done
-for f in "${tests[@]}"; do cp -a "$base/tests/$f" "$backup/tests/"; done
+for f in "${tests[@]}"; do if [[ -e "$base/tests/$f" ]]; then cp -a "$base/tests/$f" "$backup/tests/"; fi; done
 cp -a "$config" "$backup/config.json"
 models_active=0
 if systemctl is-active --quiet "$models"; then models_active=1; fi
@@ -52,6 +56,7 @@ rollback(){
     cp -a "$backup/tests/." "$base/tests/"
     cp -a "$backup/config.json" "$config"
     rm -f "$base/tests/test_nvd_general.py"
+    if [[ ! -e "$backup/tests/test_library.py" ]]; then rm -f "$base/tests/test_library.py"; fi
     restorecon "$config" "$base/fox_crawler/"*.py "$base/data/"*.json || true
     regen || true
     restart_services || true

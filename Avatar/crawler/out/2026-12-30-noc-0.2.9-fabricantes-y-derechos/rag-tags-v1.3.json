@@ -1,0 +1,340 @@
+{
+  "version": "1.4.2-motor",
+  "descripcion": "Vocabulario controlado compartido: observatorio, biblioteca y RAG. Atlas original inmutable.",
+  "labels": {
+    "datos": "Datos",
+    "sistemas": "Sistemas",
+    "monitorizacion": "Monitorización",
+    "riesgos": "Análisis de riesgos",
+    "cert": "CERT / CSIRT",
+    "directorio": "Directorios",
+    "alertas": "Boletines y alertas",
+    "mantenimiento": "Mantenimiento",
+    "formacion": "Formación",
+    "linux": "Linux",
+    "silicio": "Silicio",
+    "firmware": "Firmware",
+    "x86": "x86",
+    "arm": "Arm",
+    "gpu": "GPU",
+    "csaf": "CSAF",
+    "rss": "RSS",
+    "api": "API",
+    "respaldo": "Copias de seguridad",
+    "integridad": "Integridad",
+    "continuidad": "Continuidad",
+    "configuracion": "Configuración",
+    "actualizaciones": "Actualizaciones",
+    "registros": "Registros",
+    "trazabilidad": "Trazabilidad",
+    "capacidad": "Capacidad",
+    "metricas": "Métricas",
+    "disponibilidad": "Disponibilidad",
+    "dependencias": "Dependencias",
+    "acceso": "Control de acceso",
+    "autenticacion": "Autenticación",
+    "control": "Controles y mitigaciones",
+    "bases-de-datos": "Bases de datos",
+    "inventario": "Inventario",
+    "criptografia": "Criptografía y TLS",
+    "red": "Redes",
+    "procedencia": "Procedencia y atribución",
+    "derechos": "Metadatos de derechos (no autorización)",
+    "canal": "Canal de publicación",
+    "cobertura": "Cobertura geográfica o sectorial",
+    "laguna": "Información documental pendiente",
+    "hipotesis": "Hipótesis didáctica (Atlas)",
+    "observado": "Publicación observada (no incidente local)",
+    "vendor": "Fabricante",
+    "proyecto-libre": "Proyecto de software libre",
+    "hardware": "Hardware y plataformas",
+    "oracle": "Oracle",
+    "mongodb": "MongoDB",
+    "postgresql": "PostgreSQL",
+    "kernel": "Kernel",
+    "debian": "Debian",
+    "redhat": "Red Hat",
+    "referencia": "Referencia bibliográfica o canal",
+    "PostQuantum": "PostQuantum",
+    "HNDL": "Harvest Now, Decrypt Later",
+    "confidencialidad": "Confidencialidad",
+    "criptoagilidad": "Criptoagilidad",
+    "derechos-digitales": "Derechos digitales",
+    "desarrollo-sostenible": "Desarrollo sostenible",
+    "gobernanza-digital": "Gobernanza digital",
+    "ia-responsable": "IA responsable",
+    "privacidad": "Privacidad",
+    "software-libre": "Software libre",
+    "licencias": "Licencias",
+    "infraestructura-publica-digital": "Infraestructura pública digital",
+    "ciencia": "Ciencia",
+    "multilingue": "Multilingüe",
+    "intel": "Intel",
+    "amd": "AMD",
+    "mysql": "MySQL",
+    "mariadb": "MariaDB",
+    "openssl": "OpenSSL",
+    "openssh": "OpenSSH",
+    "nginx": "Nginx",
+    "kubernetes": "Kubernetes",
+    "virtualizacion": "Virtualización",
+    "contenedores": "Contenedores",
+    "cve": "Identificadores CVE",
+    "gestion-parches": "Gestión de parches",
+    "denegacion-servicio": "Denegación de servicio (según publicación)",
+    "certificados": "Certificados digitales",
+    "supply-chain": "Cadena de suministro",
+    "identidad": "Identidad digital",
+    "cert-eu": "CERT-EU",
+    "cert-fr": "CERT-FR",
+    "cisa-kev": "CISA · Catálogo KEV",
+    "conjunto-datos": "Conjunto de datos",
+    "eff": "EFF",
+    "letsencrypt": "Let’s Encrypt",
+    "nvd": "NVD / NIST"
+  },
+  "grupos": {
+    "disciplinas": [
+      "datos",
+      "sistemas",
+      "monitorizacion",
+      "riesgos"
+    ],
+    "tipoFuente": [
+      "cert",
+      "directorio",
+      "vendor",
+      "proyecto-libre",
+      "hardware",
+      "formacion"
+    ],
+    "canal": [
+      "rss",
+      "api",
+      "csaf"
+    ],
+    "estadoDocumental": [
+      "observado",
+      "hipotesis",
+      "laguna",
+      "referencia"
+    ],
+    "derechos": [
+      "derechos",
+      "procedencia"
+    ],
+    "tecnologia": [
+      "linux",
+      "bases-de-datos",
+      "silicio",
+      "firmware",
+      "x86",
+      "arm",
+      "gpu",
+      "kernel",
+      "debian",
+      "redhat",
+      "oracle",
+      "mongodb",
+      "postgresql",
+      "PostQuantum",
+      "HNDL",
+      "intel",
+      "amd",
+      "mysql",
+      "mariadb",
+      "openssl",
+      "openssh",
+      "nginx",
+      "kubernetes",
+      "virtualizacion",
+      "contenedores",
+      "certificados"
+    ],
+    "temas": [
+      "confidencialidad",
+      "criptoagilidad",
+      "derechos-digitales",
+      "desarrollo-sostenible",
+      "gobernanza-digital",
+      "ia-responsable",
+      "privacidad",
+      "software-libre",
+      "licencias",
+      "infraestructura-publica-digital",
+      "ciencia",
+      "multilingue",
+      "cve",
+      "gestion-parches",
+      "denegacion-servicio",
+      "supply-chain",
+      "identidad"
+    ]
+  },
+  "kindDefaults": {
+    "directory": [
+      "datos",
+      "directorio",
+      "cobertura"
+    ],
+    "national-cert": [
+      "monitorizacion",
+      "riesgos",
+      "cert",
+      "alertas"
+    ],
+    "regional-cert": [
+      "monitorizacion",
+      "riesgos",
+      "cert",
+      "alertas"
+    ],
+    "vendor": [
+      "sistemas",
+      "monitorizacion",
+      "mantenimiento",
+      "alertas",
+      "vendor"
+    ],
+    "education": [
+      "riesgos",
+      "formacion"
+    ],
+    "project": [
+      "sistemas",
+      "mantenimiento",
+      "proyecto-libre"
+    ],
+    "hardware": [
+      "sistemas",
+      "riesgos",
+      "monitorizacion",
+      "silicio",
+      "firmware",
+      "alertas",
+      "hardware"
+    ]
+  },
+  "sourceAdditions": {
+    "oracle-security-alerts": [
+      "oracle",
+      "nvd",
+      "datos",
+      "riesgos",
+      "bases-de-datos",
+      "vendor"
+    ],
+    "mongodb-security-bulletins": [
+      "mongodb",
+      "nvd",
+      "datos",
+      "riesgos",
+      "bases-de-datos",
+      "vendor"
+    ],
+    "debian-security": [
+      "monitorizacion",
+      "alertas",
+      "debian",
+      "proyecto-libre"
+    ],
+    "kernel-lts": [
+      "datos",
+      "actualizaciones",
+      "kernel",
+      "proyecto-libre"
+    ],
+    "redhat-security-data": [
+      "datos",
+      "linux",
+      "redhat",
+      "vendor"
+    ],
+    "eu-cert-security-advisories": [
+      "cert",
+      "cert-eu",
+      "monitorizacion",
+      "riesgos",
+      "alertas"
+    ],
+    "eu-cert-security-guidance": [
+      "cert",
+      "cert-eu",
+      "monitorizacion",
+      "riesgos",
+      "formacion"
+    ],
+    "eu-cert-threat-intelligence": [
+      "cert",
+      "cert-eu",
+      "monitorizacion",
+      "riesgos",
+      "alertas"
+    ],
+    "us-cisa": [
+      "cert",
+      "cisa-kev",
+      "cve",
+      "monitorizacion",
+      "riesgos",
+      "gestion-parches"
+    ],
+    "fr-cert-avis": [
+      "cert-fr"
+    ],
+    "fr-cert-recommandations": [
+      "cert-fr"
+    ],
+    "eff": [
+      "eff",
+      "derechos-digitales",
+      "riesgos"
+    ],
+    "letsencrypt": [
+      "letsencrypt",
+      "criptografia",
+      "certificados",
+      "sistemas"
+    ],
+    "intel-security": [
+      "intel",
+      "csaf",
+      "silicio",
+      "hardware",
+      "sistemas",
+      "mantenimiento"
+    ],
+    "amd-security": [
+      "amd",
+      "nvd",
+      "hardware",
+      "sistemas",
+      "riesgos",
+      "mantenimiento"
+    ],
+    "arm-security": [
+      "arm",
+      "nvd",
+      "hardware",
+      "sistemas",
+      "riesgos",
+      "mantenimiento"
+    ],
+    "redhat-nvd": [
+      "redhat",
+      "nvd",
+      "linux",
+      "sistemas",
+      "mantenimiento"
+    ]
+  },
+  "notas": [
+    "Los tags de estadoDocumental (observado, hipotesis, laguna) sirven para que el generador de RAG distinga procedencia sin inventar evidencia.",
+    "Los tags de derechos y procedencia permiten filtrar en la integración al core qué material puede citarse o indexarse.",
+    "Los tags de tecnología específica (oracle, mongodb, etc.) son aditivos; no sustituyen a bases-de-datos ni a vendor.",
+    "Compatible con el esquema actual. No requiere regenerar el Atlas fijado.",
+    "Uso aditivo en vistas RAG, observatorio y biblioteca. Derechos/procedencia no conceden permiso; indexación se limita a proyección documental pública, metadatos y Atlas original. Los tags existentes, los estados del crawler y el Atlas fijo no se modifican.",
+    "Motor 1.4: reglas multilingües sobre campos públicos; coincidencia léxica no acredita impacto ni derechos; etiquetas de origen/editor conservadas."
+  ],
+  "atribucion": "Avatar · Fox Malapinta Guild; notas de integración AlaWise / María; original 6b0063a087580f52a783b9ee01f607e8ad50772d"
+}

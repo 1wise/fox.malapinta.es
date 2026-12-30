@@ -42,3 +42,6 @@ No ejecutar bucles de reintento manual; si el proveedor devuelve 403/429, invest
 139 pruebas automatizadas sobre la etapa 0.2.21, con fixtures sintéticos y validación offline de fuente, límites, hashes, rollback, paginación, privacidad de Debian y presupuesto compartido. No se ha descargado en esta validación el corpus real completo; el primer ciclo de Camelot acredita ejecución y cobertura real.
 
 Prueba de escala sintética: 50.000 registros en 3,89 s de importación; página 1000 (50 resultados) en 0,007 s; exportación y doble verificación de 50.000 registros en 4,93 s en el entorno de prueba. No son tiempos medidos en Camelot.
+
+### Corrección de enrutamiento
+Las rutas HTTPS del archivo usan coincidencias exactas y URI upstream explícita, con prueba independiente de HTML/JSON en la API privada y en cada vhost. No se altera ninguna otra ruta. Si un chequeo falla, imprime la URL y su código HTTP y revierte código y Nginx.

@@ -89,10 +89,20 @@ for i in {1..30};do
   sleep 1
 done
 python3 -c 'import json,sys;assert json.load(open(sys.argv[1]))["version"]=="0.2.21"' "$stage/health.json"
+probe(){
+  local url=$1 output=$2 code
+  shift 2
+  code=$(curl --noproxy '*' -4sS --max-time 20 -o "$output" -w '%{http_code}' "$@" "$url")
+  echo "$url → HTTP $code"
+  [[ "$code" == 200 ]]
+}
+# First verify the actual private API route, separately from Nginx.
+probe http://127.0.0.1:8790/noc-archivo.json "$stage/backend.json"
+probe http://127.0.0.1:8790/noc-archivo.html "$stage/backend.html"
 systemctl reload nginx
 for domain in fox.ask-jeeves.pro fox.malapinta.es;do
- curl -4fsS --max-time 20 --resolve "$domain:443:127.0.0.1" "https://$domain/noc-archivo.json" >"$stage/$domain.json"
- curl -4fsS --max-time 20 --resolve "$domain:443:127.0.0.1" "https://$domain/noc-archivo.html" >"$stage/$domain.html"
+ probe "https://$domain/noc-archivo.json" "$stage/$domain.json" --resolve "$domain:443:127.0.0.1"
+ probe "https://$domain/noc-archivo.html" "$stage/$domain.html" --resolve "$domain:443:127.0.0.1"
 done
 python3 - "$stage" <<'PY'
 import json,sys

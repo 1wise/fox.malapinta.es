@@ -1,0 +1,9 @@
+[Unit]
+Description=FOX completar etiquetas del archivo sin consultas externas
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=1min
+AccuracySec=20s
+Unit=fox-history-tags.service
+[Install]
+WantedBy=timers.target

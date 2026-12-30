@@ -1,0 +1,2370 @@
+{
+  "schema": "fox.formative-trees.v1",
+  "version": "1.0.0",
+  "scope": "Itinerarios didácticos conceptuales; no incidentes observados, ni evaluaciones de impacto reales. Las asociaciones por posición no implican causalidad ni una vulnerabilidad de la pieza Linux.",
+  "roots": [
+    {
+      "id": "datos",
+      "label": "Datos",
+      "tag": "datos",
+      "themes": [
+        {
+          "id": "integridad-copia",
+          "label": "Integridad y comprobación de copias",
+          "tag": "integridad",
+          "leaves": [
+            {
+              "id": "datos-integridad-copia-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-001",
+                "title": "Integridad de copia no verificada (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-001",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Describe qué sabes de integridad de una copia según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de PostgreSQL?"
+            },
+            {
+              "id": "datos-integridad-copia-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-007",
+                "title": "Integridad de copia no verificada (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-007",
+                "title": "MySQL (datos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre integridad de una copia. Indica una predicción que permita distinguirlas sin alterar MySQL."
+            },
+            {
+              "id": "datos-integridad-copia-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-013",
+                "title": "Integridad de copia no verificada (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-013",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar integridad de una copia en rsync/backup. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "datos-integridad-copia-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-019",
+                "title": "Integridad de copia no verificada (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-019",
+                "title": "journald logs (datos)"
+              },
+              "question": "Compara la evidencia disponible sobre integridad de una copia con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de journald logs?"
+            },
+            {
+              "id": "datos-integridad-copia-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-025",
+                "title": "Integridad de copia no verificada (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-025",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Formula una medida proporcionada para integridad de una copia en un entorno de ejercicio con base de datos de inventario. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "datos-integridad-copia-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-031",
+                "title": "Integridad de copia no verificada (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-031",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Expón tu conclusión sobre integridad de una copia, sus incertidumbres, el papel de PostgreSQL y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "respaldo-datos",
+          "label": "Respaldo y recuperación",
+          "tag": "respaldo",
+          "leaves": [
+            {
+              "id": "datos-respaldo-datos-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-002",
+                "title": "Dato crítico sin respaldo reciente (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-002",
+                "title": "MySQL (datos)"
+              },
+              "question": "Describe qué sabes de vigencia y utilidad del respaldo según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de MySQL?"
+            },
+            {
+              "id": "datos-respaldo-datos-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-008",
+                "title": "Dato crítico sin respaldo reciente (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-008",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre vigencia y utilidad del respaldo. Indica una predicción que permita distinguirlas sin alterar rsync/backup."
+            },
+            {
+              "id": "datos-respaldo-datos-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-014",
+                "title": "Dato crítico sin respaldo reciente (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-014",
+                "title": "journald logs (datos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar vigencia y utilidad del respaldo en journald logs. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "datos-respaldo-datos-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-020",
+                "title": "Dato crítico sin respaldo reciente (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-020",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Compara la evidencia disponible sobre vigencia y utilidad del respaldo con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de base de datos de inventario?"
+            },
+            {
+              "id": "datos-respaldo-datos-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-026",
+                "title": "Dato crítico sin respaldo reciente (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-026",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Formula una medida proporcionada para vigencia y utilidad del respaldo en un entorno de ejercicio con PostgreSQL. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "datos-respaldo-datos-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-032",
+                "title": "Dato crítico sin respaldo reciente (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-032",
+                "title": "MySQL (datos)"
+              },
+              "question": "Expón tu conclusión sobre vigencia y utilidad del respaldo, sus incertidumbres, el papel de MySQL y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "esquemas-datos",
+          "label": "Esquemas y cambios",
+          "tag": "esquemas-datos",
+          "leaves": [
+            {
+              "id": "datos-esquemas-datos-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-003",
+                "title": "Esquema de datos desactualizado (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-003",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Describe qué sabes de compatibilidad de un esquema según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de rsync/backup?"
+            },
+            {
+              "id": "datos-esquemas-datos-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-009",
+                "title": "Esquema de datos desactualizado (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-009",
+                "title": "journald logs (datos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre compatibilidad de un esquema. Indica una predicción que permita distinguirlas sin alterar journald logs."
+            },
+            {
+              "id": "datos-esquemas-datos-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-015",
+                "title": "Esquema de datos desactualizado (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-015",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar compatibilidad de un esquema en base de datos de inventario. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "datos-esquemas-datos-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-021",
+                "title": "Esquema de datos desactualizado (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-021",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Compara la evidencia disponible sobre compatibilidad de un esquema con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de PostgreSQL?"
+            },
+            {
+              "id": "datos-esquemas-datos-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-027",
+                "title": "Esquema de datos desactualizado (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-027",
+                "title": "MySQL (datos)"
+              },
+              "question": "Formula una medida proporcionada para compatibilidad de un esquema en un entorno de ejercicio con MySQL. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "datos-esquemas-datos-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-033",
+                "title": "Esquema de datos desactualizado (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-033",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Expón tu conclusión sobre compatibilidad de un esquema, sus incertidumbres, el papel de rsync/backup y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "registro-cambios",
+          "label": "Registro de cambios",
+          "tag": "registros",
+          "leaves": [
+            {
+              "id": "datos-registro-cambios-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-004",
+                "title": "Registro de cambios incompleto (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-004",
+                "title": "journald logs (datos)"
+              },
+              "question": "Describe qué sabes de trazabilidad de un cambio según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de journald logs?"
+            },
+            {
+              "id": "datos-registro-cambios-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-010",
+                "title": "Registro de cambios incompleto (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-010",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre trazabilidad de un cambio. Indica una predicción que permita distinguirlas sin alterar base de datos de inventario."
+            },
+            {
+              "id": "datos-registro-cambios-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-016",
+                "title": "Registro de cambios incompleto (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-016",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar trazabilidad de un cambio en PostgreSQL. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "datos-registro-cambios-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-022",
+                "title": "Registro de cambios incompleto (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-022",
+                "title": "MySQL (datos)"
+              },
+              "question": "Compara la evidencia disponible sobre trazabilidad de un cambio con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de MySQL?"
+            },
+            {
+              "id": "datos-registro-cambios-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-028",
+                "title": "Registro de cambios incompleto (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-028",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Formula una medida proporcionada para trazabilidad de un cambio en un entorno de ejercicio con rsync/backup. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "datos-registro-cambios-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-034",
+                "title": "Registro de cambios incompleto (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-034",
+                "title": "journald logs (datos)"
+              },
+              "question": "Expón tu conclusión sobre trazabilidad de un cambio, sus incertidumbres, el papel de journald logs y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "fuentes-contraste",
+          "label": "Procedencia y contraste de fuentes",
+          "tag": "procedencia",
+          "leaves": [
+            {
+              "id": "datos-fuentes-contraste-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-005",
+                "title": "Fuente de datos sin contraste (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-005",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Describe qué sabes de procedencia y coherencia del dato según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de base de datos de inventario?"
+            },
+            {
+              "id": "datos-fuentes-contraste-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-011",
+                "title": "Fuente de datos sin contraste (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-011",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre procedencia y coherencia del dato. Indica una predicción que permita distinguirlas sin alterar PostgreSQL."
+            },
+            {
+              "id": "datos-fuentes-contraste-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-017",
+                "title": "Fuente de datos sin contraste (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-017",
+                "title": "MySQL (datos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar procedencia y coherencia del dato en MySQL. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "datos-fuentes-contraste-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-023",
+                "title": "Fuente de datos sin contraste (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-023",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Compara la evidencia disponible sobre procedencia y coherencia del dato con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de rsync/backup?"
+            },
+            {
+              "id": "datos-fuentes-contraste-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-029",
+                "title": "Fuente de datos sin contraste (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-029",
+                "title": "journald logs (datos)"
+              },
+              "question": "Formula una medida proporcionada para procedencia y coherencia del dato en un entorno de ejercicio con journald logs. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "datos-fuentes-contraste-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-035",
+                "title": "Fuente de datos sin contraste (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-035",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Expón tu conclusión sobre procedencia y coherencia del dato, sus incertidumbres, el papel de base de datos de inventario y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "capacidad-datos",
+          "label": "Volumen y capacidad",
+          "tag": "capacidad",
+          "leaves": [
+            {
+              "id": "datos-capacidad-datos-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-006",
+                "title": "Volumen de datos sin umbral de alerta (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-006",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Describe qué sabes de capacidad y umbral de volumen según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de PostgreSQL?"
+            },
+            {
+              "id": "datos-capacidad-datos-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-012",
+                "title": "Volumen de datos sin umbral de alerta (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-012",
+                "title": "MySQL (datos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre capacidad y umbral de volumen. Indica una predicción que permita distinguirlas sin alterar MySQL."
+            },
+            {
+              "id": "datos-capacidad-datos-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-018",
+                "title": "Volumen de datos sin umbral de alerta (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-018",
+                "title": "rsync/backup (datos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar capacidad y umbral de volumen en rsync/backup. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "datos-capacidad-datos-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-024",
+                "title": "Volumen de datos sin umbral de alerta (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-024",
+                "title": "journald logs (datos)"
+              },
+              "question": "Compara la evidencia disponible sobre capacidad y umbral de volumen con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de journald logs?"
+            },
+            {
+              "id": "datos-capacidad-datos-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-030",
+                "title": "Volumen de datos sin umbral de alerta (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-030",
+                "title": "base de datos de inventario (datos)"
+              },
+              "question": "Formula una medida proporcionada para capacidad y umbral de volumen en un entorno de ejercicio con base de datos de inventario. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "datos-capacidad-datos-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-036",
+                "title": "Volumen de datos sin umbral de alerta (datos)"
+              },
+              "maintenance": {
+                "code": "LINUX-036",
+                "title": "PostgreSQL (datos)"
+              },
+              "question": "Expón tu conclusión sobre capacidad y umbral de volumen, sus incertidumbres, el papel de PostgreSQL y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sistemas",
+      "label": "Sistemas",
+      "tag": "sistemas",
+      "themes": [
+        {
+          "id": "redundancia-servicio",
+          "label": "Redundancia de servicios",
+          "tag": "redundancia",
+          "leaves": [
+            {
+              "id": "sistemas-redundancia-servicio-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-037",
+                "title": "Servicio crítico sin redundancia (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-037",
+                "title": "Linux Kernel LTS (sistemas)"
+              },
+              "question": "Describe qué sabes de dependencia de un único servicio según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de Linux Kernel LTS?"
+            },
+            {
+              "id": "sistemas-redundancia-servicio-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-043",
+                "title": "Servicio crítico sin redundancia (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-043",
+                "title": "Linux Kernel LTS (sistemas)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre dependencia de un único servicio. Indica una predicción que permita distinguirlas sin alterar Linux Kernel LTS."
+            },
+            {
+              "id": "sistemas-redundancia-servicio-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-049",
+                "title": "Servicio crítico sin redundancia (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-049",
+                "title": "Linux Kernel LTS (sistemas)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar dependencia de un único servicio en Linux Kernel LTS. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "sistemas-redundancia-servicio-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-055",
+                "title": "Servicio crítico sin redundancia (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-055",
+                "title": "Linux Kernel LTS (sistemas)"
+              },
+              "question": "Compara la evidencia disponible sobre dependencia de un único servicio con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de Linux Kernel LTS?"
+            },
+            {
+              "id": "sistemas-redundancia-servicio-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-061",
+                "title": "Servicio crítico sin redundancia (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-061",
+                "title": "Linux Kernel LTS (sistemas)"
+              },
+              "question": "Formula una medida proporcionada para dependencia de un único servicio en un entorno de ejercicio con Linux Kernel LTS. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "sistemas-redundancia-servicio-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-067",
+                "title": "Servicio crítico sin redundancia (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-067",
+                "title": "Linux Kernel LTS (sistemas)"
+              },
+              "question": "Expón tu conclusión sobre dependencia de un único servicio, sus incertidumbres, el papel de Linux Kernel LTS y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "arranque-configuracion",
+          "label": "Arranque y configuración",
+          "tag": "arranque",
+          "leaves": [
+            {
+              "id": "sistemas-arranque-configuracion-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-038",
+                "title": "Configuración de arranque no documentada (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-038",
+                "title": "systemd (sistemas)"
+              },
+              "question": "Describe qué sabes de reproducibilidad del arranque según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de systemd?"
+            },
+            {
+              "id": "sistemas-arranque-configuracion-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-044",
+                "title": "Configuración de arranque no documentada (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-044",
+                "title": "systemd (sistemas)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre reproducibilidad del arranque. Indica una predicción que permita distinguirlas sin alterar systemd."
+            },
+            {
+              "id": "sistemas-arranque-configuracion-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-050",
+                "title": "Configuración de arranque no documentada (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-050",
+                "title": "systemd (sistemas)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar reproducibilidad del arranque en systemd. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "sistemas-arranque-configuracion-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-056",
+                "title": "Configuración de arranque no documentada (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-056",
+                "title": "systemd (sistemas)"
+              },
+              "question": "Compara la evidencia disponible sobre reproducibilidad del arranque con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de systemd?"
+            },
+            {
+              "id": "sistemas-arranque-configuracion-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-062",
+                "title": "Configuración de arranque no documentada (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-062",
+                "title": "systemd (sistemas)"
+              },
+              "question": "Formula una medida proporcionada para reproducibilidad del arranque en un entorno de ejercicio con systemd. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "sistemas-arranque-configuracion-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-068",
+                "title": "Configuración de arranque no documentada (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-068",
+                "title": "systemd (sistemas)"
+              },
+              "question": "Expón tu conclusión sobre reproducibilidad del arranque, sus incertidumbres, el papel de systemd y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "dependencia-nodo",
+          "label": "Dependencias y nodos",
+          "tag": "dependencias",
+          "leaves": [
+            {
+              "id": "sistemas-dependencia-nodo-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-039",
+                "title": "Dependencia de un único nodo (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-039",
+                "title": "GRUB (sistemas)"
+              },
+              "question": "Describe qué sabes de dependencia entre componentes según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de GRUB?"
+            },
+            {
+              "id": "sistemas-dependencia-nodo-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-045",
+                "title": "Dependencia de un único nodo (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-045",
+                "title": "GRUB (sistemas)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre dependencia entre componentes. Indica una predicción que permita distinguirlas sin alterar GRUB."
+            },
+            {
+              "id": "sistemas-dependencia-nodo-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-051",
+                "title": "Dependencia de un único nodo (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-051",
+                "title": "GRUB (sistemas)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar dependencia entre componentes en GRUB. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "sistemas-dependencia-nodo-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-057",
+                "title": "Dependencia de un único nodo (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-057",
+                "title": "GRUB (sistemas)"
+              },
+              "question": "Compara la evidencia disponible sobre dependencia entre componentes con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de GRUB?"
+            },
+            {
+              "id": "sistemas-dependencia-nodo-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-063",
+                "title": "Dependencia de un único nodo (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-063",
+                "title": "GRUB (sistemas)"
+              },
+              "question": "Formula una medida proporcionada para dependencia entre componentes en un entorno de ejercicio con GRUB. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "sistemas-dependencia-nodo-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-069",
+                "title": "Dependencia de un único nodo (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-069",
+                "title": "GRUB (sistemas)"
+              },
+              "question": "Expón tu conclusión sobre dependencia entre componentes, sus incertidumbres, el papel de GRUB y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "actualizacion-sistema",
+          "label": "Actualización y compatibilidad",
+          "tag": "actualizaciones",
+          "leaves": [
+            {
+              "id": "sistemas-actualizacion-sistema-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-040",
+                "title": "Actualización de sistema pendiente (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-040",
+                "title": "glibc (sistemas)"
+              },
+              "question": "Describe qué sabes de vigencia de la versión según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de glibc?"
+            },
+            {
+              "id": "sistemas-actualizacion-sistema-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-046",
+                "title": "Actualización de sistema pendiente (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-046",
+                "title": "glibc (sistemas)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre vigencia de la versión. Indica una predicción que permita distinguirlas sin alterar glibc."
+            },
+            {
+              "id": "sistemas-actualizacion-sistema-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-052",
+                "title": "Actualización de sistema pendiente (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-052",
+                "title": "glibc (sistemas)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar vigencia de la versión en glibc. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "sistemas-actualizacion-sistema-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-058",
+                "title": "Actualización de sistema pendiente (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-058",
+                "title": "glibc (sistemas)"
+              },
+              "question": "Compara la evidencia disponible sobre vigencia de la versión con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de glibc?"
+            },
+            {
+              "id": "sistemas-actualizacion-sistema-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-064",
+                "title": "Actualización de sistema pendiente (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-064",
+                "title": "glibc (sistemas)"
+              },
+              "question": "Formula una medida proporcionada para vigencia de la versión en un entorno de ejercicio con glibc. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "sistemas-actualizacion-sistema-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-070",
+                "title": "Actualización de sistema pendiente (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-070",
+                "title": "glibc (sistemas)"
+              },
+              "question": "Expón tu conclusión sobre vigencia de la versión, sus incertidumbres, el papel de glibc y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "control-acceso",
+          "label": "Permisos y control de acceso",
+          "tag": "acceso",
+          "leaves": [
+            {
+              "id": "sistemas-control-acceso-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-041",
+                "title": "Permisos de sistema demasiado amplios (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-041",
+                "title": "OpenSSH (sistemas)"
+              },
+              "question": "Describe qué sabes de ámbito necesario de acceso según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de OpenSSH?"
+            },
+            {
+              "id": "sistemas-control-acceso-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-047",
+                "title": "Permisos de sistema demasiado amplios (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-047",
+                "title": "OpenSSH (sistemas)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre ámbito necesario de acceso. Indica una predicción que permita distinguirlas sin alterar OpenSSH."
+            },
+            {
+              "id": "sistemas-control-acceso-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-053",
+                "title": "Permisos de sistema demasiado amplios (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-053",
+                "title": "OpenSSH (sistemas)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar ámbito necesario de acceso en OpenSSH. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "sistemas-control-acceso-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-059",
+                "title": "Permisos de sistema demasiado amplios (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-059",
+                "title": "OpenSSH (sistemas)"
+              },
+              "question": "Compara la evidencia disponible sobre ámbito necesario de acceso con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de OpenSSH?"
+            },
+            {
+              "id": "sistemas-control-acceso-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-065",
+                "title": "Permisos de sistema demasiado amplios (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-065",
+                "title": "OpenSSH (sistemas)"
+              },
+              "question": "Formula una medida proporcionada para ámbito necesario de acceso en un entorno de ejercicio con OpenSSH. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "sistemas-control-acceso-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-071",
+                "title": "Permisos de sistema demasiado amplios (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-071",
+                "title": "OpenSSH (sistemas)"
+              },
+              "question": "Expón tu conclusión sobre ámbito necesario de acceso, sus incertidumbres, el papel de OpenSSH y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "capacidad-sistema",
+          "label": "Recursos y capacidad",
+          "tag": "capacidad",
+          "leaves": [
+            {
+              "id": "sistemas-capacidad-sistema-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-042",
+                "title": "Recurso del sistema cerca del límite (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-042",
+                "title": "sudo (sistemas)"
+              },
+              "question": "Describe qué sabes de margen de recursos según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de sudo?"
+            },
+            {
+              "id": "sistemas-capacidad-sistema-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-048",
+                "title": "Recurso del sistema cerca del límite (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-048",
+                "title": "sudo (sistemas)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre margen de recursos. Indica una predicción que permita distinguirlas sin alterar sudo."
+            },
+            {
+              "id": "sistemas-capacidad-sistema-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-054",
+                "title": "Recurso del sistema cerca del límite (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-054",
+                "title": "sudo (sistemas)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar margen de recursos en sudo. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "sistemas-capacidad-sistema-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-060",
+                "title": "Recurso del sistema cerca del límite (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-060",
+                "title": "sudo (sistemas)"
+              },
+              "question": "Compara la evidencia disponible sobre margen de recursos con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de sudo?"
+            },
+            {
+              "id": "sistemas-capacidad-sistema-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-066",
+                "title": "Recurso del sistema cerca del límite (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-066",
+                "title": "sudo (sistemas)"
+              },
+              "question": "Formula una medida proporcionada para margen de recursos en un entorno de ejercicio con sudo. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "sistemas-capacidad-sistema-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-072",
+                "title": "Recurso del sistema cerca del límite (sistemas)"
+              },
+              "maintenance": {
+                "code": "LINUX-072",
+                "title": "sudo (sistemas)"
+              },
+              "question": "Expón tu conclusión sobre margen de recursos, sus incertidumbres, el papel de sudo y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monitorizacion",
+      "label": "Monitorización",
+      "tag": "monitorizacion",
+      "themes": [
+        {
+          "id": "metricas-umbral",
+          "label": "Métricas y umbrales",
+          "tag": "metricas",
+          "leaves": [
+            {
+              "id": "monitorizacion-metricas-umbral-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-073",
+                "title": "Métrica crítica sin umbral (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-073",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Describe qué sabes de significado de una métrica según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de fail2ban?"
+            },
+            {
+              "id": "monitorizacion-metricas-umbral-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-079",
+                "title": "Métrica crítica sin umbral (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-079",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre significado de una métrica. Indica una predicción que permita distinguirlas sin alterar auditd."
+            },
+            {
+              "id": "monitorizacion-metricas-umbral-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-085",
+                "title": "Métrica crítica sin umbral (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-085",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar significado de una métrica en Prometheus node exporter. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "monitorizacion-metricas-umbral-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-091",
+                "title": "Métrica crítica sin umbral (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-091",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Compara la evidencia disponible sobre significado de una métrica con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de journald?"
+            },
+            {
+              "id": "monitorizacion-metricas-umbral-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-097",
+                "title": "Métrica crítica sin umbral (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-097",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Formula una medida proporcionada para significado de una métrica en un entorno de ejercicio con cron timers. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "monitorizacion-metricas-umbral-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-103",
+                "title": "Métrica crítica sin umbral (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-103",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Expón tu conclusión sobre significado de una métrica, sus incertidumbres, el papel de fail2ban y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "alertas-silencios",
+          "label": "Alertas y silencios",
+          "tag": "alertas",
+          "leaves": [
+            {
+              "id": "monitorizacion-alertas-silencios-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-074",
+                "title": "Alerta desactivada o silenciada (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-074",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Describe qué sabes de vigencia y alcance de una alerta según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de auditd?"
+            },
+            {
+              "id": "monitorizacion-alertas-silencios-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-080",
+                "title": "Alerta desactivada o silenciada (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-080",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre vigencia y alcance de una alerta. Indica una predicción que permita distinguirlas sin alterar Prometheus node exporter."
+            },
+            {
+              "id": "monitorizacion-alertas-silencios-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-086",
+                "title": "Alerta desactivada o silenciada (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-086",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar vigencia y alcance de una alerta en journald. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "monitorizacion-alertas-silencios-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-092",
+                "title": "Alerta desactivada o silenciada (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-092",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Compara la evidencia disponible sobre vigencia y alcance de una alerta con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de cron timers?"
+            },
+            {
+              "id": "monitorizacion-alertas-silencios-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-098",
+                "title": "Alerta desactivada o silenciada (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-098",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Formula una medida proporcionada para vigencia y alcance de una alerta en un entorno de ejercicio con fail2ban. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "monitorizacion-alertas-silencios-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-104",
+                "title": "Alerta desactivada o silenciada (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-104",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Expón tu conclusión sobre vigencia y alcance de una alerta, sus incertidumbres, el papel de auditd y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "retencion-registros",
+          "label": "Retención de registros",
+          "tag": "retencion",
+          "leaves": [
+            {
+              "id": "monitorizacion-retencion-registros-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-075",
+                "title": "Retención de logs insuficiente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-075",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Describe qué sabes de periodo y calidad de los registros según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de Prometheus node exporter?"
+            },
+            {
+              "id": "monitorizacion-retencion-registros-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-081",
+                "title": "Retención de logs insuficiente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-081",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre periodo y calidad de los registros. Indica una predicción que permita distinguirlas sin alterar journald."
+            },
+            {
+              "id": "monitorizacion-retencion-registros-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-087",
+                "title": "Retención de logs insuficiente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-087",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar periodo y calidad de los registros en cron timers. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "monitorizacion-retencion-registros-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-093",
+                "title": "Retención de logs insuficiente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-093",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Compara la evidencia disponible sobre periodo y calidad de los registros con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de fail2ban?"
+            },
+            {
+              "id": "monitorizacion-retencion-registros-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-099",
+                "title": "Retención de logs insuficiente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-099",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Formula una medida proporcionada para periodo y calidad de los registros en un entorno de ejercicio con auditd. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "monitorizacion-retencion-registros-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-105",
+                "title": "Retención de logs insuficiente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-105",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Expón tu conclusión sobre periodo y calidad de los registros, sus incertidumbres, el papel de Prometheus node exporter y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "disponibilidad-servicio",
+          "label": "Disponibilidad y comprobaciones",
+          "tag": "disponibilidad",
+          "leaves": [
+            {
+              "id": "monitorizacion-disponibilidad-servicio-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-076",
+                "title": "Falta de comprobación de disponibilidad (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-076",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Describe qué sabes de disponibilidad del servicio según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de journald?"
+            },
+            {
+              "id": "monitorizacion-disponibilidad-servicio-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-082",
+                "title": "Falta de comprobación de disponibilidad (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-082",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre disponibilidad del servicio. Indica una predicción que permita distinguirlas sin alterar cron timers."
+            },
+            {
+              "id": "monitorizacion-disponibilidad-servicio-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-088",
+                "title": "Falta de comprobación de disponibilidad (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-088",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar disponibilidad del servicio en fail2ban. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "monitorizacion-disponibilidad-servicio-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-094",
+                "title": "Falta de comprobación de disponibilidad (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-094",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Compara la evidencia disponible sobre disponibilidad del servicio con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de auditd?"
+            },
+            {
+              "id": "monitorizacion-disponibilidad-servicio-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-100",
+                "title": "Falta de comprobación de disponibilidad (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-100",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Formula una medida proporcionada para disponibilidad del servicio en un entorno de ejercicio con Prometheus node exporter. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "monitorizacion-disponibilidad-servicio-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-106",
+                "title": "Falta de comprobación de disponibilidad (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-106",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Expón tu conclusión sobre disponibilidad del servicio, sus incertidumbres, el papel de journald y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "observabilidad-panel",
+          "label": "Observabilidad y paneles",
+          "tag": "observabilidad",
+          "leaves": [
+            {
+              "id": "monitorizacion-observabilidad-panel-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-077",
+                "title": "Dashboard sin actualización reciente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-077",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Describe qué sabes de vigencia del panel de observación según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de cron timers?"
+            },
+            {
+              "id": "monitorizacion-observabilidad-panel-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-083",
+                "title": "Dashboard sin actualización reciente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-083",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre vigencia del panel de observación. Indica una predicción que permita distinguirlas sin alterar fail2ban."
+            },
+            {
+              "id": "monitorizacion-observabilidad-panel-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-089",
+                "title": "Dashboard sin actualización reciente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-089",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar vigencia del panel de observación en auditd. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "monitorizacion-observabilidad-panel-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-095",
+                "title": "Dashboard sin actualización reciente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-095",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Compara la evidencia disponible sobre vigencia del panel de observación con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de Prometheus node exporter?"
+            },
+            {
+              "id": "monitorizacion-observabilidad-panel-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-101",
+                "title": "Dashboard sin actualización reciente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-101",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Formula una medida proporcionada para vigencia del panel de observación en un entorno de ejercicio con journald. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "monitorizacion-observabilidad-panel-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-107",
+                "title": "Dashboard sin actualización reciente (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-107",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Expón tu conclusión sobre vigencia del panel de observación, sus incertidumbres, el papel de cron timers y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "anomalias-eventos",
+          "label": "Eventos y anomalías",
+          "tag": "anomalias",
+          "leaves": [
+            {
+              "id": "monitorizacion-anomalias-eventos-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-078",
+                "title": "Evento anómalo no investigado (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-078",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Describe qué sabes de anomalía y línea base según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de fail2ban?"
+            },
+            {
+              "id": "monitorizacion-anomalias-eventos-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-084",
+                "title": "Evento anómalo no investigado (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-084",
+                "title": "auditd (monitorizacion)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre anomalía y línea base. Indica una predicción que permita distinguirlas sin alterar auditd."
+            },
+            {
+              "id": "monitorizacion-anomalias-eventos-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-090",
+                "title": "Evento anómalo no investigado (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-090",
+                "title": "Prometheus node exporter (monitorizacion)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar anomalía y línea base en Prometheus node exporter. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "monitorizacion-anomalias-eventos-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-096",
+                "title": "Evento anómalo no investigado (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-096",
+                "title": "journald (monitorizacion)"
+              },
+              "question": "Compara la evidencia disponible sobre anomalía y línea base con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de journald?"
+            },
+            {
+              "id": "monitorizacion-anomalias-eventos-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-102",
+                "title": "Evento anómalo no investigado (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-102",
+                "title": "cron timers (monitorizacion)"
+              },
+              "question": "Formula una medida proporcionada para anomalía y línea base en un entorno de ejercicio con cron timers. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "monitorizacion-anomalias-eventos-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-108",
+                "title": "Evento anómalo no investigado (monitorizacion)"
+              },
+              "maintenance": {
+                "code": "LINUX-108",
+                "title": "fail2ban (monitorizacion)"
+              },
+              "question": "Expón tu conclusión sobre anomalía y línea base, sus incertidumbres, el papel de fail2ban y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analisis_riesgos",
+      "label": "Análisis de riesgos",
+      "tag": "riesgos",
+      "themes": [
+        {
+          "id": "control-riesgo",
+          "label": "Controles de riesgo",
+          "tag": "control",
+          "leaves": [
+            {
+              "id": "analisis_riesgos-control-riesgo-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-109",
+                "title": "Riesgo identificado sin medida (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-109",
+                "title": "SELinux (analisis_riesgos)"
+              },
+              "question": "Describe qué sabes de pertinencia de un control según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de SELinux?"
+            },
+            {
+              "id": "analisis_riesgos-control-riesgo-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-115",
+                "title": "Riesgo identificado sin medida (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-115",
+                "title": "SELinux (analisis_riesgos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre pertinencia de un control. Indica una predicción que permita distinguirlas sin alterar SELinux."
+            },
+            {
+              "id": "analisis_riesgos-control-riesgo-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-121",
+                "title": "Riesgo identificado sin medida (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-121",
+                "title": "SELinux (analisis_riesgos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar pertinencia de un control en SELinux. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "analisis_riesgos-control-riesgo-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-127",
+                "title": "Riesgo identificado sin medida (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-127",
+                "title": "SELinux (analisis_riesgos)"
+              },
+              "question": "Compara la evidencia disponible sobre pertinencia de un control con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de SELinux?"
+            },
+            {
+              "id": "analisis_riesgos-control-riesgo-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-133",
+                "title": "Riesgo identificado sin medida (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-133",
+                "title": "SELinux (analisis_riesgos)"
+              },
+              "question": "Formula una medida proporcionada para pertinencia de un control en un entorno de ejercicio con SELinux. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "analisis_riesgos-control-riesgo-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-139",
+                "title": "Riesgo identificado sin medida (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-139",
+                "title": "SELinux (analisis_riesgos)"
+              },
+              "question": "Expón tu conclusión sobre pertinencia de un control, sus incertidumbres, el papel de SELinux y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "impacto",
+          "label": "Evaluación de impacto",
+          "tag": "evaluacion-impacto",
+          "leaves": [
+            {
+              "id": "analisis_riesgos-impacto-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-110",
+                "title": "Evaluación de impacto desactualizada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-110",
+                "title": "nftables (analisis_riesgos)"
+              },
+              "question": "Describe qué sabes de alcance y actualización del impacto según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de nftables?"
+            },
+            {
+              "id": "analisis_riesgos-impacto-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-116",
+                "title": "Evaluación de impacto desactualizada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-116",
+                "title": "nftables (analisis_riesgos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre alcance y actualización del impacto. Indica una predicción que permita distinguirlas sin alterar nftables."
+            },
+            {
+              "id": "analisis_riesgos-impacto-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-122",
+                "title": "Evaluación de impacto desactualizada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-122",
+                "title": "nftables (analisis_riesgos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar alcance y actualización del impacto en nftables. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "analisis_riesgos-impacto-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-128",
+                "title": "Evaluación de impacto desactualizada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-128",
+                "title": "nftables (analisis_riesgos)"
+              },
+              "question": "Compara la evidencia disponible sobre alcance y actualización del impacto con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de nftables?"
+            },
+            {
+              "id": "analisis_riesgos-impacto-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-134",
+                "title": "Evaluación de impacto desactualizada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-134",
+                "title": "nftables (analisis_riesgos)"
+              },
+              "question": "Formula una medida proporcionada para alcance y actualización del impacto en un entorno de ejercicio con nftables. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "analisis_riesgos-impacto-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-140",
+                "title": "Evaluación de impacto desactualizada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-140",
+                "title": "nftables (analisis_riesgos)"
+              },
+              "question": "Expón tu conclusión sobre alcance y actualización del impacto, sus incertidumbres, el papel de nftables y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "dependencia-critica",
+          "label": "Dependencias críticas",
+          "tag": "dependencia-critica",
+          "leaves": [
+            {
+              "id": "analisis_riesgos-dependencia-critica-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-111",
+                "title": "Dependencia de alto riesgo no mitigada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-111",
+                "title": "OpenSSL (analisis_riesgos)"
+              },
+              "question": "Describe qué sabes de criticidad de una dependencia según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de OpenSSL?"
+            },
+            {
+              "id": "analisis_riesgos-dependencia-critica-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-117",
+                "title": "Dependencia de alto riesgo no mitigada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-117",
+                "title": "OpenSSL (analisis_riesgos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre criticidad de una dependencia. Indica una predicción que permita distinguirlas sin alterar OpenSSL."
+            },
+            {
+              "id": "analisis_riesgos-dependencia-critica-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-123",
+                "title": "Dependencia de alto riesgo no mitigada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-123",
+                "title": "OpenSSL (analisis_riesgos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar criticidad de una dependencia en OpenSSL. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "analisis_riesgos-dependencia-critica-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-129",
+                "title": "Dependencia de alto riesgo no mitigada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-129",
+                "title": "OpenSSL (analisis_riesgos)"
+              },
+              "question": "Compara la evidencia disponible sobre criticidad de una dependencia con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de OpenSSL?"
+            },
+            {
+              "id": "analisis_riesgos-dependencia-critica-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-135",
+                "title": "Dependencia de alto riesgo no mitigada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-135",
+                "title": "OpenSSL (analisis_riesgos)"
+              },
+              "question": "Formula una medida proporcionada para criticidad de una dependencia en un entorno de ejercicio con OpenSSL. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "analisis_riesgos-dependencia-critica-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-141",
+                "title": "Dependencia de alto riesgo no mitigada (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-141",
+                "title": "OpenSSL (analisis_riesgos)"
+              },
+              "question": "Expón tu conclusión sobre criticidad de una dependencia, sus incertidumbres, el papel de OpenSSL y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "continuidad-prueba",
+          "label": "Continuidad y pruebas",
+          "tag": "continuidad",
+          "leaves": [
+            {
+              "id": "analisis_riesgos-continuidad-prueba-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-112",
+                "title": "Plan de continuidad sin prueba (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-112",
+                "title": "certbot (analisis_riesgos)"
+              },
+              "question": "Describe qué sabes de validación de la continuidad según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de certbot?"
+            },
+            {
+              "id": "analisis_riesgos-continuidad-prueba-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-118",
+                "title": "Plan de continuidad sin prueba (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-118",
+                "title": "certbot (analisis_riesgos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre validación de la continuidad. Indica una predicción que permita distinguirlas sin alterar certbot."
+            },
+            {
+              "id": "analisis_riesgos-continuidad-prueba-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-124",
+                "title": "Plan de continuidad sin prueba (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-124",
+                "title": "certbot (analisis_riesgos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar validación de la continuidad en certbot. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "analisis_riesgos-continuidad-prueba-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-130",
+                "title": "Plan de continuidad sin prueba (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-130",
+                "title": "certbot (analisis_riesgos)"
+              },
+              "question": "Compara la evidencia disponible sobre validación de la continuidad con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de certbot?"
+            },
+            {
+              "id": "analisis_riesgos-continuidad-prueba-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-136",
+                "title": "Plan de continuidad sin prueba (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-136",
+                "title": "certbot (analisis_riesgos)"
+              },
+              "question": "Formula una medida proporcionada para validación de la continuidad en un entorno de ejercicio con certbot. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "analisis_riesgos-continuidad-prueba-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-142",
+                "title": "Plan de continuidad sin prueba (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-142",
+                "title": "certbot (analisis_riesgos)"
+              },
+              "question": "Expón tu conclusión sobre validación de la continuidad, sus incertidumbres, el papel de certbot y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "remediacion",
+          "label": "Mitigación y remediación",
+          "tag": "remediacion",
+          "leaves": [
+            {
+              "id": "analisis_riesgos-remediacion-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-113",
+                "title": "Amenaza conocida sin control (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-113",
+                "title": "PAM (analisis_riesgos)"
+              },
+              "question": "Describe qué sabes de relación de la medida con la amenaza según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de PAM?"
+            },
+            {
+              "id": "analisis_riesgos-remediacion-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-119",
+                "title": "Amenaza conocida sin control (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-119",
+                "title": "PAM (analisis_riesgos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre relación de la medida con la amenaza. Indica una predicción que permita distinguirlas sin alterar PAM."
+            },
+            {
+              "id": "analisis_riesgos-remediacion-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-125",
+                "title": "Amenaza conocida sin control (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-125",
+                "title": "PAM (analisis_riesgos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar relación de la medida con la amenaza en PAM. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "analisis_riesgos-remediacion-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-131",
+                "title": "Amenaza conocida sin control (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-131",
+                "title": "PAM (analisis_riesgos)"
+              },
+              "question": "Compara la evidencia disponible sobre relación de la medida con la amenaza con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de PAM?"
+            },
+            {
+              "id": "analisis_riesgos-remediacion-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-137",
+                "title": "Amenaza conocida sin control (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-137",
+                "title": "PAM (analisis_riesgos)"
+              },
+              "question": "Formula una medida proporcionada para relación de la medida con la amenaza en un entorno de ejercicio con PAM. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "analisis_riesgos-remediacion-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-143",
+                "title": "Amenaza conocida sin control (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-143",
+                "title": "PAM (analisis_riesgos)"
+              },
+              "question": "Expón tu conclusión sobre relación de la medida con la amenaza, sus incertidumbres, el papel de PAM y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        },
+        {
+          "id": "priorizacion",
+          "label": "Priorización y riesgo residual",
+          "tag": "priorizacion",
+          "leaves": [
+            {
+              "id": "analisis_riesgos-priorizacion-observar",
+              "step": "observar",
+              "stepLabel": "Observar",
+              "order": 1,
+              "alert": {
+                "code": "CRIT-114",
+                "title": "Priorización de riesgos inconsistente (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-114",
+                "title": "CIP kernel (analisis_riesgos)"
+              },
+              "question": "Describe qué sabes de justificación de una prioridad según el enunciado, y qué no sabes todavía. ¿Qué datos mínimos necesitarías de CIP kernel?"
+            },
+            {
+              "id": "analisis_riesgos-priorizacion-hipotesis",
+              "step": "hipotesis",
+              "stepLabel": "Formular hipótesis",
+              "order": 2,
+              "alert": {
+                "code": "CRIT-120",
+                "title": "Priorización de riesgos inconsistente (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-120",
+                "title": "CIP kernel (analisis_riesgos)"
+              },
+              "question": "Propón dos explicaciones plausibles sobre justificación de una prioridad. Indica una predicción que permita distinguirlas sin alterar CIP kernel."
+            },
+            {
+              "id": "analisis_riesgos-priorizacion-evidencia",
+              "step": "evidencia",
+              "stepLabel": "Localizar evidencia",
+              "order": 3,
+              "alert": {
+                "code": "CRIT-126",
+                "title": "Priorización de riesgos inconsistente (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-126",
+                "title": "CIP kernel (analisis_riesgos)"
+              },
+              "question": "Especifica qué registro, métrica o documento consultarías para evaluar justificación de una prioridad en CIP kernel. Anota fecha, origen, alcance y limitaciones."
+            },
+            {
+              "id": "analisis_riesgos-priorizacion-contraste",
+              "step": "contraste",
+              "stepLabel": "Contrastar",
+              "order": 4,
+              "alert": {
+                "code": "CRIT-132",
+                "title": "Priorización de riesgos inconsistente (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-132",
+                "title": "CIP kernel (analisis_riesgos)"
+              },
+              "question": "Compara la evidencia disponible sobre justificación de una prioridad con una fuente independiente. ¿Qué discrepancia cambiaría tu interpretación de CIP kernel?"
+            },
+            {
+              "id": "analisis_riesgos-priorizacion-propuesta-reversible",
+              "step": "propuesta-reversible",
+              "stepLabel": "Proponer una medida reversible",
+              "order": 5,
+              "alert": {
+                "code": "CRIT-138",
+                "title": "Priorización de riesgos inconsistente (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-138",
+                "title": "CIP kernel (analisis_riesgos)"
+              },
+              "question": "Formula una medida proporcionada para justificación de una prioridad en un entorno de ejercicio con CIP kernel. Define prueba de éxito, autorización, impacto y plan de reversión."
+            },
+            {
+              "id": "analisis_riesgos-priorizacion-defender",
+              "step": "defender",
+              "stepLabel": "Defender el caso",
+              "order": 6,
+              "alert": {
+                "code": "CRIT-144",
+                "title": "Priorización de riesgos inconsistente (analisis_riesgos)"
+              },
+              "maintenance": {
+                "code": "LINUX-144",
+                "title": "CIP kernel (analisis_riesgos)"
+              },
+              "question": "Expón tu conclusión sobre justificación de una prioridad, sus incertidumbres, el papel de CIP kernel y las pruebas que la respaldan. ¿Qué evidencia te haría revisar la decisión?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dimensions": {
+    "disciplines": 4,
+    "themesPerDiscipline": 6,
+    "stepsPerTheme": 6,
+    "learningPaths": 144,
+    "atlasReferences": 288
+  }
+}

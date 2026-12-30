@@ -3,7 +3,7 @@
   "reviewedOn": "2026-12-30",
   "classification": "propuesta documentada; no es el registro de producción",
   "productionEnabled": false,
-  "policy": "Distinguir recepción voluntaria, acceso automatizado, archivo privado y publicación. No activar fuentes ni redistribuir textos sin alcance y licencia verificados. CC BY-SA no se relicencia como CC BY. Las categorías no son avisos CVE ni incidentes locales.",
+  "policy": "Distinguir recepción voluntaria, acceso automatizado, archivo privado y publicación. No activar fuentes ni redistribuir textos sin alcance y licencia verificados. CC BY-SA no se relicencia como CC BY. Las categorías no son avisos CVE ni incidentes locales. La política oficial ONU distingue documentos formales, actas, boletines informativos del copyright de publicaciones editoriales; no se aplica una prohibición general a materiales de dominio público.",
   "sources": [
     {
       "id": "un-odet-dpi",
@@ -12,8 +12,8 @@
       "url": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
       "channel": "Lista de correo DPI anunciada oficialmente",
       "accessEvidence": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
-      "rights": "Reutilización sistemática pendiente de autorización escrita o licencia específica del documento",
-      "rightsEvidence": "https://www.un.org/es/about-us/terms-of-use",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
       "tags": [
         "sistemas",
         "riesgos",
@@ -22,7 +22,8 @@
         "software-libre"
       ],
       "enabled": false,
-      "collectionMode": "candidate_documentation_only"
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
     },
     {
       "id": "un-ai-dialogue",
@@ -31,8 +32,8 @@
       "url": "https://www.un.org/global-dialogue-ai-governance/es/faq",
       "channel": "Actualizaciones y documentos; suscripción anunciada, URL directa de alta pendiente",
       "accessEvidence": "https://www.un.org/global-dialogue-ai-governance/en/faq-old",
-      "rights": "Permiso de redistribución pendiente; comprobar licencias específicas",
-      "rightsEvidence": "https://www.un.org/en/about-us/copyright/",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
       "tags": [
         "riesgos",
         "gobernanza-digital",
@@ -40,7 +41,8 @@
         "derechos-digitales"
       ],
       "enabled": false,
-      "collectionMode": "candidate_documentation_only"
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
     },
     {
       "id": "un-ai-panel",
@@ -49,8 +51,8 @@
       "url": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
       "channel": "Informes anuales y notas temáticas; no se verificó un boletín propio",
       "accessEvidence": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
-      "rights": "Permiso de redistribución pendiente o licencia por pieza",
-      "rightsEvidence": "https://www.un.org/en/about-us/copyright/",
+      "rights": "Actas/documentos formales pueden ser dominio público; informes editoriales requieren verificación individual. Informe preliminar 2026: copyright ONU, reserva derechos, reproducción comercial requiere permiso escrito.",
+      "rightsEvidence": "https://moldova.un.org/sites/default/files/2026-07/en_Preliminary%20Report_.pdf#page=2",
       "tags": [
         "datos",
         "riesgos",
@@ -59,7 +61,8 @@
         "desarrollo-sostenible"
       ],
       "enabled": false,
-      "collectionMode": "candidate_documentation_only"
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
     },
     {
       "id": "un-igf",
@@ -68,8 +71,8 @@
       "url": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
       "channel": "IGF Info Mailing List y newsletter mensual",
       "accessEvidence": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
-      "rights": "Recepción voluntaria; derechos de reutilización por material pendientes",
-      "rightsEvidence": "https://www.un.org/en/about-us/terms-of-use/",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
       "tags": [
         "riesgos",
         "gobernanza-digital",
@@ -77,7 +80,8 @@
         "software-libre"
       ],
       "enabled": false,
-      "collectionMode": "candidate_documentation_only"
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
     },
     {
       "id": "undp-digital-development",
@@ -105,8 +109,8 @@
       "url": "https://www.un.org/en/desa/",
       "channel": "Newsletter mensual",
       "accessEvidence": "https://desapublications.un.org/un-desa-voice/december-2026",
-      "rights": "Permiso de redistribución pendiente o licencia específica por material",
-      "rightsEvidence": "https://www.un.org/en/about-us/terms-of-use/",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
       "tags": [
         "datos",
         "riesgos",
@@ -114,7 +118,8 @@
         "gobernanza-digital"
       ],
       "enabled": false,
-      "collectionMode": "candidate_documentation_only"
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
     },
     {
       "id": "eff-updates",
@@ -258,6 +263,43 @@
         "linux",
         "mantenimiento",
         "csaf"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "un-ods-documents",
+      "publisher": "ONU · Sistema de Documentos Oficiales",
+      "kind": "governance",
+      "url": "https://www.un.org/our-work/documents",
+      "channel": "Acceso por signatura UNDOCS; no API masiva verificada",
+      "accessEvidence": "https://docs.un.org/en/",
+      "rights": "Regla general documentos oficiales dominio público salvo excepciones y doble publicación. La base de datos/plataforma no se relicencia; acceder a documentos individuales por signatura.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46",
+      "tags": [
+        "datos",
+        "riesgos",
+        "gobernanza-digital",
+        "ia-responsable",
+        "desarrollo-sostenible"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "un-parallel-corpus",
+      "publisher": "ONU · DGACM",
+      "kind": "corpus",
+      "url": "https://www.un.org/dgacm/en/content/uncorpus",
+      "channel": "Descarga corpus paralelo v1.0, seis idiomas, 1990–2014",
+      "accessEvidence": "https://www.un.org/dgacm/en/content/uncorpus",
+      "rights": "Corpus de documentos en dominio público; respetar atribución y descargo de responsabilidad del editor. No fuente de alertas recientes; candidato para AlaWise.",
+      "rightsEvidence": "https://www.un.org/dgacm/en/content/uncorpus",
+      "tags": [
+        "datos",
+        "multilingue",
+        "formacion"
       ],
       "enabled": false,
       "collectionMode": "candidate_documentation_only"

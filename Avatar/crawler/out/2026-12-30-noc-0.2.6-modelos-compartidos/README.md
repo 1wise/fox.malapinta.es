@@ -1,0 +1,16 @@
+# FOX 0.2.6 · Consulta web monomodel, presupuesto de tokens y base compartida
+
+**Una única autoridad documental**, la API del crawler en Camelot. Ambas webs consumen su instantánea pública y biblioteca editorial regenerables; no se concede acceso directo a SQLite ni a los datos privados, no se replica el crawler ni se modifica el timer. La ficha completa (proyección, autor/editor, referencia, SHA-256, licencia y enlaces originales) y la biblioteca por editores se consultan en el propio dominio Guild. Sus páginas conservan los enlaces externos de fuente original.
+
+El formulario **/consultar-rag.html** es un servicio separado del crawler. GET no consulta modelos. POST ofrece vista previa sin inferencia y consulta real a un único modelo. Los tres locales (Gemma, DeepSeek, GPT-OSS) sólo se habilitan desde la red privada expresamente permitida; las API externas de OpenAI, Gemini, Claude, Mistral y DeepSeek requieren identificador de modelo, clave y consentimiento de envío y posible coste. La clave va en POST bajo TLS, no en URL, no se guarda ni se vuelve a mostrar; el alias es opcional y no se transmite. El gateway web no acepta URLs arbitrarias ni redirecciones, no usa fallback y permite un turno concurrente. Otros proveedores compatibles siguen disponibles desde el cliente privado CLI.
+
+**Contador:** mide exactamente las dos cadenas seleccionadas mediante el tokenizador llama.cpp si es accesible; no genera tokens de respuesta en la vista previa. En otros casos estima por longitud UTF-8/4 y añade un margen de plantilla. La serialización JSON y la consulta/prompt se muestran por separado. El presupuesto es un límite de entrada estimada, y la salida tiene su propio tope. La generación informa consumo real sólo si el proveedor lo devuelve. El contexto contiene referencias públicas, proyección licenciada y conceptos ficticios separados, no datos privados.
+
+**Tags v1.3:** aporte conceptual Avatar, commit 6b0063a087580f52a783b9ee01f607e8ad50772d. Adaptación preserva grupo y etiquetas, incluye PostQuantum/HNDL. Observado = publicación observada, hipótesis = Atlas, laguna = falta información documental; derechos y procedencia describen metadatos, no conceden licencia. Se añaden tags de tecnología y referencias de canales sólo al generador; no se modifica el catálogo 144+144, configuración del crawler ni registro de producción.
+
+## En Camelot
+`sudo bash apply.sh IP_PRIVADA_MODELOS RED_PRIVADA_OPERADOR` sobre 0.2.5. El script valida hashes, realiza pruebas sin red externa, respalda y revierte ante fallo. API documental se mantiene sin egress; el servicio nuevo permite sólo los destinos fijos por código. Ningún servicio de inferencia local queda publicado directamente. No se consume una consulta a un modelo durante la instalación.
+
+Para operar modelos propios desde Bebé, resolver localmente fox.ask-jeeves.pro a la IP VPN de Camelot; la TLS sigue verificando el nombre público. No cambiar DNS público. Abrir la vista Taller RAG y luego Consulta asistida, usar primero «Contar tokens». Las API externas en el formulario requieren clave del propio usuario. No introducir claves, datos personales, secretos o información privada en el prompt.
+
+Código original 1wise / OpenMinds y aporte conceptual Avatar CC BY 4.0 en su alcance; se respetan licencias y atribuciones de editores.

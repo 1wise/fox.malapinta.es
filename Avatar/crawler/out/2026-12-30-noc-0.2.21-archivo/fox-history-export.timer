@@ -1,0 +1,8 @@
+[Unit]
+Description=FOX corte de archivo para publicación Git
+[Timer]
+OnCalendar=*-*-* 03:05:00 UTC
+Persistent=true
+Unit=fox-history-export.service
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=FOX importación histórica progresiva
+[Timer]
+OnBootSec=3min
+OnUnitInactiveSec=11min
+AccuracySec=30s
+Unit=fox-history-tick.service
+[Install]
+WantedBy=timers.target

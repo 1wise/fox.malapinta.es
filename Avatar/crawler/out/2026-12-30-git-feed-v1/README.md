@@ -1,0 +1,16 @@
+# OpenMinds · alimentación Git documental v1 (FOX)
+30/12/2026. Primer adaptador del contrato compartido para proyectos con crawler. Mantiene independientes la recolección, la edición asistida por modelos globales y la producción. No se espera a que el crawler "termine": un corte diario sobre la instantánea pública y atómica que ya existe.
+
+## Contrato entre proyectos
+- Una rama Git de datos por proyecto, sin tocar las ramas de código/producción. FOX: `1wise/fox.malapinta.es`, `datos/fox-observatorio`, `feeds/fox-observatorio/current/`. Para otros proyectos, conserva el mismo contrato con project/dataset propios.
+- `manifest.json`: esquema openminds.crawler-feed.v1, proyecto/conjunto, fecha de corte, huella de taxonomía, recuento por canal, hashes de los registros y hash del manifiesto local anterior.
+- `records/<sourceId>.jsonl`: una línea por referencia con ID estable, rowSha256, editor, URL primaria, lengua, fechas, derechos y evidencia, tags, identificadores CVE y campos factuales disponibles. Sin límite de fichas. No confundir mismo CVE de editores diferentes con dos hechos independientes.
+- `delta.json`: añadidos, modificados, ausentes de la instantánea (no necesariamente retirados por el editor), número sin cambios. Si una publicación intermedia no llegó a Git, comparar los hashes con el último commit publicado; el delta describe el corte local anterior.
+- `editorial-queue.jsonl`: añadidos/modificados pendientes de orientación por motores globales. Modelos devuelven propuestas en rama editorial aparte, no editan los hechos originales. `editorial-proposal.schema.json` define entradas vinculadas por inputCommit + recordId + rowSha256, idioma, disciplina, orientación y fuente. Revisión y aceptación humana antes de incorporar. El anecdotario conserva sus dos fuentes AlaWise/FOX; sus pasajes íntegros permanecen en servidor privado.
+- `MANIFEST.sha256`: cobertura e integridad de todas las exportaciones. Cada commit es un corte conservable; cada proyecto mantiene su autoridad y licencias. No se concede CC BY 4.0 sobre contenido ajeno.
+
+## Instalar en Camelot (FOX 0.2.18 o 0.2.19)
+`sudo bash install.sh` prueba el código, crea una exportación inmediatamente y habilita un timer diario 03:00 UTC sin red. No reinicia API ni crawler ni toca la base SQL. La exportación nunca incluye cuerpos, extractos, contraseñas, tokens, archivos privados ni datos de jugadores. Sólo metadata pública y campos factuales permitidos, con licencia original y su evidencia. Si un registro no cumple, el corte completo falla y la última instantánea válida sigue en current.
+
+La publicación Git está separada del crawler; no se le dan claves Git. La cuenta del operador puede clonar la rama de datos en `~/fox-observatorio-data` con su propio acceso. Ejecutar `/opt/fox-ask-jeeves/0.2.0/bin/fox-publish-feed "$HOME/fox-observatorio-data" --prepare` para revisar el commit local; después `--publish` para publicar. No usa force, limita cambios a feeds/fox-observatorio/current, rechaza checkout sucio u origen distinto.  
+Una vez confirmado el acceso Git no interactivo, se pueden instalar las unidades de usuario fox-git-publish.service y .timer para enviar automáticamente a las 03:20 UTC. Su habilitación es explícita; si Git rechaza el envío, queda commit local pendiente, no se toca la rama de producción.

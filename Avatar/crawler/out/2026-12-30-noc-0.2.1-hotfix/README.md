@@ -1,0 +1,5 @@
+FOX NOC 0.2.1, hotfix para una instalación 0.2.0 ya activa en Camelot.
+
+Acepta ambas variantes oficiales del host CERT-FR que el colector ya admitía. Deduplica y aplica retirada por ruta canónica sin alterar los enlaces originales ni el SQLite. Corrige la vista completa por servidor: consola, informe, nube, fichas de fuente y etiqueta, mandos, permisos y datos JSON. No activa fuentes nuevas, no cambia cadencias ni hace nuevas peticiones. La interfaz original queda disponible como archivo documental, separada de la medición actual.
+
+Ejecutar sudo bash apply.sh desde el directorio del parche. Verifica huellas del código y Nginx base, simula 17 pruebas offline, realiza copia de los archivos, pausa únicamente el timer, regenera desde SQLite, reinicia la API y valida Nginx y HTTPS, restaura la versión anterior si una comprobación falla. No modifica configuración de fuentes, certificados, DNS, SELinux o base de datos. No se ejecutó esta instalación en el servidor durante la preparación; los tests locales fueron correctamente completados.

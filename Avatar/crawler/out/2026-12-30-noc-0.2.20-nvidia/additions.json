@@ -1,0 +1,234 @@
+{
+  "version": "1.1-extension",
+  "reviewedOn": "2026-12-30",
+  "productionEnabled": false,
+  "editors": [
+    {
+      "id": "nvidia-psirt",
+      "name": "NVIDIA · Product Security (PSIRT)",
+      "country": "Estados Unidos",
+      "language": "en",
+      "home": "https://www.nvidia.com/en-us/security/",
+      "sources": [],
+      "status": "permission-pending",
+      "channel": "https://github.com/NVIDIA/product-security",
+      "evidence": "https://www.nvidia.com/en-us/security/",
+      "rights": "Formatos CSAF y CVE destinados a procesamiento automatizado; no se ha corroborado una licencia general de redistribución de los boletines. Solicitar condiciones para fichas y RAG; sin copia de textos ni activación automática.",
+      "rightsEvidence": "https://github.com/NVIDIA/product-security",
+      "note": "Jetson/Tegra, GPU, controladores, firmware, runtimes y componentes de inferencia. Desde octubre de 2026 el editor publica Markdown, CSAF y CVE en GitHub. Suscripción por correo en la página oficial, con opción Tegra/Jetson.",
+      "contactPage": "https://www.nvidia.com/en-us/security/"
+    },
+    {
+      "id": "krcert-cc",
+      "name": "KISA · KrCERT/CC (보호나라)",
+      "country": "Corea del Sur",
+      "language": "ko / en",
+      "home": "https://www.krcert.or.kr/",
+      "sources": [],
+      "status": "permission-pending",
+      "channel": "https://www.krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "evidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "rights": "RSS oficial para consulta de contenidos públicos; KISA reserva derechos. No se presupone autorización de adaptación, traducción, redistribución ni reutilización RAG.",
+      "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "note": "Boletines, vulnerabilidades, informes y guías, avisos y nivel de alerta. Conservar fuente y lengua original; solicitar condiciones editoriales a KISA por su contacto institucional, no por el canal exclusivo de incidentes/cooperación CERT.",
+      "contactPage": "https://www.kisa.or.kr/EN/5"
+    }
+  ],
+  "channels": [
+    {
+      "sourceId": "nvidia-psirt-csaf",
+      "label": "NVIDIA PSIRT · CSAF/CVE",
+      "format": "CSAF/CVE",
+      "channelUrl": "https://github.com/NVIDIA/product-security",
+      "accessEvidence": "https://www.nvidia.com/en-us/security/",
+      "rightsEvidence": "https://github.com/NVIDIA/product-security",
+      "licence": "Derechos de reutilización por confirmar",
+      "scope": "Candidato para referencias factuales y enlaces; no replicar boletines. Sin adaptador activado.",
+      "adapter": "Pendiente de revisión editorial y prueba de adaptador"
+    },
+    {
+      "sourceId": "krcert-advisories",
+      "label": "KrCERT/CC · Avisos de seguridad",
+      "format": "RSS",
+      "channelUrl": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+      "accessEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "licence": "KISA · derechos reservados; RSS público",
+      "scope": "Candidato documental. Consultar RSS oficial y enlazar; reutilización editorial y RAG por confirmar.",
+      "adapter": "No habilitado; pendiente de autorización editorial y prueba"
+    },
+    {
+      "sourceId": "krcert-reports",
+      "label": "KrCERT/CC · Informes y guías",
+      "format": "RSS",
+      "channelUrl": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000127",
+      "accessEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "licence": "KISA · derechos reservados; RSS público",
+      "scope": "Candidato documental. Consultar RSS oficial y enlazar; reutilización editorial y RAG por confirmar.",
+      "adapter": "No habilitado; pendiente de autorización editorial y prueba"
+    },
+    {
+      "sourceId": "krcert-vulnerabilities",
+      "label": "KrCERT/CC · Vulnerabilidades",
+      "format": "RSS",
+      "channelUrl": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000302",
+      "accessEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "licence": "KISA · derechos reservados; RSS público",
+      "scope": "Candidato documental. Consultar RSS oficial y enlazar; reutilización editorial y RAG por confirmar.",
+      "adapter": "No habilitado; pendiente de autorización editorial y prueba"
+    },
+    {
+      "sourceId": "krcert-notices",
+      "label": "KrCERT/CC · Avisos institucionales",
+      "format": "RSS",
+      "channelUrl": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000132",
+      "accessEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "licence": "KISA · derechos reservados; RSS público",
+      "scope": "Candidato documental. Consultar RSS oficial y enlazar; reutilización editorial y RAG por confirmar.",
+      "adapter": "No habilitado; pendiente de autorización editorial y prueba"
+    },
+    {
+      "sourceId": "krcert-alert-level",
+      "label": "KrCERT/CC · Nivel de alerta",
+      "format": "RSS",
+      "channelUrl": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000342",
+      "accessEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+      "licence": "KISA · derechos reservados; RSS público",
+      "scope": "Candidato documental. Consultar RSS oficial y enlazar; reutilización editorial y RAG por confirmar.",
+      "adapter": "No habilitado; pendiente de autorización editorial y prueba"
+    }
+  ],
+  "proposedTags": [
+    "EdgeAI",
+    "Embedded",
+    "GPU",
+    "Firmware",
+    "ARM64",
+    "Cadena de suministro",
+    "Corea del Sur"
+  ],
+  "note": "Adición documental; no cambia enabledSources, no ejecuta consultas, no publica fichas de terceros.",
+  "publishers": [
+    {
+      "id": "nvidia-psirt",
+      "name": "NVIDIA · Product Security (PSIRT)",
+      "group": "Fabricantes y software",
+      "home": "https://www.nvidia.com/en-us/security/",
+      "sources": [],
+      "tags": [
+        "referencia"
+      ],
+      "channels": [
+        {
+          "id": "nvidia-security-csaf",
+          "title": "Repositorio PSIRT · CSAF y CVE",
+          "kind": "documentary",
+          "status": "verified",
+          "url": "https://github.com/NVIDIA/product-security",
+          "signup": "https://github.com/NVIDIA/product-security",
+          "evidence": "https://www.nvidia.com/en-us/security/",
+          "note": "Jetson/Tegra, GPU, controladores, firmware, runtimes y componentes de inferencia. Desde octubre de 2026 el editor publica Markdown, CSAF y CVE en GitHub. Suscripción por correo en la página oficial, con opción Tegra/Jetson.",
+          "rights": "Formatos CSAF y CVE destinados a procesamiento automatizado; no se ha corroborado una licencia general de redistribución de los boletines. Solicitar condiciones para fichas y RAG; sin copia de textos ni activación automática.",
+          "rightsEvidence": "https://github.com/NVIDIA/product-security"
+        },
+        {
+          "id": "nvidia-security-mail",
+          "title": "Alertas por correo · todos los productos o Jetson/Tegra",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.nvidia.com/en-us/security/",
+          "signup": "https://www.nvidia.com/en-us/security/",
+          "evidence": "https://www.nvidia.com/en-us/security/",
+          "note": "Alta voluntaria en el portal oficial; no se suscribe automáticamente.",
+          "rights": "Formatos CSAF y CVE destinados a procesamiento automatizado; no se ha corroborado una licencia general de redistribución de los boletines. Solicitar condiciones para fichas y RAG; sin copia de textos ni activación automática.",
+          "rightsEvidence": "https://github.com/NVIDIA/product-security"
+        }
+      ],
+      "documents": [],
+      "notes": [
+        "Jetson/Tegra, GPU, controladores, firmware, runtimes y componentes de inferencia. Desde octubre de 2026 el editor publica Markdown, CSAF y CVE en GitHub. Suscripción por correo en la página oficial, con opción Tegra/Jetson."
+      ]
+    },
+    {
+      "id": "krcert-cc",
+      "name": "KISA · KrCERT/CC (보호나라)",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.krcert.or.kr/",
+      "sources": [],
+      "tags": [
+        "referencia"
+      ],
+      "channels": [
+        {
+          "id": "krcert-advisories",
+          "title": "KrCERT/CC · Avisos de seguridad",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "signup": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
+          "evidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+          "note": "Suscripción RSS documentada; no se ha probado el transporte desde Camelot.",
+          "rights": "RSS oficial para consulta de contenidos públicos; KISA reserva derechos. No se presupone autorización de adaptación, traducción, redistribución ni reutilización RAG.",
+          "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121"
+        },
+        {
+          "id": "krcert-reports",
+          "title": "KrCERT/CC · Informes y guías",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000127",
+          "signup": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000127",
+          "evidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+          "note": "Suscripción RSS documentada; no se ha probado el transporte desde Camelot.",
+          "rights": "RSS oficial para consulta de contenidos públicos; KISA reserva derechos. No se presupone autorización de adaptación, traducción, redistribución ni reutilización RAG.",
+          "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121"
+        },
+        {
+          "id": "krcert-vulnerabilities",
+          "title": "KrCERT/CC · Vulnerabilidades",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000302",
+          "signup": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000302",
+          "evidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+          "note": "Suscripción RSS documentada; no se ha probado el transporte desde Camelot.",
+          "rights": "RSS oficial para consulta de contenidos públicos; KISA reserva derechos. No se presupone autorización de adaptación, traducción, redistribución ni reutilización RAG.",
+          "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121"
+        },
+        {
+          "id": "krcert-notices",
+          "title": "KrCERT/CC · Avisos institucionales",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000132",
+          "signup": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000132",
+          "evidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+          "note": "Suscripción RSS documentada; no se ha probado el transporte desde Camelot.",
+          "rights": "RSS oficial para consulta de contenidos públicos; KISA reserva derechos. No se presupone autorización de adaptación, traducción, redistribución ni reutilización RAG.",
+          "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121"
+        },
+        {
+          "id": "krcert-alert-level",
+          "title": "KrCERT/CC · Nivel de alerta",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000342",
+          "signup": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000342",
+          "evidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121",
+          "note": "Suscripción RSS documentada; no se ha probado el transporte desde Camelot.",
+          "rights": "RSS oficial para consulta de contenidos públicos; KISA reserva derechos. No se presupone autorización de adaptación, traducción, redistribución ni reutilización RAG.",
+          "rightsEvidence": "https://krcert.or.kr/kr/subPage.do?menuNo=205121"
+        }
+      ],
+      "documents": [],
+      "notes": [
+        "Boletines, vulnerabilidades, informes y guías, avisos y nivel de alerta. Conservar fuente y lengua original; solicitar condiciones editoriales a KISA por su contacto institucional, no por el canal exclusivo de incidentes/cooperación CERT."
+      ]
+    }
+  ]
+}
+

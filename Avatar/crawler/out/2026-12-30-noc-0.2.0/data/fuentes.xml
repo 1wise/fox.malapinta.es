@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sourceRegistry schemaVersion="0.1" registryVersion="0.4" reviewedOn="2026-12-29" productionEnabled="false">
+  <!-- Ampliación sobre las 15 semillas originales. Ninguna entrada habilita red.
+       Acceso y derechos son decisiones separadas. Lagunas explícitas. -->
+
+  <!-- === SEMILLAS ORIGINALES (conservadas) === -->
+  <source id="itu-cirt-directory" region="world" country="INT" lang="en" kind="directory" state="discovery">
+    <publisher>ITU</publisher>
+    <home>https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CIRTs/List-of-National-CIRTs.aspx</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="first-irt-directory" region="world" country="INT" lang="en" kind="directory" state="discovery">
+    <publisher>FIRST</publisher>
+    <home>https://www.first.org/members/teams/</home>
+    <channel type="documentation">https://www.first.org/global/irt-database</channel>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="es-ccn-cert" region="europe" country="ES" lang="es" kind="national-cert" state="permission-pending">
+    <publisher>CCN-CERT</publisher>
+    <home>https://www.ccn-cert.cni.es/</home>
+    <rights status="written-permission-required" evidence="https://www.ccn-cert.cni.es/ca/avis-legal.html"/>
+    <access status="pending"/>
+  </source>
+  <source id="ad-anc" region="europe" country="AD" lang="ca" kind="national-cert" state="permission-pending">
+    <publisher>ANC-AD / CSIRT-AD</publisher>
+    <home>https://www.anc.ad/</home>
+    <rights status="written-permission-required" evidence="https://www.anc.ad/avis-legal/"/>
+    <access status="pending"/>
+  </source>
+  <source id="fr-cert-avis" region="europe" country="FR" lang="fr" kind="national-cert" state="pilot-candidate">
+    <publisher>ANSSI / CERT-FR</publisher>
+    <home>https://cert.cyber.gouv.fr/</home>
+    <channel type="rss">https://cert.cyber.gouv.fr/avis/feed/</channel>
+    <access status="documented-feed" evidence="https://cert.cyber.gouv.fr/flux-rss/"/>
+    <rights status="conditional" licence="LO-2.0" evidence="https://cert.cyber.gouv.fr/mentions-legales/"/>
+  </source>
+  <source id="fr-cert-recommandations" region="europe" country="FR" lang="fr" kind="national-cert" state="pilot-candidate">
+    <publisher>ANSSI / CERT-FR</publisher>
+    <home>https://cert.cyber.gouv.fr/</home>
+    <channel type="rss">https://cert.cyber.gouv.fr/dur/feed/</channel>
+    <access status="documented-feed" evidence="https://cert.cyber.gouv.fr/flux-rss/"/>
+    <rights status="conditional" licence="LO-2.0" evidence="https://cert.cyber.gouv.fr/mentions-legales/"/>
+  </source>
+  <source id="eu-cert" region="europe" country="EU" lang="en" kind="regional-cert" state="discovery">
+    <publisher>CERT-EU</publisher>
+    <home>https://cert.europa.eu/publications/security-advisories/</home>
+    <access status="pending"/><rights status="conditional" licence="CC-BY-4.0" evidence="https://cert.europa.eu/legal-notice"/>
+  </source>
+  <source id="ca-cyber-centre" region="americas" country="CA" lang="en" kind="national-cert" state="permission-pending">
+    <publisher>Canadian Centre for Cyber Security</publisher>
+    <home>https://www.cyber.gc.ca/en/alerts-advisories/</home>
+    <access status="pending"/><rights status="conditional" evidence="https://www.cse-cst.gc.ca/en/corporate-information/terms-and-conditions"/>
+  </source>
+  <source id="us-cisa" region="americas" country="US" lang="en" kind="national-cert" state="discovery">
+    <publisher>CISA</publisher>
+    <home>https://www.cisa.gov/news-events/cybersecurity-advisories</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="br-cert" region="americas" country="BR" lang="pt" kind="national-cert" state="discovery">
+    <publisher>CERT.br</publisher>
+    <home>https://cert.br/</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="br-cert-cartilha" region="americas" country="BR" lang="pt" kind="education" state="discovery">
+    <publisher>CERT.br / NIC.br</publisher>
+    <home>https://cartilha.cert.br/</home>
+    <access status="pending"/><rights status="no-derivatives" licence="CC-BY-NC-ND-4.0" evidence="https://cartilha.cert.br/cc/"/>
+  </source>
+  <source id="jp-jpcert" region="asia-pacific" country="JP" lang="ja" kind="national-cert" state="discovery">
+    <publisher>JPCERT/CC</publisher>
+    <home>https://www.jpcert.or.jp/english/</home>
+    <channel type="documentation">https://www.jpcert.or.jp/m/rss/</channel>
+    <access status="documented-feed" evidence="https://www.jpcert.or.jp/m/rss/"/><rights status="unverified"/>
+  </source>
+  <source id="au-acsc" region="asia-pacific" country="AU" lang="en" kind="national-cert" state="discovery">
+    <publisher>Australian Cyber Security Centre</publisher>
+    <home>https://www.cyber.gov.au/sign-up-for-alerts</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="za-cshub" region="africa" country="ZA" lang="en" kind="national-cert" state="discovery">
+    <publisher>Cybersecurity Hub</publisher>
+    <home>https://www.cybersecurityhub.gov.za/</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="redhat-security-data" region="world" country="INT" lang="en" kind="vendor" state="pilot-candidate">
+    <publisher>Red Hat, Inc.</publisher>
+    <home>https://access.redhat.com/security/data</home>
+    <channel type="documentation">https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/overview</channel>
+    <access status="documented-api" evidence="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/overview"/>
+    <rights status="conditional" licence="CC-BY-4.0" evidence="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/legal-notice"/>
+  </source>
+
+  <!-- === NUEVAS FUENTES (América Latina) === -->
+  <source id="ar-cert" region="americas" country="AR" lang="es" kind="national-cert" state="discovery">
+    <publisher>CERT.ar</publisher>
+    <home>https://www.argentina.gob.ar/ciberseguridad/certar</home>
+    <access status="pending"/><rights status="unverified"/>
+    <note>Fuente primaria institucional. Condiciones por verificar.</note>
+  </source>
+  <source id="co-colcert" region="americas" country="CO" lang="es" kind="national-cert" state="discovery">
+    <publisher>colCERT</publisher>
+    <home>https://colcert.gov.co/800/w3-article-208774.html</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="cl-csirt-nacional" region="americas" country="CL" lang="es" kind="national-cert" state="discovery">
+    <publisher>Agencia Nacional de Ciberseguridad (ANCI)</publisher>
+    <home>https://anci.gob.cl/</home>
+    <access status="pending"/><rights status="unverified"/>
+    <note>Portal institucional público; excluir el portal autenticado de notificación.</note>
+  </source>
+
+  <!-- === NUEVAS FUENTES (África) === -->
+  <source id="eg-cert" region="africa" country="EG" lang="ar" kind="national-cert" state="discovery">
+    <publisher>EG-CERT</publisher>
+    <home>https://egcert.eg/ar/</home>
+    <access status="pending"/><rights status="unverified"/>
+    <note>Identidad institucional confirmada en https://egcert.eg/about-us/; canal automático y condiciones sin verificar.</note>
+  </source>
+  <source id="ke-csirt" region="africa" country="KE" lang="en" kind="national-cert" state="discovery">
+    <publisher>National KE-CIRT/CC (Communications Authority of Kenya)</publisher>
+    <home>https://ca.go.ke/cyber-security</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="ng-cert" region="africa" country="NG" lang="en" kind="national-cert" state="discovery">
+    <publisher>ngCERT</publisher>
+    <home>https://cert.gov.ng/advisories</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+
+  <!-- === NUEVAS FUENTES (región árabe) === -->
+  <source id="sa-cert" region="arab" country="SA" lang="ar" kind="national-cert" state="discovery">
+    <publisher>Saudi CERT / NCA</publisher>
+    <home>https://nca.gov.sa/ar/cert/</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+  <source id="ae-cert" region="arab" country="AE" lang="ar" kind="national-cert" state="discovery">
+    <publisher>aeCERT</publisher>
+    <home>https://tdra.gov.ae/ar/aecert/resource-center/security-alerts</home>
+    <access status="pending"/><rights status="unverified"/>
+  </source>
+
+  <!-- === NUEVAS FUENTES (Asia Central / CIS) === -->
+  <source id="kz-cert" region="asia-central" country="KZ" lang="ru" kind="national-cert" state="discovery">
+    <publisher>KZ-CERT</publisher>
+    <home>https://cert.gov.kz/</home>
+    <access status="pending"/><rights status="unverified"/>
+    <note>Portal oficial confirmado. No confundir el dominio de noticias cert.kz con el nacional; cobertura en otras lenguas pendiente.</note>
+  </source>
+
+  <!-- === Mantenedores de software libre (documentación) === -->
+  <source id="debian-security" region="world" country="INT" lang="en" kind="project" state="discovery">
+    <publisher>Debian Project</publisher>
+    <home>https://www.debian.org/security/</home>
+    <channel type="rss">https://www.debian.org/security/dsa</channel>
+    <access status="documented-feed" evidence="https://www.debian.org/security/"/><rights status="unverified"/>
+    <note>RSS anunciado en la página oficial; condiciones del material concreto por verificar (https://www.debian.org/license).</note>
+  </source>
+  <source id="kernel-lts" region="world" country="INT" lang="en" kind="project" state="discovery">
+    <publisher>Linux Kernel</publisher>
+    <home>https://www.kernel.org/releases.html</home>
+    <channel type="rss">https://www.kernel.org/feeds/kdist.xml</channel>
+    <channel type="json">https://www.kernel.org/releases.json</channel>
+    <access status="documented-api" evidence="https://www.kernel.org/faq.html"/><rights status="unverified"/>
+    <note>Ciclo LTS. No equivale a soporte de distribución.</note>
+  </source>
+
+  <!-- === LAGUNAS EXPLÍCITAS === -->
+
+  <!-- === SILICIO Y FIRMWARE (29 diciembre) === -->
+  <source id="intel-security" region="world" country="INT" lang="en" kind="hardware" state="discovery">
+    <publisher>Intel · Product Security Center</publisher>
+    <home>https://www.intel.com/content/www/us/en/security-center/default.html</home>
+    <channel type="csaf">https://github.com/intel/security-center/tree/main/advisories</channel>
+    <access status="documented-format" evidence="https://www.intel.com/content/www/us/en/security-center/default.html"/>
+    <rights status="no-derivatives" licence="CC-BY-ND-4.0 (repositorio CSAF)" evidence="https://github.com/intel/security-center/blob/main/LICENSE.MD"/>
+    <note>CPU x86, microcódigo, firmware, plataformas, controladores. Intel documenta CSAF/JSON para intercambio automático; el repositorio incluye huellas. La licencia del repositorio no se extrapola al portal. Adaptador y alcance pendientes; consulta y enlace oficiales.</note>
+  </source>
+  <source id="amd-security" region="world" country="INT" lang="en" kind="hardware" state="discovery">
+    <publisher>AMD · Product Security</publisher>
+    <home>https://www.amd.com/en/resources/product-security.html</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+    <note>CPU x86, GPU, firmware y dispositivos embebidos. Boletines AMD-SB y avisos AMD-SN; distinguir producto, revisión y disponibilidad de mitigación OEM. Sin canal automático verificado ni permiso de reutilización confirmado.</note>
+  </source>
+  <source id="arm-security" region="world" country="INT" lang="en" kind="hardware" state="discovery">
+    <publisher>Arm · Product Security Center</publisher>
+    <home>https://developer.arm.com/arm-product-security-center</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+    <note>Arquitecturas Arm, núcleos, GPU y software de plataforma. Diferenciar boletines de producto y actualizaciones informativas; la aplicabilidad y la distribución del parche dependen del fabricante del SoC o dispositivo. Sin canal automático verificado.</note>
+  </source>
+  <!-- === BASES DE DATOS (propuesta Avatar, contrastada) === -->
+  <source id="oracle-security-alerts" region="world" country="INT" lang="en" kind="vendor" state="permission-pending">
+    <publisher>Oracle</publisher>
+    <home>https://www.oracle.com/security-alerts/</home>
+    <access status="pending" evidence="https://www.oracle.com/legal/terms/"/>
+    <rights status="written-permission-required" evidence="https://www.oracle.com/legal/terms/"/>
+    <note>Boletines y alertas públicas. Los términos generales de Oracle exigen permiso escrito para automatización; las notificaciones por correo se documentan aparte. Sin habilitar.</note>
+  </source>
+  <source id="mongodb-security-bulletins" region="world" country="INT" lang="en" kind="vendor" state="discovery">
+    <publisher>MongoDB</publisher>
+    <home>https://www.mongodb.com/resources/products/alerts</home>
+    <channel type="rss">https://www.mongodb.com/resources/products/alerts/rss</channel>
+    <access status="documented-feed" evidence="https://www.mongodb.com/resources/products/alerts"/>
+    <rights status="unverified" evidence="https://www.mongodb.com/legal/terms-of-use"/>
+    <note>Índice de alertas de integridad, operaciones, seguridad y generales. El enlace RSS está documentado; su contenido y derechos no están verificados. Sin habilitar.</note>
+  </source>
+  <gap region="africa" note="Cobertura aún limitada. Se requieren más fuentes institucionales en idiomas locales y verificación de canales."/>
+  <gap region="asia-central" note="Solo una fuente preliminar. Faltan equipos de varios países de la región."/>
+  <gap region="arab" note="Fuentes identificadas pero sin evidencia completa de acceso automatizado ni derechos."/>
+  <gap region="latin-america" note="Varias fuentes institucionales identificadas; la mayoría sin canal RSS/API documentado aún."/>
+</sourceRegistry>
+

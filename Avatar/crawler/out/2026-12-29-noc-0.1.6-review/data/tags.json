@@ -1,0 +1,120 @@
+{
+  "version": "1.2",
+  "labels": {
+    "datos": "Datos",
+    "sistemas": "Sistemas",
+    "monitorizacion": "Monitorización",
+    "riesgos": "Análisis de riesgos",
+    "cert": "CERT / CSIRT",
+    "directorio": "Directorios",
+    "alertas": "Boletines y alertas",
+    "mantenimiento": "Mantenimiento",
+    "formacion": "Formación",
+    "linux": "Linux",
+    "silicio": "Silicio",
+    "firmware": "Firmware",
+    "x86": "x86",
+    "arm": "Arm",
+    "gpu": "GPU",
+    "csaf": "CSAF",
+    "rss": "RSS",
+    "api": "API",
+    "respaldo": "Copias de seguridad",
+    "integridad": "Integridad",
+    "continuidad": "Continuidad",
+    "configuracion": "Configuración",
+    "actualizaciones": "Actualizaciones",
+    "registros": "Registros",
+    "trazabilidad": "Trazabilidad",
+    "capacidad": "Capacidad",
+    "metricas": "Métricas",
+    "disponibilidad": "Disponibilidad",
+    "dependencias": "Dependencias",
+    "acceso": "Control de acceso",
+    "autenticacion": "Autenticación",
+    "control": "Controles y mitigaciones",
+    "bases-de-datos": "Bases de datos",
+    "inventario": "Inventario",
+    "criptografia": "Criptografía y TLS",
+    "red": "Redes"
+  },
+  "kindDefaults": {
+    "directory": [
+      "datos",
+      "directorio"
+    ],
+    "national-cert": [
+      "monitorizacion",
+      "riesgos",
+      "cert",
+      "alertas"
+    ],
+    "regional-cert": [
+      "monitorizacion",
+      "riesgos",
+      "cert",
+      "alertas"
+    ],
+    "vendor": [
+      "sistemas",
+      "monitorizacion",
+      "mantenimiento",
+      "alertas"
+    ],
+    "education": [
+      "riesgos",
+      "formacion"
+    ],
+    "project": [
+      "sistemas",
+      "mantenimiento",
+      "linux"
+    ],
+    "hardware": [
+      "sistemas",
+      "riesgos",
+      "monitorizacion",
+      "silicio",
+      "firmware",
+      "alertas"
+    ]
+  },
+  "sourceAdditions": {
+    "redhat-security-data": [
+      "datos",
+      "linux"
+    ],
+    "debian-security": [
+      "monitorizacion",
+      "alertas"
+    ],
+    "kernel-lts": [
+      "datos",
+      "actualizaciones"
+    ],
+    "intel-security": [
+      "x86",
+      "gpu",
+      "csaf",
+      "datos"
+    ],
+    "amd-security": [
+      "x86",
+      "gpu"
+    ],
+    "arm-security": [
+      "arm",
+      "gpu"
+    ],
+    "oracle-security-alerts": [
+      "datos",
+      "riesgos",
+      "bases-de-datos"
+    ],
+    "mongodb-security-bulletins": [
+      "datos",
+      "riesgos",
+      "bases-de-datos"
+    ]
+  }
+}

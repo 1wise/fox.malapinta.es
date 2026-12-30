@@ -18,6 +18,8 @@ Entregar un único objeto JSON UTF-8 por lote, sin Markdown ni campos adicionale
 - En `fuente` conservar título, autoría y atribución exigida, enlace del original, declaración y enlace canónico de licencia, URL de la prueba, cambios incluidos los anteriores si constan, avisos de derechos y exenciones aplicables. Si no hay cambios o avisos, indicarlo expresamente. Usar referencias HTTPS públicas directas sin consultas, credenciales ni puertos. No insinuar ningún aval de las instituciones.
 - Un administrador debe cotejar cada texto, los dominios y las excepciones con la fuente antes de aprobar el lote completo. El validador no visita enlaces ni puede determinar la titularidad de los derechos. Consultar el [texto legal](https://creativecommons.org/licenses/by/4.0/legalcode.es).
 
+**Consulta de mantenimiento:** incluye además los canales oficiales de desarrolladores, boletines y enlaces de suscripción en un JSON separado, según el [contrato de canales](../../Avatar/MANTENIMIENTO.md). No te suscribas ni alteres el formato del lote de casos.
+
 ## Configurar la entrega periódica
 
 En la cuenta Linux que ejecutará el envío, guardar la clave fuera del proyecto, de los prompts y de las carpetas sincronizadas. En este ejemplo `/opt/fox-avatar` contiene el kit y `/var/lib/fox-avatar` es un directorio privado de esa cuenta.

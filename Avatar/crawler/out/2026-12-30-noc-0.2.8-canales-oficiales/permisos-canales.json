@@ -1,0 +1,92 @@
+{
+  "version": "1.1",
+  "reviewedOn": "2026-12-30",
+  "productionEnabled": false,
+  "classification": "documentary_eligibility_not_runtime_authorization",
+  "channels": [
+    {
+      "sourceId": "fr-cert-avis",
+      "label": "CERT-FR · Avisos de seguridad",
+      "format": "RSS",
+      "licence": "Licence Ouverte 2.0",
+      "accessEvidence": "https://cert.cyber.gouv.fr/flux-rss/",
+      "rightsEvidence": "https://cert.cyber.gouv.fr/mentions-legales/",
+      "scope": "Avisos publicados en el sitio y cubiertos por la licencia; respetar excepciones, atribución, fecha y modificaciones. No incluye logotipos.",
+      "adapter": "Piloto RSS existente; deshabilitado"
+    },
+    {
+      "sourceId": "fr-cert-recommandations",
+      "label": "CERT-FR · Recomendaciones de endurecimiento",
+      "format": "RSS",
+      "licence": "Licence Ouverte 2.0",
+      "accessEvidence": "https://cert.cyber.gouv.fr/flux-rss/",
+      "rightsEvidence": "https://cert.cyber.gouv.fr/mentions-legales/",
+      "scope": "Recomendaciones publicadas cubiertas por la licencia; respetar excepciones, atribución, fecha y modificaciones. No incluye logotipos.",
+      "adapter": "Piloto RSS existente; deshabilitado"
+    },
+    {
+      "sourceId": "eu-cert",
+      "label": "CERT-EU · Avisos y orientación",
+      "format": "RSS",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "rightsEvidence": "https://www.cert.europa.eu/legal-notice",
+      "scope": "Publicaciones propias cubiertas por la licencia, excluyendo material de terceros, marcas y excepciones; atribuir y señalar cambios. Confirmar URL específica de cada feed antes de operar.",
+      "adapter": "Pendiente de integrar"
+    },
+    {
+      "sourceId": "redhat-security-data",
+      "label": "Red Hat · Security Data API",
+      "format": "API JSON/XML",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/epub/red_hat_security_data_api/overview",
+      "rightsEvidence": "https://access.redhat.com/security/data",
+      "scope": "Datos de la Security Data API exclusivamente; atribución Red Hat, Inc., enlace original y cambios declarados. No se extrapola al portal, Fedora ni documentación de terceros.",
+      "adapter": "API documentada; prueba actual HTTP 403, no habilitar hasta comprobar acceso autorizado"
+    },
+    {
+      "sourceId": "us-cisa",
+      "label": "CISA · Catálogo KEV",
+      "format": "Conjunto de datos JSON",
+      "licence": "CC0 1.0",
+      "accessEvidence": "https://github.com/cisagov/kev-data",
+      "rightsEvidence": "https://github.com/cisagov/kev-data/blob/develop/LICENSE",
+      "scope": "Catálogo CC0; referencias de CVE, producto, fecha de alta y enlace de catálogo. No incluye descripciones ni detalles técnicos.",
+      "adapter": "JSON oficial espejo; campos documentales",
+      "channelUrl": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    },
+    {
+      "sourceId": "eu-cert-security-advisories",
+      "label": "CERT-EU · Avisos de seguridad",
+      "format": "RSS",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "rightsEvidence": "https://cert.europa.eu/legal-notice",
+      "scope": "Publicación de título, fecha y enlace bajo CC BY 4.0 con atribución, salvo materiales de terceros.",
+      "adapter": "RSS verificado; sólo metadatos",
+      "channelUrl": "https://cert.europa.eu/publications/security-advisories-rss"
+    },
+    {
+      "sourceId": "eu-cert-security-guidance",
+      "label": "CERT-EU · Orientación",
+      "format": "RSS",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "rightsEvidence": "https://cert.europa.eu/legal-notice",
+      "scope": "Publicación de título, fecha y enlace bajo CC BY 4.0 con atribución, salvo materiales de terceros.",
+      "adapter": "RSS verificado; sólo metadatos",
+      "channelUrl": "https://cert.europa.eu/publications/security-guidance-rss"
+    },
+    {
+      "sourceId": "eu-cert-threat-intelligence",
+      "label": "CERT-EU · Contexto documental de amenazas",
+      "format": "RSS",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "rightsEvidence": "https://cert.europa.eu/legal-notice",
+      "scope": "Publicación de título, fecha y enlace bajo CC BY 4.0 con atribución, salvo materiales de terceros.",
+      "adapter": "RSS verificado; sólo metadatos",
+      "channelUrl": "https://cert.europa.eu/publications/threat-intelligence-rss"
+    }
+  ]
+}

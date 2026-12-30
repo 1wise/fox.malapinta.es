@@ -1,0 +1,9 @@
+[Unit]
+Description=FOX Ask-Jeeves comprueba el turno cada cinco minutos
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=1min
+Unit=fox-ask-jeeves-tick.service
+[Install]
+WantedBy=timers.target

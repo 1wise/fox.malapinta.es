@@ -1,0 +1,22 @@
+--- a/fox_crawler/worker.py
++++ b/fox_crawler/worker.py
+@@ -196,11 +196,17 @@
+         if g['paused'] or (g['last'] is not None and now-g['last']<PROVIDER_INTERVAL):continue
+         continuing=sid==NVD_GENERAL_ID and cursor and not cursor['complete'] and cursor['next_index']>0 and row['status']=='ok'
+         due_window=sid==NVD_GENERAL_ID and cursor and cursor['complete'] and now>=cursor['end_at']+DAY
+-        bodhi_more=sid=='fedora-security' and bodhi and bodhi['next_page']<=bodhi['pages'] and row['status']=='ok'
++        # Upgrade from the legacy first-page sampler: initialize the cursor
++        # when its last_head is missing, without waiting an additional day.
++        # For transient errors back off before retrying the same page; provider
++        # pauses (403/429) and the shared provider interval remain authoritative.
++        bodhi_pending=sid=='fedora-security' and bodhi and (bodhi['last_head'] is None or bodhi['next_page']<=bodhi['pages'])
++        bodhi_more=bodhi_pending and row['status']=='ok'
++        bodhi_retry=bodhi_pending and (row['status'] in ('error','reserved') or (row['status']=='http-error' and str(row['detail']) in ('408','500','502','503','504'))) and row['last_attempt'] is not None and now-row['last_attempt']>=1800
+         transient_nvd=sid==NVD_GENERAL_ID and cursor and not cursor['complete'] and row['status']=='error' and str(row['detail'] or '').startswith('TimeoutError') and row['last_attempt'] is not None and now-row['last_attempt']>=1800
+         legacy_alpine=sid.startswith('alpine-') and row['status']=='error' and row['detail']=='200'
+         alt_more=sid==ALT and alt and not alt['complete'] and alt['next_page']>1 and row['status']=='ok'
+-        if row['suspended'] or (row['last_attempt'] is not None and now-row['last_attempt']<DAY and not continuing and not due_window and not bodhi_more and not transient_nvd and not legacy_alpine and not alt_more):continue
++        if row['suspended'] or (row['last_attempt'] is not None and now-row['last_attempt']<DAY and not continuing and not due_window and not bodhi_more and not bodhi_retry and not transient_nvd and not legacy_alpine and not alt_more):continue
+         eligible.append((row['last_attempt'] is not None,row['last_attempt'] or 0,sid))
+     return min(eligible)[2] if eligible else None
+ def valid_link(value):

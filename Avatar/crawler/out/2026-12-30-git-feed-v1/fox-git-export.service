@@ -1,0 +1,19 @@
+[Unit]
+Description=FOX exportación documental local para Git (sin red)
+After=fox-ask-jeeves-api.service
+[Service]
+Type=oneshot
+User=fox-crawler
+Group=fox-crawler
+WorkingDirectory=/opt/fox-ask-jeeves/0.2.0
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=FOX_CONFIG=/etc/fox-ask-jeeves/config.json
+Environment=FOX_STATE=/var/lib/fox-ask-jeeves
+ExecStart=/opt/fox-ask-jeeves/0.2.0/.venv/bin/python -m fox_crawler.git_feed
+UMask=0022
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateNetwork=yes
+ReadWritePaths=/var/lib/fox-ask-jeeves/git-feed

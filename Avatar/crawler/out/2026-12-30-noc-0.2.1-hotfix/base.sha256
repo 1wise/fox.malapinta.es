@@ -1,0 +1,3 @@
+fc28950a4dcffc08b3bac61d224aed18eb674e17b35f18aa410e5707f0a897e3  fox_crawler/api.py
+c4fad1e530bc06370102d19351987da2f97b80cce11eef3e41f2af12c4ba7d4d  fox_crawler/observatory.py
+1997e24e7ccc816294040a7fee772af16f70b9fff210a14809329e2cc31a7ec7  deploy/nginx-production.conf.example

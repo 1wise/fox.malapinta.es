@@ -1,0 +1,23 @@
+[Unit]
+Description=FOX Ask-Jeeves consulta documental acotada
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=fox-crawler
+Group=fox-crawler
+WorkingDirectory=/opt/fox-ask-jeeves/0.2.0
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=FOX_CONFIG=/etc/fox-ask-jeeves/config.json
+Environment=FOX_STATE=/var/lib/fox-ask-jeeves
+ExecStart=/opt/fox-ask-jeeves/0.2.0/.venv/bin/python -m fox_crawler.worker tick
+TimeoutStartSec=90
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+UMask=0077
+StateDirectory=fox-ask-jeeves
+StateDirectoryMode=0755
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6

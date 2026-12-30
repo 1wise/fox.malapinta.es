@@ -74,6 +74,7 @@ const zorro=`<svg class="fox" aria-hidden="true" viewBox="0 0 52 50">
   <path fill="#ff5367" d="M21 34h10l-5 5z"/></svg>`;
 const marca=()=>link('home',zorro+`<span>Fox Malapinta<small>IT Breach Intelligence Guild</small></span>`,'brand');
 const dibujo=k=>icon(k);
+const revisionLink=()=>GUILD.revisionLocal?`<a href="${base}catalogo-top144/">Catálogo Top144 · Avatar</a><a href="${base}revision/">Mesa editorial</a>`:'';
 const principales=['home','board','desk','lib','books'],otras=['alerts','maintenance','avatar','linux','cv','academy','fed','com','charter','downloads'];
 const miCuenta=()=>archivo?`<a class="btn red" href="https://fox-malapinta-guild.workspace-441958.chatgpt.site/cuenta/" target="_blank" rel="noopener noreferrer">${t.cuenta.online}</a>`:link('account',t.account,'btn red','account');
 function cabecera(){
@@ -81,11 +82,11 @@ function cabecera(){
     ${marca()}
     <nav class="wide" aria-label="${t.menu}">${principales.map(k=>link(k,t[k],'',k==='home'?'grid':k)).join('')}
       <details class="pop"><summary class="${otras.includes(pag)?'active':''}">${t.more}${icon('down')}</summary>
-        <div>${otras.map(k=>link(k)).join('')}</div></details>
+        <div>${otras.map(k=>link(k)).join('')}${revisionLink()}</div></details>
     </nav>
     <div class="switch">${archivo?'':link('account','<span>'+t.account+'</span>','cuenta-nav','account')}<details class="pop"><summary aria-label="${t.lang} · ${idiomas[lang]}">${icon('globe')}${lang.toUpperCase()}${icon('down')}</summary><div>
       ${Object.entries(idiomas).map(([k,v])=>btn('lang',v+(k===lang?icon('check'):''),'','','lang="'+k+'" data-lang="'+k+'" aria-pressed="'+(k===lang)+'"')).join('')}</div></details>
-    <details class="pop phone"><summary aria-label="${t.menu}">${icon('menu')}</summary><div>${[...principales,...otras,...(archivo?[]:["account"])].map(k=>link(k)).join('')}</div></details></div>
+    <details class="pop phone"><summary aria-label="${t.menu}">${icon('menu')}</summary><div>${[...principales,...otras,...(archivo?[]:["account"])].map(k=>link(k)).join('')}${revisionLink()}</div></details></div>
     </div></header>`;
 }
 // Keep the Guild's source separate from the training projects.
@@ -112,7 +113,7 @@ function pie(){
     <div class="foot-text"><span>${t.demo} ${t.privacy}</span><div>${externo(aula,'OpenMinds · 1wise')}<small>${archivo?t.local:t.proto} · 2026</small></div></div></div></footer>`;
 }
 const barra=()=>Colecciones.barra({t,icon,link});
-const panel=k=>Colecciones.modelo({t,k,esc,icon,link,recurso,lang,ruta});
+const panel=k=>Colecciones.modelo({t,k,esc,icon,link,recurso,lang,ruta,cambiar:()=>pintar()});
 function descargas(){
   return titulo('downloads',t.downloadLead,'lib')+`<div class="rows descargas">
     <article><h2>${t.local}</h2><div><p>${t.offlineP}</p>

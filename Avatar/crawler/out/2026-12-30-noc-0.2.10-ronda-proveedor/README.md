@@ -1,0 +1,10 @@
+# FOX NOC 0.2.10 · ronda por proveedor
+
+El ritmo de publicación de cada canal se conserva (una consulta cada 24 h por canal). Se elimina la espera global entre editores distintos. En cada tick se atienden sucesivamente los proveedores independientes que tienen un canal pendiente. No hay paralelismo ilimitado. Los canales de un mismo proveedor comparten una pausa mínima fija de 11 min; también el RSS y el enriquecimiento API de CERT-FR, y el API y el espejo raw de GitHub. Se priorizan los canales nunca consultados.
+
+Los 14 canales actuales se agrupan por seis orígenes operativos: CERT-FR, CERT-EU, GitHub, EFF, ISRG y NVD/NIST. Una ronda inicial simulada completa los 14 en cinco turnos separados por 11 min (con el timer de producción, se alinean al siguiente tick). Las solicitudes reales pueden tardar más, o detenerse ante errores. Una respuesta 403/429 pausa el proveedor entero hasta revisar y reanudar el canal suspendido; el resto continúa. No hay cambio de IP, identidad, reintentos ni rutas alternas. El límite diario y las reservas SQLite se conservan, por lo que no se repiten canales ya consultados hoy.
+
+Se ajusta únicamente la coordinación del enriquecimiento API CERT-FR: pasa a compartir su presupuesto con el RSS CERT-FR, sin depender de llamadas de otros editores. El INTERVAL de detalle configurado por el operador no cambia. Las marcas de último turno y proveedor pausado se exponen en la proyección pública. No se alteran fuentes, permisos, datos, modelos, claves ni configuración del crawler.
+
+## Camelot
+Sobre 0.2.9, ejecutar `sudo bash apply.sh`. Se verifica la base, se aplica de forma precisa la coordinación en details.py (sin alterar su cadencia), se comprueba la suite sin red, se respalda la versión anterior y se da al servicio un tiempo máximo de 300 segundos para la ronda secuencial. Se vuelve a iniciar el timer y se encola **una sola ronda** inmediatamente. Las siguientes rondas las hace el timer, sin intervención. Consultar `sudo fox-noc status` o `journalctl -u fox-ask-jeeves-tick.service -n 15`.

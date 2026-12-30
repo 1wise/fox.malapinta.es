@@ -1,0 +1,553 @@
+{
+  "version": "1.0.0",
+  "attribution": "Vocabulario Avatar 1.3; reglas multilingües originales AlaWise / FOX, CC BY 4.0 para aportaciones propias.",
+  "rules": [
+    {
+      "id": "PostQuantum",
+      "aliases": [
+        "post quantum",
+        "postquantum",
+        "postcuántica",
+        "postcuantica",
+        "poscuántica",
+        "post quantique",
+        "postquantique",
+        "postquàntica",
+        "quantum resistant",
+        "pqc"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "HNDL",
+      "aliases": [
+        "hndl",
+        "harvest now decrypt later",
+        "collect now decrypt later",
+        "capturar ahora descifrar después",
+        "collecter maintenant déchiffrer plus tard"
+      ],
+      "implies": [
+        "PostQuantum",
+        "criptografia"
+      ]
+    },
+    {
+      "id": "criptoagilidad",
+      "aliases": [
+        "crypto agility",
+        "cryptoagility",
+        "criptoagilidad",
+        "agilité cryptographique",
+        "agilitat criptogràfica"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "criptografia",
+      "aliases": [
+        "cryptography",
+        "cryptographie",
+        "criptografía",
+        "criptografia",
+        "tls",
+        "ssl",
+        "encryption",
+        "chiffrement",
+        "cifrado",
+        "xifrat"
+      ],
+      "implies": []
+    },
+    {
+      "id": "certificados",
+      "aliases": [
+        "certificate authority",
+        "digital certificate",
+        "certificat numérique",
+        "certificado digital",
+        "certificat digital",
+        "let s encrypt",
+        "letsencrypt",
+        "x509",
+        "x 509"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "confidencialidad",
+      "aliases": [
+        "confidentiality",
+        "confidentialité",
+        "confidencialidad",
+        "confidencialitat"
+      ],
+      "implies": []
+    },
+    {
+      "id": "derechos-digitales",
+      "aliases": [
+        "digital rights",
+        "droits numériques",
+        "derechos digitales",
+        "drets digitals"
+      ],
+      "implies": []
+    },
+    {
+      "id": "gobernanza-digital",
+      "aliases": [
+        "digital governance",
+        "gouvernance numérique",
+        "gobernanza digital",
+        "governança digital",
+        "global digital compact",
+        "pacte numérique mondial"
+      ],
+      "implies": []
+    },
+    {
+      "id": "desarrollo-sostenible",
+      "aliases": [
+        "sustainable development",
+        "développement durable",
+        "desarrollo sostenible",
+        "desenvolupament sostenible"
+      ],
+      "implies": []
+    },
+    {
+      "id": "ia-responsable",
+      "aliases": [
+        "responsible ai",
+        "responsible artificial intelligence",
+        "ia responsable",
+        "intelligence artificielle responsable",
+        "ai governance",
+        "gouvernance de l ia"
+      ],
+      "implies": []
+    },
+    {
+      "id": "privacidad",
+      "aliases": [
+        "privacy",
+        "vie privée",
+        "privacidad",
+        "privadesa",
+        "data protection",
+        "protection des données",
+        "protección de datos",
+        "protecció de dades"
+      ],
+      "implies": []
+    },
+    {
+      "id": "software-libre",
+      "aliases": [
+        "free software",
+        "logiciel libre",
+        "software libre",
+        "programari lliure",
+        "open source"
+      ],
+      "implies": []
+    },
+    {
+      "id": "linux",
+      "aliases": [
+        "linux"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "kernel",
+      "aliases": [
+        "linux kernel",
+        "kernel linux",
+        "noyau linux",
+        "núcleo linux",
+        "kernel"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "debian",
+      "aliases": [
+        "debian"
+      ],
+      "implies": [
+        "linux",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "redhat",
+      "aliases": [
+        "red hat",
+        "redhat",
+        "rhel"
+      ],
+      "implies": [
+        "linux",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "intel",
+      "aliases": [
+        "intel"
+      ],
+      "implies": [
+        "hardware",
+        "silicio"
+      ]
+    },
+    {
+      "id": "amd",
+      "aliases": [
+        "amd",
+        "advanced micro devices"
+      ],
+      "implies": [
+        "hardware",
+        "silicio"
+      ]
+    },
+    {
+      "id": "arm",
+      "aliases": [
+        "arm architecture",
+        "architecture arm",
+        "arm cortex",
+        "arm64",
+        "aarch64"
+      ],
+      "implies": [
+        "hardware",
+        "silicio"
+      ]
+    },
+    {
+      "id": "x86",
+      "aliases": [
+        "x86",
+        "x86 64",
+        "amd64"
+      ],
+      "implies": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "firmware",
+      "aliases": [
+        "firmware",
+        "microcode",
+        "microcódigo",
+        "micrologiciel",
+        "microprogramari"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "gpu",
+      "aliases": [
+        "gpu",
+        "graphics processing unit",
+        "procesador gráfico"
+      ],
+      "implies": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "oracle",
+      "aliases": [
+        "oracle"
+      ],
+      "implies": []
+    },
+    {
+      "id": "mongodb",
+      "aliases": [
+        "mongodb"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "aliases": [
+        "postgresql",
+        "postgres"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "mysql",
+      "aliases": [
+        "mysql"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "mariadb",
+      "aliases": [
+        "mariadb"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "bases-de-datos",
+      "aliases": [
+        "database",
+        "databases",
+        "base de données",
+        "bases de données",
+        "base de datos",
+        "bases de datos",
+        "base de dades",
+        "bases de dades"
+      ],
+      "implies": [
+        "datos"
+      ]
+    },
+    {
+      "id": "openssl",
+      "aliases": [
+        "openssl"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "openssh",
+      "aliases": [
+        "openssh"
+      ],
+      "implies": [
+        "acceso"
+      ]
+    },
+    {
+      "id": "nginx",
+      "aliases": [
+        "nginx"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ],
+      "implies": [
+        "sistemas",
+        "contenedores"
+      ]
+    },
+    {
+      "id": "virtualizacion",
+      "aliases": [
+        "virtualization",
+        "virtualisation",
+        "virtualización",
+        "virtualització",
+        "hypervisor",
+        "hyperviseur",
+        "hipervisor"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "contenedores",
+      "aliases": [
+        "containers",
+        "conteneurs",
+        "contenedores",
+        "contenidors",
+        "podman",
+        "docker"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "respaldo",
+      "aliases": [
+        "backup",
+        "backups",
+        "sauvegarde",
+        "copias de seguridad",
+        "copia de seguridad",
+        "còpia de seguretat"
+      ],
+      "implies": [
+        "datos",
+        "continuidad"
+      ]
+    },
+    {
+      "id": "autenticacion",
+      "aliases": [
+        "authentication",
+        "authentification",
+        "autenticación",
+        "autenticació",
+        "mfa",
+        "multifactor"
+      ],
+      "implies": [
+        "acceso"
+      ]
+    },
+    {
+      "id": "identidad",
+      "aliases": [
+        "digital identity",
+        "identité numérique",
+        "identidad digital",
+        "identitat digital"
+      ],
+      "implies": []
+    },
+    {
+      "id": "gestion-parches",
+      "aliases": [
+        "security update",
+        "security updates",
+        "mise à jour de sécurité",
+        "actualización de seguridad",
+        "patch management",
+        "gestión de parches",
+        "correctif de sécurité"
+      ],
+      "implies": [
+        "actualizaciones"
+      ]
+    },
+    {
+      "id": "denegacion-servicio",
+      "aliases": [
+        "denial of service",
+        "déni de service",
+        "denegación de servicio",
+        "denegació de servei",
+        "ddos"
+      ],
+      "implies": [
+        "riesgos",
+        "disponibilidad"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "aliases": [
+        "supply chain",
+        "chaîne d approvisionnement",
+        "cadena de suministro",
+        "cadena de subministrament"
+      ],
+      "implies": [
+        "dependencias",
+        "riesgos"
+      ]
+    },
+    {
+      "id": "red",
+      "aliases": [
+        "firewall",
+        "pare feu",
+        "cortafuegos",
+        "wireguard",
+        "network security",
+        "sécurité réseau",
+        "seguridad de red"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "metricas",
+      "aliases": [
+        "metrics",
+        "métriques",
+        "métricas",
+        "mètriques"
+      ],
+      "implies": [
+        "monitorizacion"
+      ]
+    },
+    {
+      "id": "registros",
+      "aliases": [
+        "audit log",
+        "logs",
+        "journaux d audit",
+        "registros de auditoría",
+        "registres d auditoria"
+      ],
+      "implies": [
+        "monitorizacion"
+      ]
+    },
+    {
+      "id": "integridad",
+      "aliases": [
+        "data integrity",
+        "intégrité des données",
+        "integridad de datos",
+        "integritat de dades"
+      ],
+      "implies": [
+        "datos"
+      ]
+    },
+    {
+      "id": "continuidad",
+      "aliases": [
+        "business continuity",
+        "continuité d activité",
+        "continuidad del negocio",
+        "continuïtat del negoci"
+      ],
+      "implies": [
+        "riesgos"
+      ]
+    }
+  ]
+}

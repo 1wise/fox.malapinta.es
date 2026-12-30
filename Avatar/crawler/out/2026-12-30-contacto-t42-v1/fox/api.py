@@ -1,0 +1,55 @@
+"""Read-only status and publication service; all writes remain local operator actions."""
+import json, os
+from pathlib import Path
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import HTMLResponse, JSONResponse
+from . import observatory as o
+from . import worker as w
+app=FastAPI(title='Fox Ask-Jeeves NOC',version='0.2.2',docs_url=None,redoc_url=None,openapi_url=None)
+STATE=Path(os.environ.get('FOX_STATE','/var/lib/fox-ask-jeeves'))
+CONFIG=Path(os.environ.get('FOX_CONFIG','/etc/fox-ask-jeeves/config.json'))
+@app.get('/health')
+@app.get('/api/v1/health')
+def health():
+    if not all((STATE/'public'/x).is_file() for x in ('status.json','observatorio.json')):raise HTTPException(status_code=503,detail='No status snapshot')
+    return {'status':'ok','service':'fox-ask-jeeves','version':'0.2.2','mode':'documentary'}
+@app.get('/api/v1/status')
+def status():
+    try:return json.loads((STATE/'public/status.json').read_text(encoding='utf-8'))
+    except (OSError,ValueError):raise HTTPException(status_code=503,detail='No status snapshot')
+def read_public():
+    try:
+        ids,_=w.config(CONFIG);withheld=set(json.loads(CONFIG.read_text()).get('withheldUrls',[]))
+        d=json.loads((STATE/'public/observatorio.json').read_text(encoding='utf-8'))
+        # Fail closed if a changed config has not yet been incorporated into the snapshot.
+        if set(d['enabledSourceIds'])!=set(ids) or any(o.canonical_key(e['url']) in {o.canonical_key(u) for u in withheld} for e in d['entries']):raise ValueError('configuration changed; rebuild pending')
+        return d
+    except (OSError,ValueError,KeyError,TypeError):raise HTTPException(status_code=503,detail='Public snapshot unavailable; retry after next local tick')
+def params(tag,page,ficha,data):
+    if tag and tag not in o.LABELS:raise HTTPException(404,'Unknown tag')
+    if ficha and not any(e['id']==ficha for e in data['entries']):raise HTTPException(404,'Unknown record')
+    if page>o.query(data,tag,1,ficha)['pages']:raise HTTPException(404,'Unknown page')
+@app.get('/observatorio.html',response_class=HTMLResponse)
+def public_html(tag:str|None=None,page:int=Query(1,ge=1,le=100),ficha:str|None=None):
+    d=read_public();params(tag,page,ficha,d)
+    return HTMLResponse(o.render(d,tag,page,ficha),headers={'Cache-Control':'no-store','Content-Security-Policy':"default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'"})
+@app.get('/observatorio.json')
+def public_json(tag:str|None=None,page:int=Query(1,ge=1,le=100),ficha:str|None=None):
+    d=read_public();params(tag,page,ficha,d)
+    return JSONResponse(o.query(d,tag,page,ficha),headers={'Cache-Control':'no-store'})
+
+from . import live_views as lv
+HEADERS={'Cache-Control':'no-store','Content-Security-Policy':"default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'"}
+def current_or_none():
+    try:return read_public()
+    except HTTPException:return None
+@app.get('/informe.json')
+def live_report():
+    return JSONResponse(lv.report(current_or_none()),headers={'Cache-Control':'no-store'})
+@app.get('/{page_name}.html',response_class=HTMLResponse)
+def live_document(page_name:str):
+    h=HEADERS.copy()
+    if page_name=='contacto':
+        h['Content-Security-Policy']+='; frame-src https://t42.pro'
+    try:return HTMLResponse(lv.render_doc(page_name,current_or_none()),headers=h)
+    except FileNotFoundError:raise HTTPException(404,'Unknown document')

@@ -1,0 +1,880 @@
+{
+  "formato": "fox-guild.top144-taxonomia-mantenimiento.v1",
+  "autor": "Avatar · Fox Malapinta Guild",
+  "fecha": "2026-12-26",
+  "estadoEditorial": "vocabulario_aprobado",
+  "alcance": "Índice conceptual de componentes y ámbitos de mantenimiento. No certifica estado, soporte, sucesión ni número de mantenedores.",
+  "total": 144,
+  "distribucion": {
+    "datos": 36,
+    "sistemas": 36,
+    "monitorizacion": 36,
+    "analisis_riesgos": 36
+  },
+  "piezas": [
+    {
+      "codigo": "LINUX-001",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-002",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-003",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-004",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-005",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-006",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-007",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-008",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-009",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-010",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-011",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-012",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-013",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-014",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-015",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-016",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-017",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-018",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-019",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-020",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-021",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-022",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-023",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-024",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-025",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-026",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-027",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-028",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-029",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-030",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-031",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-032",
+      "disciplina": "datos",
+      "nombre": "MySQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-033",
+      "disciplina": "datos",
+      "nombre": "rsync/backup (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-034",
+      "disciplina": "datos",
+      "nombre": "journald logs (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-035",
+      "disciplina": "datos",
+      "nombre": "base de datos de inventario (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-036",
+      "disciplina": "datos",
+      "nombre": "PostgreSQL (datos)",
+      "categoria": "datos"
+    },
+    {
+      "codigo": "LINUX-037",
+      "disciplina": "sistemas",
+      "nombre": "Linux Kernel LTS (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-038",
+      "disciplina": "sistemas",
+      "nombre": "systemd (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-039",
+      "disciplina": "sistemas",
+      "nombre": "GRUB (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-040",
+      "disciplina": "sistemas",
+      "nombre": "glibc (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-041",
+      "disciplina": "sistemas",
+      "nombre": "OpenSSH (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-042",
+      "disciplina": "sistemas",
+      "nombre": "sudo (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-043",
+      "disciplina": "sistemas",
+      "nombre": "Linux Kernel LTS (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-044",
+      "disciplina": "sistemas",
+      "nombre": "systemd (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-045",
+      "disciplina": "sistemas",
+      "nombre": "GRUB (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-046",
+      "disciplina": "sistemas",
+      "nombre": "glibc (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-047",
+      "disciplina": "sistemas",
+      "nombre": "OpenSSH (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-048",
+      "disciplina": "sistemas",
+      "nombre": "sudo (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-049",
+      "disciplina": "sistemas",
+      "nombre": "Linux Kernel LTS (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-050",
+      "disciplina": "sistemas",
+      "nombre": "systemd (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-051",
+      "disciplina": "sistemas",
+      "nombre": "GRUB (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-052",
+      "disciplina": "sistemas",
+      "nombre": "glibc (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-053",
+      "disciplina": "sistemas",
+      "nombre": "OpenSSH (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-054",
+      "disciplina": "sistemas",
+      "nombre": "sudo (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-055",
+      "disciplina": "sistemas",
+      "nombre": "Linux Kernel LTS (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-056",
+      "disciplina": "sistemas",
+      "nombre": "systemd (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-057",
+      "disciplina": "sistemas",
+      "nombre": "GRUB (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-058",
+      "disciplina": "sistemas",
+      "nombre": "glibc (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-059",
+      "disciplina": "sistemas",
+      "nombre": "OpenSSH (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-060",
+      "disciplina": "sistemas",
+      "nombre": "sudo (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-061",
+      "disciplina": "sistemas",
+      "nombre": "Linux Kernel LTS (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-062",
+      "disciplina": "sistemas",
+      "nombre": "systemd (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-063",
+      "disciplina": "sistemas",
+      "nombre": "GRUB (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-064",
+      "disciplina": "sistemas",
+      "nombre": "glibc (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-065",
+      "disciplina": "sistemas",
+      "nombre": "OpenSSH (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-066",
+      "disciplina": "sistemas",
+      "nombre": "sudo (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-067",
+      "disciplina": "sistemas",
+      "nombre": "Linux Kernel LTS (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-068",
+      "disciplina": "sistemas",
+      "nombre": "systemd (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-069",
+      "disciplina": "sistemas",
+      "nombre": "GRUB (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-070",
+      "disciplina": "sistemas",
+      "nombre": "glibc (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-071",
+      "disciplina": "sistemas",
+      "nombre": "OpenSSH (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-072",
+      "disciplina": "sistemas",
+      "nombre": "sudo (sistemas)",
+      "categoria": "sistemas"
+    },
+    {
+      "codigo": "LINUX-073",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-074",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-075",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-076",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-077",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-078",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-079",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-080",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-081",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-082",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-083",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-084",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-085",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-086",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-087",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-088",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-089",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-090",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-091",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-092",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-093",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-094",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-095",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-096",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-097",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-098",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-099",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-100",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-101",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-102",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-103",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-104",
+      "disciplina": "monitorizacion",
+      "nombre": "auditd (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-105",
+      "disciplina": "monitorizacion",
+      "nombre": "Prometheus node exporter (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-106",
+      "disciplina": "monitorizacion",
+      "nombre": "journald (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-107",
+      "disciplina": "monitorizacion",
+      "nombre": "cron timers (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-108",
+      "disciplina": "monitorizacion",
+      "nombre": "fail2ban (monitorizacion)",
+      "categoria": "monitorizacion"
+    },
+    {
+      "codigo": "LINUX-109",
+      "disciplina": "analisis_riesgos",
+      "nombre": "SELinux (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-110",
+      "disciplina": "analisis_riesgos",
+      "nombre": "nftables (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-111",
+      "disciplina": "analisis_riesgos",
+      "nombre": "OpenSSL (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-112",
+      "disciplina": "analisis_riesgos",
+      "nombre": "certbot (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-113",
+      "disciplina": "analisis_riesgos",
+      "nombre": "PAM (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-114",
+      "disciplina": "analisis_riesgos",
+      "nombre": "CIP kernel (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-115",
+      "disciplina": "analisis_riesgos",
+      "nombre": "SELinux (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-116",
+      "disciplina": "analisis_riesgos",
+      "nombre": "nftables (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-117",
+      "disciplina": "analisis_riesgos",
+      "nombre": "OpenSSL (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-118",
+      "disciplina": "analisis_riesgos",
+      "nombre": "certbot (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-119",
+      "disciplina": "analisis_riesgos",
+      "nombre": "PAM (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-120",
+      "disciplina": "analisis_riesgos",
+      "nombre": "CIP kernel (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-121",
+      "disciplina": "analisis_riesgos",
+      "nombre": "SELinux (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-122",
+      "disciplina": "analisis_riesgos",
+      "nombre": "nftables (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-123",
+      "disciplina": "analisis_riesgos",
+      "nombre": "OpenSSL (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-124",
+      "disciplina": "analisis_riesgos",
+      "nombre": "certbot (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-125",
+      "disciplina": "analisis_riesgos",
+      "nombre": "PAM (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-126",
+      "disciplina": "analisis_riesgos",
+      "nombre": "CIP kernel (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-127",
+      "disciplina": "analisis_riesgos",
+      "nombre": "SELinux (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-128",
+      "disciplina": "analisis_riesgos",
+      "nombre": "nftables (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-129",
+      "disciplina": "analisis_riesgos",
+      "nombre": "OpenSSL (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-130",
+      "disciplina": "analisis_riesgos",
+      "nombre": "certbot (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-131",
+      "disciplina": "analisis_riesgos",
+      "nombre": "PAM (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-132",
+      "disciplina": "analisis_riesgos",
+      "nombre": "CIP kernel (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-133",
+      "disciplina": "analisis_riesgos",
+      "nombre": "SELinux (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-134",
+      "disciplina": "analisis_riesgos",
+      "nombre": "nftables (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-135",
+      "disciplina": "analisis_riesgos",
+      "nombre": "OpenSSL (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-136",
+      "disciplina": "analisis_riesgos",
+      "nombre": "certbot (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-137",
+      "disciplina": "analisis_riesgos",
+      "nombre": "PAM (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-138",
+      "disciplina": "analisis_riesgos",
+      "nombre": "CIP kernel (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-139",
+      "disciplina": "analisis_riesgos",
+      "nombre": "SELinux (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-140",
+      "disciplina": "analisis_riesgos",
+      "nombre": "nftables (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-141",
+      "disciplina": "analisis_riesgos",
+      "nombre": "OpenSSL (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-142",
+      "disciplina": "analisis_riesgos",
+      "nombre": "certbot (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-143",
+      "disciplina": "analisis_riesgos",
+      "nombre": "PAM (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    },
+    {
+      "codigo": "LINUX-144",
+      "disciplina": "analisis_riesgos",
+      "nombre": "CIP kernel (analisis_riesgos)",
+      "categoria": "analisis_riesgos"
+    }
+  ]
+}

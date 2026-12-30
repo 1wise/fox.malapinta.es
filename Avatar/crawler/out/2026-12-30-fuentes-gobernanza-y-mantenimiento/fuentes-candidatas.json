@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-30",
+  "classification": "propuesta documentada; no es el registro de producción",
+  "productionEnabled": false,
+  "policy": "Distinguir recepción voluntaria, acceso automatizado, archivo privado y publicación. No activar fuentes ni redistribuir textos sin alcance y licencia verificados. CC BY-SA no se relicencia como CC BY. Las categorías no son avisos CVE ni incidentes locales. La política oficial ONU distingue documentos formales, actas, boletines informativos del copyright de publicaciones editoriales; no se aplica una prohibición general a materiales de dominio público.",
+  "sources": [
+    {
+      "id": "un-odet-dpi",
+      "publisher": "UN ODET",
+      "kind": "governance",
+      "url": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
+      "channel": "Lista de correo DPI anunciada oficialmente",
+      "accessEvidence": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+      "tags": [
+        "sistemas",
+        "riesgos",
+        "gobernanza-digital",
+        "infraestructura-publica-digital",
+        "software-libre"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
+    },
+    {
+      "id": "un-ai-dialogue",
+      "publisher": "ONU · Global Dialogue on AI Governance",
+      "kind": "governance",
+      "url": "https://www.un.org/global-dialogue-ai-governance/es/faq",
+      "channel": "Actualizaciones y documentos; suscripción anunciada, URL directa de alta pendiente",
+      "accessEvidence": "https://www.un.org/global-dialogue-ai-governance/en/faq-old",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+      "tags": [
+        "riesgos",
+        "gobernanza-digital",
+        "ia-responsable",
+        "derechos-digitales"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
+    },
+    {
+      "id": "un-ai-panel",
+      "publisher": "ONU · Panel Científico Internacional Independiente sobre IA",
+      "kind": "science",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
+      "channel": "Informes anuales y notas temáticas; no se verificó un boletín propio",
+      "accessEvidence": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
+      "rights": "Actas/documentos formales pueden ser dominio público; informes editoriales requieren verificación individual. Informe preliminar 2026: copyright ONU, reserva derechos, reproducción comercial requiere permiso escrito.",
+      "rightsEvidence": "https://moldova.un.org/sites/default/files/2026-07/en_Preliminary%20Report_.pdf#page=2",
+      "tags": [
+        "datos",
+        "riesgos",
+        "ia-responsable",
+        "ciencia",
+        "desarrollo-sostenible"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
+    },
+    {
+      "id": "un-igf",
+      "publisher": "ONU · Internet Governance Forum",
+      "kind": "governance",
+      "url": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
+      "channel": "IGF Info Mailing List y newsletter mensual",
+      "accessEvidence": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+      "tags": [
+        "riesgos",
+        "gobernanza-digital",
+        "derechos-digitales",
+        "software-libre"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
+    },
+    {
+      "id": "undp-digital-development",
+      "publisher": "PNUD · Digital for Development",
+      "kind": "development",
+      "url": "https://www.undp.org/digital-innovation/newsletters",
+      "channel": "Newsletter mensual con suscripción oficial",
+      "accessEvidence": "https://www.undp.org/digital/newsletters",
+      "rights": "Acceso automatizado público no comercial de investigación permitido sujeto a restricciones; reproducción o redistribución sistemática requiere permiso escrito. No extrapolar a terceros.",
+      "rightsEvidence": "https://www.undp.org/copyright-terms-use",
+      "tags": [
+        "datos",
+        "sistemas",
+        "riesgos",
+        "ia-responsable",
+        "desarrollo-sostenible"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "un-desa-voice",
+      "publisher": "ONU DESA · Voice",
+      "kind": "development",
+      "url": "https://www.un.org/en/desa/",
+      "channel": "Newsletter mensual",
+      "accessEvidence": "https://desapublications.un.org/un-desa-voice/december-2026",
+      "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+      "tags": [
+        "datos",
+        "riesgos",
+        "desarrollo-sostenible",
+        "gobernanza-digital"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46"
+    },
+    {
+      "id": "eff-updates",
+      "publisher": "Electronic Frontier Foundation",
+      "kind": "digital-rights",
+      "url": "https://www.eff.org/rss",
+      "channel": "EFF Updates RSS; noticias y blogs",
+      "accessEvidence": "https://www.eff.org/rss",
+      "rights": "CC BY 4.0 para material original salvo excepción; terceros y marcas separados",
+      "rightsEvidence": "https://www.eff.org/copyright",
+      "tags": [
+        "riesgos",
+        "derechos-digitales",
+        "software-libre",
+        "privacidad"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "fsfe-newsletter",
+      "publisher": "Free Software Foundation Europe",
+      "kind": "digital-rights",
+      "url": "https://fsfe.org/news/newsletter.es.html",
+      "channel": "Newsletter y RSS",
+      "accessEvidence": "https://fsfe.org/news/newsletter.es.html",
+      "rights": "CC BY-SA 4.0 salvo excepción; derivados mantienen licencia, marcas excluidas",
+      "rightsEvidence": "https://fsfe.org/about/license-policy.en.html",
+      "tags": [
+        "riesgos",
+        "derechos-digitales",
+        "software-libre",
+        "licencias"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "sfc-news",
+      "publisher": "Software Freedom Conservancy",
+      "kind": "digital-rights",
+      "url": "https://sfconservancy.org/news/",
+      "channel": "Noticias y blog; RSS anunciado, endpoint vigente pendiente de validar",
+      "accessEvidence": "https://sfconservancy.org/blog/2010/oct/04/first-post/",
+      "rights": "Documentos CC BY-SA 4.0, a veces licencia dual; no relicenciar",
+      "rightsEvidence": "https://sfconservancy.org/about/license/",
+      "tags": [
+        "riesgos",
+        "derechos-digitales",
+        "software-libre",
+        "licencias"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "letsencrypt-status",
+      "publisher": "ISRG · Let's Encrypt",
+      "kind": "service-status",
+      "url": "https://letsencrypt.status.io/",
+      "channel": "RSS /pages/55957a99e800baa4470002da/rss anunciado; no se verificó la carga del feed",
+      "accessEvidence": "https://letsencrypt.status.io/",
+      "rights": "No se verificó licencia de republicación íntegra del canal",
+      "rightsEvidence": null,
+      "tags": [
+        "monitorizacion",
+        "sistemas",
+        "criptografia",
+        "continuidad"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "letsencrypt-api",
+      "publisher": "ISRG · Let's Encrypt",
+      "kind": "maintenance",
+      "url": "https://community.letsencrypt.org/t/about-the-api-announcements-category/23836",
+      "channel": "Categoría API Announcements, RSS y correo documentados",
+      "accessEvidence": "https://community.letsencrypt.org/t/about-the-api-announcements-category/23836",
+      "rights": "No inferir licencias generales para todos los mensajes; conservar enlace",
+      "rightsEvidence": null,
+      "tags": [
+        "sistemas",
+        "monitorizacion",
+        "criptografia",
+        "mantenimiento"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "certbot-releases",
+      "publisher": "EFF · Certbot",
+      "kind": "maintenance",
+      "url": "https://github.com/certbot/certbot/releases",
+      "channel": "Publicaciones de releases, no se verificó un feed concreto",
+      "accessEvidence": "https://github.com/certbot/certbot/releases",
+      "rights": "Licencia de los textos de publicación pendiente de verificar; código y textos no equivalentes",
+      "rightsEvidence": null,
+      "tags": [
+        "sistemas",
+        "mantenimiento",
+        "criptografia",
+        "actualizaciones"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "suse-csaf",
+      "publisher": "SUSE",
+      "kind": "vendor",
+      "url": "https://www.suse.com/fr-fr/support/security/csaf/",
+      "channel": "Datos CSAF 2.0",
+      "accessEvidence": "https://www.suse.com/fr-fr/support/security/csaf/",
+      "rights": "CC BY 4.0 para los datos especificados",
+      "rightsEvidence": "https://www.suse.com/fr-fr/support/security/csaf/",
+      "tags": [
+        "sistemas",
+        "monitorizacion",
+        "linux",
+        "mantenimiento",
+        "csaf"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "redhat-security-data",
+      "publisher": "Red Hat",
+      "kind": "vendor",
+      "url": "https://access.redhat.com/security/data",
+      "channel": "CSAF y Security Data API documentadas; ya en directorio de 31",
+      "accessEvidence": "https://access.redhat.com/security/data",
+      "rights": "CC BY 4.0 para datos indicados; no aplica a todo el portal",
+      "rightsEvidence": "https://access.redhat.com/security/data",
+      "tags": [
+        "sistemas",
+        "monitorizacion",
+        "linux",
+        "mantenimiento",
+        "csaf"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "un-ods-documents",
+      "publisher": "ONU · Sistema de Documentos Oficiales",
+      "kind": "governance",
+      "url": "https://www.un.org/our-work/documents",
+      "channel": "Acceso por signatura UNDOCS; no API masiva verificada",
+      "accessEvidence": "https://docs.un.org/en/",
+      "rights": "Regla general documentos oficiales dominio público salvo excepciones y doble publicación. La base de datos/plataforma no se relicencia; acceder a documentos individuales por signatura.",
+      "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+      "additionalRightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46",
+      "tags": [
+        "datos",
+        "riesgos",
+        "gobernanza-digital",
+        "ia-responsable",
+        "desarrollo-sostenible"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    },
+    {
+      "id": "un-parallel-corpus",
+      "publisher": "ONU · DGACM",
+      "kind": "corpus",
+      "url": "https://www.un.org/dgacm/en/content/uncorpus",
+      "channel": "Descarga corpus paralelo v1.0, seis idiomas, 1990–2014",
+      "accessEvidence": "https://www.un.org/dgacm/en/content/uncorpus",
+      "rights": "Corpus de documentos en dominio público; respetar atribución y descargo de responsabilidad del editor. No fuente de alertas recientes; candidato para AlaWise.",
+      "rightsEvidence": "https://www.un.org/dgacm/en/content/uncorpus",
+      "tags": [
+        "datos",
+        "multilingue",
+        "formacion"
+      ],
+      "enabled": false,
+      "collectionMode": "candidate_documentation_only"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# FOX · Ask-Jeeves NOC — 0.1.2 revisión
+
+Edición pública de trabajo de Fox Malapinta / OpenMinds · 1wise, 29 de diciembre de 2026. Preoperativa, sin ejecución real, sin aval institucional. Contiene el generador de las vistas NOC (29 fuentes, mandos, informe documental, nube de etiquetas y cuatro disciplinas), registro XML v0.3, taxonomía ampliable, colector de metadatos delimitado 0.1.1, API de estado y pruebas de ficción. El prototipo PHP/Twig de 0.1.1 se conserva en `integration/php` como referencia independiente, no integrado todavía con esta vista. No es un paquete de instalación ni una actualización del servicio. El entorno y los secretos de producción no forman parte de la entrega.
+
+## Revisar sin Internet
+
+Requisitos para revisar: Python 3.12+ estándar. Los archivos de salida se generan localmente. No es necesario instalar nada, ejecutar el colector real, usar privilegios, consultar fuentes ni modificar el servidor.
+
+```sh
+python3 build.py
+python3 simulate.py
+```
+
+Abrir `dist/index.html`, `dist/informe.html`, `dist/tags.html` o `dist/terminal.html` localmente. El informe es un registro preoperativo, no una recogida real. `dist/informe.json` identifica expresamente los datos operativos no observados. Los enlaces externos son referencias, no invitaciones a rastrear. Los mandos describen operaciones, no las ejecutan desde la web. La carpeta `data/config.json` tiene cero fuentes habilitadas por defecto. Las simulaciones utilizan respuestas ficticias y bloquean el acceso de red de Python. No ejecutar pruebas de tráfico contra terceros.
+
+## Revisión
+
+Leer `AVATAR.md`, `SALVAGUARDAS.md` y `LICENCIA.md`. Mantener separados los resultados de simulación, las observaciones documentales y las propuestas. Los datos originales se mantienen versionados. El resultado de Avatar se entrega como informe independiente, no como cambio directo en producción.

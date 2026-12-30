@@ -1,0 +1,110 @@
+"""Deterministic retrieval of the public FOX documentary corpus. No inference or remote access."""
+from __future__ import annotations
+import hashlib,json,math,re,unicodedata,html
+from collections import Counter
+from functools import lru_cache
+from pathlib import Path
+from urllib.parse import urlsplit
+from . import library
+ROOT=Path(__file__).resolve().parent.parent
+PROFILES={'all':'Todas las disciplinas','datos':'Datos','sistemas':'Sistemas','monitorizacion':'Monitorización','riesgos':'Análisis de riesgos'}
+COLLECTIONS={'all':'Todos los conjuntos (separados)','biblioteca':'Biblioteca · referencias editoriales','observatorio':'Observatorio · publicaciones sindicadas','atlas':'Atlas · ejercicios ficticios'}
+MODELS={'gemma':'Gemma local · orientación analítica','deepseek':'DeepSeek local · contraste','gpt-oss':'GPT-OSS local · síntesis','openai':'OpenAI API','gemini':'Gemini API','anthropic':'Claude API','mistral':'Mistral API','deepseek-api':'DeepSeek API','compatible':'Otro proveedor OpenAI-compatible'}
+def clean(v,n=1500):
+    if not isinstance(v,str):return ''
+    return ''.join(c for c in v if ord(c)>=32 or c in '\n\t')[:n]
+def norm(s):
+    return ''.join(c for c in unicodedata.normalize('NFKD',s.casefold()) if not unicodedata.combining(c))
+def tokens(s):return re.findall(r'[a-z0-9]{2,}',norm(s))
+def stable(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+@lru_cache(maxsize=1)
+def taxonomy():
+    return json.loads((ROOT/'data/rag-tags-v1.3.json').read_text(encoding='utf-8'))
+def tag_options():
+    labels=taxonomy()['labels']
+    return '<datalist id="rag-tags">'+''.join('<option value="'+html.escape(k,quote=True)+'">'+html.escape(v)+'</option>' for k,v in sorted(labels.items()))+'</datalist>'
+def derived(kind,tags,title,publisher,source_ids=(),has_detail=False,group=''):
+    t=set(tags)|{'derechos','procedencia'}
+    if kind=='atlas':t|={'hipotesis','formacion'}
+    elif kind=='observatorio':
+        t|={'observado','rss'}
+        t.add('api' if has_detail else 'laguna')
+    else:t.add('referencia')
+    a=taxonomy()
+    for sid in source_ids:t.update(a.get('sourceAdditions',{}).get(sid,[]))
+    if group=='Mantenimiento Linux':t|={'mantenimiento','proyecto-libre'}
+    words=set(tokens(title+' '+publisher))
+    for v in ('oracle','mongodb','postgresql','kernel','debian','linux','firmware','gpu','arm','x86'):
+        if v in words:t.add(v)
+    if 'redhat' in words or {'red','hat'}<=words:t.add('redhat')
+    return sorted(t)
+def make(kind,id,title,content,source,rights,tags,publisher,date='',rights_evidence=None):
+    if not library.safe_url(source):return None
+    d={'collection':kind,'id':clean(id,180),'title':clean(title,240),'text':clean(content,1800),'source':source,'publisher':clean(publisher,180),'date':clean(date,40),'rights':clean(rights,450),'rightsEvidence':rights_evidence if library.safe_url(rights_evidence) else None,'tags':sorted(set(clean(t,64) for t in tags if isinstance(t,str))),'status':{'biblioteca':'reference_only','observatorio':'syndicated_document_not_local_incident','atlas':'fictional_training_concept'}[kind]}
+    d['sha256']=hashlib.sha256(stable(d).encode()).hexdigest()
+    return d
+def records(snapshot=None,lib=None,atlas=None):
+    if lib is None:lib=library.data()
+    if atlas is None:atlas=json.loads((ROOT/'dist/atlas-fichas.json').read_text())
+    out=[]
+    for p,x in library.docs(lib):
+        if x.get('mode')!='reference-only':continue
+        r=make('biblioteca',x['id'],x['title'],'Referencia editorial, no texto original. '+clean(x['note'],450),x['url'],x['rights'],derived('biblioteca',x['tags'],x['title'],p['name'],p['sources'],group=p['group']),p['name'],x['date'],x.get('rightsEvidence'))
+        if r:out.append(r)
+    # Source/channel metadata is distinct from documents and never contains a received bulletin.
+    for p in lib['publishers']:
+        for c in p['channels']:
+            ctags=list(p.get('tags',[]))
+            if c['kind'] in ('rss','email/rss'):ctags.append('rss')
+            if c['kind']=='api/csaf':ctags.extend(['api','csaf'])
+            rights=c.get('rights') or 'Referencia de canal; derechos de contenidos no confirmados'
+            r=make('biblioteca','canal-'+p['id']+'-'+c['id'],c['title'],'Canal documental; no es un boletín ni habilita rastreo. '+clean(c['note'],450),c['url'],rights,derived('biblioteca',ctags,c['title'],p['name'],p['sources'],group=p['group']),p['name'],rights_evidence=c.get('rightsEvidence'))
+            if r:out.append(r)
+    for e in (snapshot or {}).get('entries',[]):
+        if e.get('sourceId') not in ('fr-cert-avis','fr-cert-recommandations') or e.get('licence')!='Licence Ouverte 2.0' or e.get('rightsEvidence')!='https://cert.cyber.gouv.fr/mentions-legales/':continue
+        try:u=urlsplit(e['url'])
+        except ValueError:continue
+        if u.hostname not in ('cert.cyber.gouv.fr','www.cert.cyber.gouv.fr'):continue
+        detail=e.get('detail') or {}
+        text='Referencia sindicada del editor. No confirma un incidente local.'
+        if detail:
+            text+=' Resumen público del editor: '+clean(detail.get('summary'),1200)
+            cves=[c for c in detail.get('cves',[])[:20] if isinstance(c,str) and re.fullmatch(r'CVE-\d{4}-\d{4,}',c)]
+            if cves:text+=' CVE: '+', '.join(cves)
+        r=make('observatorio',e['id'],e['title'],text,e['url'],'Licence Ouverte 2.0 · proyección pública; consultar original y excepciones',derived('observatorio',e['tags'],e['title'],e['publisher'],[e['sourceId']],bool(detail)),e['publisher'],e.get('published') or '',e['rightsEvidence'])
+        if r:out.append(r)
+    if atlas.get('classification')=='conceptual_not_observed':
+        for x in atlas['cards']:
+            code=x.get('codigo','')
+            if not re.fullmatch(r'(?:CRIT|LINUX)-\d{3}',code):continue
+            tags=list(x.get('tags',[]))
+            if x.get('disciplina')=='analisis_riesgos':tags.append('riesgos')
+            text='Ejercicio ficticio; no hecho observado. '+' · '.join(clean(x.get(k),380) for k in ('scenario','evidence','focus','action','closure'))
+            r=make('atlas',code,x['title'],text,'https://fox.ask-jeeves.pro/ficha-'+code.lower()+'.html','CC BY 4.0 · concepto Avatar, ampliación editorial AlaWise',derived('atlas',tags,x['title'],'Avatar · Fox Malapinta / AlaWise'),'Avatar · Fox Malapinta / AlaWise',rights_evidence='https://creativecommons.org/licenses/by/4.0/')
+            if r:out.append(r)
+    return out
+def pick(query,profile,collection,tag,model,snapshot=None,lib=None,atlas=None,k=10):
+    if profile not in PROFILES or collection not in COLLECTIONS or model not in MODELS:raise ValueError('Selección no válida')
+    if len(query)>240 or len(tag)>64 or any(ord(c)<32 for c in query+tag):raise ValueError('Consulta demasiado larga o inválida')
+    if collection=='observatorio' and snapshot is None:raise ValueError('Instantánea del observatorio no disponible')
+    rows=[r for r in records(snapshot,lib,atlas) if (profile=='all' or profile in r['tags'] or (profile=='riesgos' and 'analisis_riesgos' in r['tags'])) and (collection=='all' or r['collection']==collection) and (not tag or norm(tag) in {norm(t) for t in r['tags']})]
+    terms=set(tokens(query)); bags=[tokens(r['title']+' '+r['text']+' '+' '.join(r['tags'])+' '+r['publisher']) for r in rows]
+    df=Counter(t for b in bags for t in set(b) if t in terms)
+    av=max(1,sum(map(len,bags))/max(1,len(bags)));scores=[]
+    for r,b in zip(rows,bags):
+        f=Counter(b);s=0.0
+        for t in sorted(terms):
+            if not f[t]:continue
+            idf=math.log(1+(len(rows)-df[t]+0.5)/(df[t]+0.5))
+            s+=idf*(f[t]*2.2)/(f[t]+1.2*(0.25+0.75*len(b)/av))
+        if not terms or s>0:scores.append((round(s,8),r))
+    selected=sorted(scores,key=lambda a:(-a[0],a[1]['collection'],a[1]['id']))[:min(12,max(1,k))]
+    entries=[dict(r,score=s) for s,r in selected]
+    return {'schemaVersion':1,'caseUse':'orientacion-formativa-fox','mode':'monomodel-assisted-preset','modelPreset':model,'profile':profile,'collection':collection,'tag':tag,'query':query,'observatoryGeneratedAt':(snapshot or {}).get('generatedAt'),'observatoryAvailable':snapshot is not None,'matches':len(scores),'entries':entries,'contextSha256':hashlib.sha256(stable(entries).encode()).hexdigest(),'note':'Sólo datos públicos: referencias bibliográficas, proyección de avisos sindicados y ejercicios ficticios separados. No inferencia ni ingesta de textos de derechos no confirmados.'}
+def page():
+    e=html.escape
+    opts=lambda d:''.join(f'<option value="{e(k)}">{e(v)}</option>' for k,v in d.items())
+    p='<p class="intro">Genera un contexto documental para una sola consulta. Selecciona un modelo: los tres de Excalibur o una API externa con tu propia credencial. El índice y las referencias no dependen del modelo.</p><div class="notice">Exportación pública determinista, sin inferencia remota. No introduzcas datos personales, incidentes privados, contraseñas ni claves API: la consulta de exportación viaja en la URL. La exportación no ejecuta el modelo. Para contar tokens, consultar un modelo local o utilizar tu API, abre el formulario de inferencia separado.</div>'
+    p+=f'<section class="panel"><h2>Generador RAG · monomodel assisted</h2><form method="get" action="/rag-export.html"><p><label for="query">Consulta formativa</label><br><input id="query" name="q" maxlength="240" size="45" placeholder="PostQuantum, HNDL, copia de seguridad"></p><p><label for="profile">Disciplina</label><br><select id="profile" name="profile">{opts(PROFILES)}</select></p><p><label for="collection">Conjunto</label><br><select id="collection" name="collection">{opts(COLLECTIONS)}</select></p><p><label for="tag">Etiqueta opcional (p. ej. PostQuantum)</label><br><input id="tag" name="tag" maxlength="64" list="rag-tags">{tag_options()}</p><p><label for="model">Un único modelo</label><br><select id="model" name="model">{opts(MODELS)}</select></p><button type="submit">Generar RAG JSON</button></form></section>'
+    p+='<p class="notice"><a href="/consultar-rag.html">Contador de tokens y consulta asistida · abrir formulario de modelos</a></p><section class="panel"><h2>Caso de uso</h2><p>Formación de sysadmins: orientación, contraste y decisiones justificadas en las cuatro disciplinas. Las fichas Atlas son ficción; los boletines se citan según editor y derechos; el observatorio no implica incidentes locales. El modelo formula una respuesta con fuentes, no acredita pruebas ni autoriza rastreos.</p><p><a href="https://fox.t42.pro/">Entrar al juego de FOX T42</a> · <a href="/biblioteca.html">Consultar biblioteca</a> · <a href="https://github.com/1wise/fox.malapinta.es/tree/edicion/fox-crawler-preliminar">Git del proyecto y cliente privado</a></p></section>'
+    return library.layout('Taller RAG',p)

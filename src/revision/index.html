@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Mesa editorial · Fox Malapinta Guild</title><link rel="icon" href="../img/zorro.svg">
+<link rel="stylesheet" href="./review.css"><script type="module" src="./review.js"></script></head>
+<body>
+<header><div class="brand"><img src="../img/zorro.svg" alt="" width="44" height="44"><div><a href="../">Fox Malapinta</a><small>IT Breach Intelligence Guild · Mesa editorial</small></div></div><div class="actions"><a class="secondary" href="../catalogo-top144/">Catálogo Avatar</a><a class="secondary" href="../analista/">Volver al analista</a></div></header>
+<main>
+<section class="intro"><div><p class="eyebrow">G1.12 · REVISIÓN LOCAL</p><h1>Observa, contrasta, revisa.</h1><p>Importa los Top144 de Avatar. Contrasta las alertas y piezas de mantenimiento, compara duplicados y prepara un cuaderno editorial exportable. Las alertas documentadas y los ejercicios simulados tienen circuitos separados. No se publican ni se envían archivos al servidor.</p></div><div class="actions"><label class="primary pick" for="files">Importar JSON</label><input class="sr" id="files" type="file" accept=".json,application/json" multiple><button id="export-work" type="button">Exportar cuaderno</button><button id="export-ready" type="button">Exportar listos</button><button class="subtle" id="clear" type="button">Vaciar cuaderno local</button></div></section>
+<p id="message" role="status" aria-live="polite"></p>
+<section class="metrics" aria-label="Resumen"><article><span>Alertas</span><strong id="m-alerts">0</strong></article><article><span>Mantenimiento</span><strong id="m-maint">0</strong></article><article><span>Familias distintas</span><strong id="m-families">0</strong></article><article><span>Repeticiones exactas</span><strong id="m-dupes">0</strong></article><article><span>Segunda revisión</span><strong id="m-ready">0</strong></article></section>
+<p class="notice">Los estados de mantenimiento, bus factor y sucesión de los ficheros son material de revisión, no hechos comprobados. Los casos simulados deben quedar señalados como tales.</p>
+<section class="filters" aria-label="Filtros">
+<label>Buscar <input id="search" type="search" placeholder="CRIT-001, Linux, evidencia…"></label>
+<label>Colección <select id="kind"><option value="">Todas</option><option value="alertas">Alertas</option><option value="mantenimiento">Mantenimiento</option></select></label>
+<label>Disciplina <select id="branch"><option value="">Todas</option><option value="datos">Datos</option><option value="sistemas">Sistemas</option><option value="monitorizacion">Monitorización</option><option value="analisis_riesgos">Análisis de riesgos</option></select></label>
+<label>Estado <select id="status"><option value="">Todos</option><option value="pendiente">Pendiente</option><option value="corregir">Corregir</option><option value="duplicado">Duplicado</option><option value="listo">Segunda revisión</option></select></label>
+<label class="check"><input id="duplicates" type="checkbox"> Solo familias repetidas</label>
+</section>
+<div class="workspace"><section class="list-panel"><div class="panel-head"><h2>Expedientes</h2><span id="count">0 casos</span></div><div id="case-list" class="case-list" aria-label="Casos"></div><nav class="pagination" aria-label="Páginas"><button id="prev" type="button">Anterior</button><span id="page">1 / 1</span><button id="next" type="button">Siguiente</button></nav></section>
+<section class="detail-panel"><div id="empty"><h2>Selecciona una ficha</h2><p>Importa uno o ambos JSON para abrir el cuaderno de revisión.</p></div>
+<div id="detail" hidden><div class="panel-head"><div><p class="eyebrow" id="case-code"></p><h2 id="case-title"></h2></div><span id="case-branch" class="badge"></span></div>
+<details open><summary>Ficha original · solo lectura</summary><dl id="original"></dl></details>
+<details open><summary id="group-summary">Familia de casos</summary><div id="family"></div><button id="mark-duplicates" type="button" class="subtle">Marcar copias exactas como duplicadas</button></details>
+<form id="editor"><h3>Revisión editorial</h3><p>El estado «segunda revisión» no publica. Una ficha documentada exige fuente y licencia comprobadas; una simulada se conserva separada.</p>
+<div class="form-grid">
+<label>Estado<select name="estado"><option value="pendiente">Pendiente</option><option value="corregir">Corregir</option><option value="duplicado">Duplicado</option><option value="listo">Listo para segunda revisión</option></select></label>
+<label>Clasificación<select name="clasificacion"><option value="">Sin clasificar</option><option value="simulado">Ejercicio simulado (si procede)</option><option value="documentado">Alerta o pieza documentada</option></select></label>
+<label class="wide">Título revisado<input name="titulo" maxlength="300"></label>
+<label class="wide">Situación concreta<textarea name="situacion" rows="3" maxlength="4000"></textarea></label>
+<label class="wide">Evidencia observable<textarea name="evidencia" rows="3" maxlength="4000"></textarea></label>
+<label>Pregunta de análisis<textarea name="pregunta" rows="3" maxlength="2000"></textarea></label>
+<label>Comprobación defensiva<textarea name="medida" rows="3" maxlength="4000"></textarea></label>
+<label>Cruce con otra rama<select name="cruce"><option value="">Seleccionar</option><option value="datos">Datos</option><option value="sistemas">Sistemas</option><option value="monitorizacion">Monitorización</option><option value="analisis_riesgos">Análisis de riesgos</option></select></label>
+<label>Código canónico (duplicado)<select name="canonico"><option value="">Seleccionar otro caso</option></select></label>
+<label class="wide">Fuente HTTPS (si documentado)<input name="fuente" type="url" maxlength="1000" placeholder="https://…"></label>
+<label>Fecha de fuente<input name="fechaFuente" type="date"></label>
+<label>Licencia de la fuente<input name="licencia" maxlength="300" placeholder="CC BY 4.0"></label>
+<label class="wide check"><input name="licenciaVerificada" type="checkbox"> He contrastado la fuente concreta y su licencia CC BY 4.0.</label>
+<label class="wide">Nota editorial<textarea name="nota" rows="3" maxlength="4000"></textarea></label>
+</div><button class="primary" type="submit">Guardar revisión local</button> <button type="submit" id="save-next">Guardar y siguiente pendiente</button><span id="save-msg" role="status" aria-live="polite"></span></form></div></section></div>
+</main><footer>Fox Malapinta · Los datos se conservan únicamente en este navegador. Exporta el cuaderno para trasladarlo a otro equipo. Las fuentes deben verificarse antes de publicar.</footer>
+</body></html>

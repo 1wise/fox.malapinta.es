@@ -1,0 +1,32 @@
+[Unit]
+Description=Fox Malapinta Guild - Camelot invitation-only accounts
+After=network.target
+
+[Service]
+Type=simple
+User=foxguild
+Group=foxguild
+WorkingDirectory=/opt/fox-guild/production
+Environment=GUILD_DB=/var/lib/fox-guild/guild.sqlite
+Environment=GUILD_ORIGIN=https://fox.malapinta.es
+Environment=GUILD_PORT=8047
+Environment=GUILD_AVATAR_LOCAL=0
+ExecStart=/usr/bin/node /opt/fox-guild/production/camelot/server.mjs
+StateDirectory=fox-guild
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+IPAddressDeny=any
+IPAddressAllow=localhost
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

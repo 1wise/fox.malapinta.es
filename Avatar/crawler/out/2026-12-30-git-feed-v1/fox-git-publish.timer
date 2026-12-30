@@ -1,0 +1,8 @@
+[Unit]
+Description=FOX publicación diaria tras la exportación local
+[Timer]
+OnCalendar=*-*-* 03:20:00 UTC
+Persistent=true
+Unit=fox-git-publish.service
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,29 @@
+#!/bin/sh
+set -eu
+cd /opt/fox-ask-jeeves/0.2.0
+case "${1:-}" in
+ enable-pilot|disable-pilot)
+  test "$(id -u)" -eq 0 || { echo 'Ejecutar mediante sudo'; exit 1; }
+  action="$1"
+  systemctl stop fox-ask-jeeves-tick.timer fox-ask-jeeves-tick.service
+  python3 - "$action" <<'PY'
+import json,os,sys,tempfile
+from pathlib import Path
+p=Path('/etc/fox-ask-jeeves/config.json')
+d=json.loads(p.read_text());s=p.stat();d['enabledSources']=['fr-cert-avis','fr-cert-recommandations'] if sys.argv[1]=='enable-pilot' else []
+with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=p.parent,delete=False) as f:
+ json.dump(d,f,indent=2);f.write('\n');tmp=f.name
+os.chown(tmp,s.st_uid,s.st_gid);os.chmod(tmp,0o640);os.replace(tmp,p)
+PY
+  runuser -u fox-crawler -- /opt/fox-ask-jeeves/0.2.0/.venv/bin/python -m fox_crawler.worker init >/dev/null
+  if [ "$action" = enable-pilot ]; then
+    systemctl enable --now fox-ask-jeeves-tick.timer
+    systemctl start fox-ask-jeeves-tick.service
+    echo 'Piloto CERT-FR iniciado. El observatorio se actualizará solo.'
+  else
+    systemctl disable --now fox-ask-jeeves-tick.timer
+    echo 'Piloto detenido y referencias retiradas de la vista pública; histórico privado conservado.'
+  fi
+  ;;
+ *) exec runuser -u fox-crawler -- /opt/fox-ask-jeeves/0.2.0/.venv/bin/python -m fox_crawler.worker "$@" ;;
+esac

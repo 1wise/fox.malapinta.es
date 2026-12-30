@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sourceRegistry schemaVersion="0.1" reviewedOn="2026-12-28" productionEnabled="false">
+  <!-- Ampliación preliminar. Ninguna entrada habilita red.
+       Acceso y derechos son decisiones separadas.
+       Lagunas explícitas: no se rellenan con suposiciones. -->
+
+  <source id="itu-cirt-directory" region="world" country="INT" lang="en" kind="directory" state="discovery">
+    <publisher>ITU</publisher>
+    <home>https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CIRTs/List-of-National-CIRTs.aspx</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+    <note>Referencia de descubrimiento. No licencia global.</note>
+  </source>
+
+  <source id="first-irt-directory" region="world" country="INT" lang="en" kind="directory" state="discovery">
+    <publisher>FIRST</publisher>
+    <home>https://www.first.org/members/teams/</home>
+    <channel type="documentation">https://www.first.org/global/irt-database</channel>
+    <access status="pending"/>
+    <rights status="unverified"/>
+  </source>
+
+  <source id="fr-cert-avis" region="europe" country="FR" lang="fr" kind="national-cert" state="pilot-candidate">
+    <publisher>ANSSI / CERT-FR</publisher>
+    <home>https://cert.cyber.gouv.fr/</home>
+    <channel type="rss">https://cert.cyber.gouv.fr/avis/feed/</channel>
+    <access status="documented-feed" evidence="https://cert.cyber.gouv.fr/flux-rss/"/>
+    <rights status="conditional" licence="LO-2.0" evidence="https://cert.cyber.gouv.fr/mentions-legales/"/>
+  </source>
+
+  <source id="eu-cert" region="europe" country="EU" lang="en" kind="regional-cert" state="discovery">
+    <publisher>CERT-EU</publisher>
+    <home>https://cert.europa.eu/publications/security-advisories/</home>
+    <access status="pending"/>
+    <rights status="conditional" licence="CC-BY-4.0" evidence="https://cert.europa.eu/legal-notice"/>
+  </source>
+
+  <source id="us-cisa" region="americas" country="US" lang="en" kind="national-cert" state="discovery">
+    <publisher>CISA</publisher>
+    <home>https://www.cisa.gov/news-events/cybersecurity-advisories</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+    <note>Descubrimiento. Condiciones por verificar.</note>
+  </source>
+
+  <source id="br-cert" region="americas" country="BR" lang="pt" kind="national-cert" state="discovery">
+    <publisher>CERT.br</publisher>
+    <home>https://cert.br/</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+  </source>
+
+  <source id="jp-jpcert" region="asia-pacific" country="JP" lang="ja" kind="national-cert" state="discovery">
+    <publisher>JPCERT/CC</publisher>
+    <home>https://www.jpcert.or.jp/english/</home>
+    <channel type="documentation">https://www.jpcert.or.jp/m/rss/</channel>
+    <access status="documented-feed" evidence="https://www.jpcert.or.jp/m/rss/"/>
+    <rights status="unverified"/>
+  </source>
+
+  <source id="za-cshub" region="africa" country="ZA" lang="en" kind="national-cert" state="discovery">
+    <publisher>Cybersecurity Hub</publisher>
+    <home>https://www.cybersecurityhub.gov.za/</home>
+    <access status="pending"/>
+    <rights status="unverified"/>
+    <note>Cobertura preliminar. Más fuentes africanas pendientes de verificación.</note>
+  </source>
+
+  <source id="redhat-security-data" region="world" country="INT" lang="en" kind="vendor" state="pilot-candidate">
+    <publisher>Red Hat, Inc.</publisher>
+    <home>https://access.redhat.com/security/data</home>
+    <channel type="documentation">https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/overview</channel>
+    <access status="documented-api" evidence="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/overview"/>
+    <rights status="conditional" licence="CC-BY-4.0" evidence="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/legal-notice"/>
+    <note>API específica. No equivale a todo el portal ni a Fedora.</note>
+  </source>
+
+  <gap region="africa" note="Cobertura muy limitada. Se requieren fuentes institucionales verificables en idiomas locales."/>
+  <gap region="asia-central" note="Sin fuentes primarias confirmadas en esta ampliación."/>
+  <gap region="arab" note="Pendiente de identificación de canales oficiales de acceso abierto."/>
+</sourceRegistry>

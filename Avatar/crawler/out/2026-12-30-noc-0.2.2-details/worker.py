@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Bounded public-feed sampler. No link traversal, no arbitrary target or network writes."""
+from __future__ import annotations
+import tempfile
+import argparse, datetime as dt, email.utils, hashlib, http.client, ipaddress, json, os, re, socket, sqlite3, ssl, sys, time, urllib.parse, xml.etree.ElementTree as ET
+from pathlib import Path
+from contextlib import contextmanager, closing
+from dataclasses import dataclass
+
+ROOT=Path(__file__).resolve().parent.parent
+REGISTRY=ROOT/'data/fuentes.xml'
+DEFAULT_CONFIG=Path(os.environ.get('FOX_CONFIG','/etc/fox-ask-jeeves/config.json'))
+DEFAULT_STATE=Path(os.environ.get('FOX_STATE','/var/lib/fox-ask-jeeves'))
+DAY=86400
+MAX_BYTES=2*1024*1024
+MAX_ITEMS=100
+TIMEOUT=20
+# Explicit documented RSS channels only; not a general-purpose crawler.
+# Metadata-only queue and filtered bibliographic publication; no bodies or link-follow.
+@dataclass(frozen=True)
+class Pilot:
+    channel:str
+    publisher:str
+    access_evidence:str
+    rights_evidence:str
+    licence:str
+    lang:str
+PILOTS={
+ 'fr-cert-avis':Pilot('https://cert.cyber.gouv.fr/avis/feed/','ANSSI / CERT-FR','https://cert.cyber.gouv.fr/flux-rss/','https://cert.cyber.gouv.fr/mentions-legales/','LO-2.0 (salvo excepciones)','fr'),
+ 'fr-cert-recommandations':Pilot('https://cert.cyber.gouv.fr/dur/feed/','ANSSI / CERT-FR','https://cert.cyber.gouv.fr/flux-rss/','https://cert.cyber.gouv.fr/mentions-legales/','LO-2.0 (salvo excepciones)','fr')
+}
+def utc(ts=None):return dt.datetime.fromtimestamp(time.time() if ts is None else ts,dt.timezone.utc).isoformat(timespec='seconds')
+def stable_json(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+def digest(b):return hashlib.sha256(b).hexdigest()
+def config(path):
+    d=json.loads(path.read_text(encoding='utf-8'))
+    if d.get('schemaVersion')!=1 or not isinstance(d.get('enabledSources'),list):raise ValueError('Configuración inválida')
+    ids=d['enabledSources']
+    if any(not isinstance(x,str) or x not in PILOTS for x in ids) or len(set(ids))!=len(ids):raise ValueError('Fuente no autorizada para este adaptador')
+    contact=d.get('contactUrl')
+    if not isinstance(contact,str):raise ValueError('Contacto HTTPS operativo requerido')
+    u=urllib.parse.urlsplit(contact)
+    if u.scheme!='https' or not u.hostname or u.username or u.password or any(ord(c)<32 or ord(c)>126 for c in contact) or len(contact)>256:raise ValueError('Contacto HTTPS inválido')
+    withheld=d.get('withheldUrls',[])
+    if not isinstance(withheld,list) or any(not isinstance(u,str) or valid_link(u)!=u for u in withheld):raise ValueError('Lista de retirada inválida')
+    return ids,contact
+def verify_registry():
+    raw=REGISTRY.read_bytes()
+    root=ET.fromstring(raw)
+    rows={x.get('id'):x for x in root.findall('source')}
+    if root.get('productionEnabled')!='false' or root.get('registryVersion')!='0.4' or len(rows)!=31:raise ValueError('Registro inesperado')
+    for k,p in PILOTS.items():
+        e=rows[k];a=e.find('access');r=e.find('rights')
+        if a is None or r is None or a.get('status')!='documented-feed' or a.get('evidence')!=p.access_evidence or r.get('licence')!='LO-2.0' or r.get('evidence')!=p.rights_evidence or p.channel not in [c.text for c in e.findall('channel')]:raise ValueError('Evidencia de permiso no coincide')
+    return rows,digest(raw)
+@contextmanager
+def database(state):
+    state.mkdir(parents=True,exist_ok=True)
+    with closing(sqlite3.connect(state/'state.sqlite',timeout=10)) as db:
+        os.chmod(state/'state.sqlite',0o600)
+        db.row_factory=sqlite3.Row
+        db.executescript('''
+        CREATE TABLE IF NOT EXISTS sources(id TEXT PRIMARY KEY,last_attempt INTEGER, status TEXT NOT NULL DEFAULT 'never',etag TEXT,last_modified TEXT, suspended INTEGER NOT NULL DEFAULT 0, detail TEXT);
+        CREATE TABLE IF NOT EXISTS attempts(id INTEGER PRIMARY KEY, source_id TEXT NOT NULL, at INTEGER NOT NULL, outcome TEXT NOT NULL, http INTEGER, discovered INTEGER NOT NULL DEFAULT 0);
+        CREATE TABLE IF NOT EXISTS proposals(id TEXT PRIMARY KEY, source_id TEXT NOT NULL, url TEXT NOT NULL, title TEXT NOT NULL, published TEXT, observed TEXT NOT NULL, reference TEXT NOT NULL, metadata_hash TEXT NOT NULL, review TEXT NOT NULL DEFAULT 'pending_review', UNIQUE(source_id,url,metadata_hash));
+        ''')
+        for sid in PILOTS:db.execute('INSERT OR IGNORE INTO sources(id) VALUES(?)',(sid,))
+        db.commit()
+        yield db
+def read_status(db,enabled,reg_hash):
+    rows={r['id']:r for r in db.execute('SELECT * FROM sources')}
+    data={'schemaVersion':1,'generatedAt':utc(),'registryVersion':'0.4','registrySha256':reg_hash,'totalSources':31,'enabledSources':len(enabled),'suspendedSources':sum(rows[s]['suspended'] for s in enabled),'activeEligibleSources':sum(not rows[s]['suspended'] for s in enabled),
+          'proposalsPending':db.execute("SELECT count(*) FROM proposals WHERE review='pending_review'").fetchone()[0], 'successfulFetches':db.execute("SELECT count(*) FROM attempts WHERE outcome IN ('ok','not-modified')").fetchone()[0],
+          'lastAttempt':None,'channels':[{'id':sid,'enabled':sid in enabled,'status':rows[sid]['status'],'suspended':bool(rows[sid]['suspended']),'lastAttempt':utc(rows[sid]['last_attempt']) if rows[sid]['last_attempt'] else None} for sid in PILOTS]}
+    last=db.execute('SELECT source_id,at,outcome,http,discovered FROM attempts ORDER BY id DESC LIMIT 1').fetchone()
+    if last:data['lastAttempt']={**dict(last),'at':utc(last['at'])}
+    return data
+def snapshot(db,enabled,reg_hash,state,withheld=()):
+    target=state/'public'; target.mkdir(mode=0o755,exist_ok=True)
+    target.chmod(0o755)
+    final=target/'status.json'
+    with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=target,prefix='.status-',delete=False) as out:
+        out.write(json.dumps(read_status(db,enabled,reg_hash),ensure_ascii=False,indent=2)+'\n'); tmp=Path(out.name)
+    try: os.chmod(tmp,0o644);os.replace(tmp,final)
+    finally: tmp.unlink(missing_ok=True)
+    from .observatory import write_snapshot
+    write_snapshot(db,enabled,state,withheld)
+def next_source(db,enabled,now):
+    # Fixed, documented load-spreading; no attempt to disguise the crawler.
+    # Every enabled channel has at least 24h between attempts. One request per slot.
+    if not enabled:return None
+    spacing=max(900,DAY//len(enabled))
+    last=db.execute('SELECT max(at) FROM attempts').fetchone()[0]
+    if last is not None and now-last<spacing:return None
+    eligible=[]
+    for sid in enabled:
+        row=db.execute('SELECT * FROM sources WHERE id=?',(sid,)).fetchone()
+        if row['suspended'] or (row['last_attempt'] is not None and now-row['last_attempt']<DAY):continue
+        eligible.append((row['last_attempt'] or 0,sid))
+    return min(eligible)[1] if eligible else None
+def valid_link(value):
+    if not isinstance(value,str) or len(value)>2048 or any(ord(c)<32 for c in value):return None
+    try:u=urllib.parse.urlsplit(value)
+    except ValueError:return None
+    if u.scheme!='https' or u.hostname not in ('cert.cyber.gouv.fr','www.cert.cyber.gouv.fr') or u.username or u.password or u.port not in (None,443):return None
+    if not u.path or u.query or u.fragment:return None
+    if not re.fullmatch(r'/(avis|dur)/[A-Za-z0-9-]+/?',u.path):return None
+    return urllib.parse.urlunsplit(('https',u.hostname,u.path,'',''))
+def parse_rss(raw,pilot):
+    if len(raw)>MAX_BYTES:raise ValueError('RSS demasiado grande')
+    text=raw.decode('utf-8-sig','strict')
+    if '<!DOCTYPE' in text.upper() or '<!ENTITY' in text.upper():raise ValueError('DTD/entidades no permitidas')
+    root=ET.fromstring(text)
+    if root.tag!='rss':raise ValueError('Formato RSS no reconocido')
+    channel=root.find('channel')
+    if channel is None:raise ValueError('RSS sin canal')
+    output={}
+    for item in channel.findall('item')[:MAX_ITEMS]:
+        url=valid_link((item.findtext('link') or '').strip())
+        if not url:continue
+        title=' '.join((item.findtext('title') or '').split())[:240]
+        if not title:continue
+        published=None
+        if item.findtext('pubDate'):
+            try:
+                when=email.utils.parsedate_to_datetime(item.findtext('pubDate'))
+                if when.tzinfo:published=when.astimezone(dt.timezone.utc).isoformat(timespec='seconds')
+            except (ValueError,TypeError,OverflowError):pass
+        v={'url':url,'title':title,'published':published,'lang':pilot.lang,'publisher':pilot.publisher,'feed':pilot.channel,'accessEvidence':pilot.access_evidence,'rightsEvidence':pilot.rights_evidence,'licence':pilot.licence,'scope':'metadata-only; document rights not verified; public reference subject to channel licence and withdrawal'}
+        output[url]=v
+    return [output[k] for k in sorted(output)]
+class PinnedHTTPS(http.client.HTTPSConnection):
+    def __init__(self,host,addr):
+        super().__init__(host,443,timeout=TIMEOUT,context=ssl.create_default_context())
+        self.addr=addr
+    def connect(self):
+        sock=socket.create_connection((self.addr,443),timeout=TIMEOUT)
+        try:self.sock=self._context.wrap_socket(sock,server_hostname=self.host)
+        except BaseException:sock.close();raise
+def fetch(pilot,contact,etag,last_modified):
+    u=urllib.parse.urlsplit(pilot.channel)
+    assert u.scheme=='https' and u.hostname=='cert.cyber.gouv.fr' and u.port is None and not u.query and not u.fragment
+    addresses=sorted({x[4][0] for x in socket.getaddrinfo(u.hostname,443,type=socket.SOCK_STREAM)})
+    if not addresses or any(not ipaddress.ip_address(x).is_global for x in addresses):raise ValueError('Resolución no pública')
+    conn=PinnedHTTPS(u.hostname,addresses[0])
+    headers={'User-Agent':f'FoxMalapinta-Documental/0.1 (+{contact})','Accept':'application/rss+xml, application/xml, text/xml','Accept-Encoding':'identity'}
+    for name,val in [('If-None-Match',etag),('If-Modified-Since',last_modified)]:
+        if isinstance(val,str) and 0<len(val)<=512 and not any(ord(c)<32 for c in val):headers[name]=val
+    try:
+        conn.request('GET',u.path,headers=headers)
+        r=conn.getresponse()
+        if r.status!=200:return r.status,{},b''
+        if r.getheader('Content-Encoding','identity').lower()!='identity':raise ValueError('Codificación no admitida')
+        ct=r.getheader('Content-Type','').split(';')[0].lower().strip()
+        if ct not in ('application/rss+xml','application/xml','text/xml'):raise ValueError('Tipo de respuesta no admitido')
+        length=r.getheader('Content-Length')
+        if length is not None and int(length)>MAX_BYTES:raise ValueError('Respuesta demasiado grande')
+        # Enforce absolute body deadline as well as socket timeout.
+        chunks=[];size=0;deadline=time.monotonic()+TIMEOUT
+        while size<=MAX_BYTES:
+            if time.monotonic()>=deadline:raise TimeoutError('Tiempo máximo agotado')
+            piece=r.read1(min(65536,MAX_BYTES+1-size))
+            if not piece:break
+            chunks.append(piece);size+=len(piece)
+        if size>MAX_BYTES:raise ValueError('Respuesta demasiado grande')
+        safe=lambda v:v if v and len(v)<=512 and not any(ord(c)<32 for c in v) else None
+        return r.status,{'etag':safe(r.getheader('ETag')),'last_modified':safe(r.getheader('Last-Modified'))},b''.join(chunks)
+    finally:conn.close()
+def tick(db,enabled,contact,state,reg_hash,now=None,fetcher=fetch,withheld=()):
+    now=int(time.time() if now is None else now)
+    # Transactional reservation avoids duplicate ticks, even if later connection fails.
+    db.execute('BEGIN IMMEDIATE')
+    sid=next_source(db,enabled,now)
+    if not sid:
+        db.commit();snapshot(db,enabled,reg_hash,state,withheld);return 'idle'
+    row=db.execute('SELECT * FROM sources WHERE id=?',(sid,)).fetchone()
+    cur=db.execute("INSERT INTO attempts(source_id,at,outcome) VALUES(?,?,'reserved')",(sid,now))
+    aid=cur.lastrowid
+    db.execute("UPDATE sources SET last_attempt=?,status='reserved',detail=NULL WHERE id=?",(now,sid))
+    db.commit()
+    status=None;outcome='error';n=0;suspend=False
+    try:
+        p=PILOTS[sid]
+        status,headers,body=fetcher(p,contact,row['etag'],row['last_modified'])
+        if status in (403,429):outcome='suspended';suspend=True
+        elif status==304:outcome='not-modified'
+        elif status==200:
+            for v in parse_rss(body,p):
+                h=digest(stable_json(v).encode('utf-8'));uid=digest((sid+'\0'+v['url']+'\0'+h).encode('utf-8'))
+                c=db.execute('INSERT OR IGNORE INTO proposals(id,source_id,url,title,published,observed,reference,metadata_hash) VALUES(?,?,?,?,?,?,?,?)',(uid,sid,v['url'],v['title'],v['published'],utc(now),stable_json(v),h));n+=c.rowcount
+            db.execute('UPDATE sources SET etag=?,last_modified=? WHERE id=?',(headers.get('etag'),headers.get('last_modified'),sid))
+            outcome='ok'
+        else:outcome='http-error'
+    except (OSError,ValueError,ET.ParseError,http.client.HTTPException):db.rollback();n=0;outcome='error'
+    db.execute('UPDATE sources SET status=?,suspended=?,detail=? WHERE id=?',(outcome,int(suspend),str(status) if status is not None else None,sid))
+    db.execute('UPDATE attempts SET outcome=?,http=?,discovered=? WHERE id=?',(outcome,status,n,aid))
+    db.commit();snapshot(db,enabled,reg_hash,state,withheld);return outcome
+def main(argv=None):
+    ap=argparse.ArgumentParser();ap.add_argument('--config',type=Path,default=DEFAULT_CONFIG);ap.add_argument('--state',type=Path,default=DEFAULT_STATE)
+    sub=ap.add_subparsers(dest='cmd',required=True)
+    for c in ('init','tick','status','proposals'):sub.add_parser(c)
+    rp=sub.add_parser('resume');rp.add_argument('id',choices=PILOTS)
+    args=ap.parse_args(argv);enabled,contact=config(args.config);_,reg_hash=verify_registry()
+    with database(args.state) as db:
+        if args.cmd=='tick':
+            withheld=json.loads(args.config.read_text()).get('withheldUrls',[])
+            result=tick(db,enabled,contact,args.state,reg_hash,withheld=withheld)
+            print(result)
+            if result=='idle':
+                from .details import tick as detail_tick
+                print(detail_tick(db,enabled,contact,args.state,reg_hash,withheld))
+        elif args.cmd=='proposals':
+            for x in db.execute('SELECT id,source_id,reference,review FROM proposals ORDER BY observed DESC LIMIT 100'):
+                print(stable_json({'id':x['id'],'sourceId':x['source_id'],'reference':json.loads(x['reference']),'review':x['review']}))
+        else:
+            if args.cmd=='resume':
+                db.execute("UPDATE sources SET suspended=0,status='pending' WHERE id=?",(args.id,));db.commit()
+            snapshot(db,enabled,reg_hash,args.state,json.loads(args.config.read_text()).get('withheldUrls',[]))
+            print(json.dumps(read_status(db,enabled,reg_hash),ensure_ascii=False,indent=2))
+if __name__=='__main__':main()

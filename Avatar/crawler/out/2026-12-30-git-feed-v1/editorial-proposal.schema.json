@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenMinds editorial proposal from an immutable crawler record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "project",
+    "dataset",
+    "inputCommit",
+    "recordId",
+    "rowSha256",
+    "language",
+    "discipline",
+    "title",
+    "orientation",
+    "question",
+    "sourceRefs",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "openminds.editorial-proposal.v1"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recordId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rowSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "language": {
+      "enum": [
+        "es",
+        "ca",
+        "fr",
+        "en"
+      ]
+    },
+    "discipline": {
+      "enum": [
+        "data",
+        "systems",
+        "monitor",
+        "penetration"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 240,
+      "minLength": 1
+    },
+    "orientation": {
+      "type": "string",
+      "maxLength": 1200,
+      "minLength": 1
+    },
+    "question": {
+      "type": "string",
+      "maxLength": 220,
+      "minLength": 1
+    },
+    "sourceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "status": {
+      "const": "pending_human_review"
+    },
+    "inputCommit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$",
+      "description": "Immutable input Git commit (not branch name)."
+    }
+  }
+}

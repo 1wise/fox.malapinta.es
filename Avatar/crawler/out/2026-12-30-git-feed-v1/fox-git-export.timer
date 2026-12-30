@@ -1,0 +1,8 @@
+[Unit]
+Description=FOX instantánea diaria para edición global
+[Timer]
+OnCalendar=*-*-* 03:00:00 UTC
+Persistent=true
+Unit=fox-git-export.service
+[Install]
+WantedBy=timers.target

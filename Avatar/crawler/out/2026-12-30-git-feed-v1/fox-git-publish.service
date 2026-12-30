@@ -1,0 +1,6 @@
+[Unit]
+Description=FOX publicación de metadatos en rama Git de datos
+[Service]
+Type=oneshot
+Environment=GIT_TERMINAL_PROMPT=0
+ExecStart=/opt/fox-ask-jeeves/0.2.0/bin/fox-publish-feed %h/fox-observatorio-data --publish

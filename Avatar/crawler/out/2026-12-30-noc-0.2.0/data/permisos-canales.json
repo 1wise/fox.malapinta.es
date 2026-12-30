@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "reviewedOn": "2026-12-30",
+  "productionEnabled": false,
+  "classification": "documentary_eligibility_not_runtime_authorization",
+  "channels": [
+    {
+      "sourceId": "fr-cert-avis",
+      "label": "CERT-FR · Avisos de seguridad",
+      "format": "RSS",
+      "licence": "Licence Ouverte 2.0",
+      "accessEvidence": "https://cert.cyber.gouv.fr/flux-rss/",
+      "rightsEvidence": "https://cert.cyber.gouv.fr/mentions-legales/",
+      "scope": "Avisos publicados en el sitio y cubiertos por la licencia; respetar excepciones, atribución, fecha y modificaciones. No incluye logotipos.",
+      "adapter": "Piloto RSS existente; deshabilitado"
+    },
+    {
+      "sourceId": "fr-cert-recommandations",
+      "label": "CERT-FR · Recomendaciones de endurecimiento",
+      "format": "RSS",
+      "licence": "Licence Ouverte 2.0",
+      "accessEvidence": "https://cert.cyber.gouv.fr/flux-rss/",
+      "rightsEvidence": "https://cert.cyber.gouv.fr/mentions-legales/",
+      "scope": "Recomendaciones publicadas cubiertas por la licencia; respetar excepciones, atribución, fecha y modificaciones. No incluye logotipos.",
+      "adapter": "Piloto RSS existente; deshabilitado"
+    },
+    {
+      "sourceId": "eu-cert",
+      "label": "CERT-EU · Avisos y orientación",
+      "format": "RSS",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "rightsEvidence": "https://www.cert.europa.eu/legal-notice",
+      "scope": "Publicaciones propias cubiertas por la licencia, excluyendo material de terceros, marcas y excepciones; atribuir y señalar cambios. Confirmar URL específica de cada feed antes de operar.",
+      "adapter": "Pendiente de integrar"
+    },
+    {
+      "sourceId": "redhat-security-data",
+      "label": "Red Hat · Security Data API",
+      "format": "API JSON/XML",
+      "licence": "CC BY 4.0",
+      "accessEvidence": "https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/epub/red_hat_security_data_api/overview",
+      "rightsEvidence": "https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/epub/red_hat_security_data_api/csaf",
+      "scope": "Datos de la Security Data API exclusivamente; atribución Red Hat, Inc., enlace original y cambios declarados. No se extrapola al portal, Fedora ni documentación de terceros.",
+      "adapter": "Pendiente de integrar"
+    },
+    {
+      "sourceId": "us-cisa",
+      "label": "CISA · Catálogo KEV",
+      "format": "Conjunto de datos JSON",
+      "licence": "CC0 1.0",
+      "accessEvidence": "https://github.com/cisagov/kev-data",
+      "rightsEvidence": "https://github.com/cisagov/kev-data/blob/develop/LICENSE",
+      "scope": "Solo el conjunto de datos KEV; conservar la procedencia por trazabilidad. No cubre automáticamente otros artículos, enlaces ni marcas de CISA.",
+      "adapter": "Pendiente de integrar"
+    }
+  ]
+}

@@ -1,0 +1,1024 @@
+{
+  "formato": "fox-guild.top144-taxonomia-alertas.v1",
+  "autor": "Avatar · Fox Malapinta Guild",
+  "fecha": "2026-12-26",
+  "estadoEditorial": "vocabulario_aprobado",
+  "alcance": "Índice conceptual de categorías de alerta y prioridades editoriales propuestas. No describe incidentes confirmados.",
+  "total": 144,
+  "distribucion": {
+    "datos": 36,
+    "sistemas": 36,
+    "monitorizacion": 36,
+    "analisis_riesgos": 36
+  },
+  "avisos": [
+    {
+      "codigo": "CRIT-001",
+      "disciplina": "datos",
+      "titulo": "Integridad de copia no verificada (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-002",
+      "disciplina": "datos",
+      "titulo": "Dato crítico sin respaldo reciente (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-003",
+      "disciplina": "datos",
+      "titulo": "Esquema de datos desactualizado (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-004",
+      "disciplina": "datos",
+      "titulo": "Registro de cambios incompleto (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-005",
+      "disciplina": "datos",
+      "titulo": "Fuente de datos sin contraste (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-006",
+      "disciplina": "datos",
+      "titulo": "Volumen de datos sin umbral de alerta (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-007",
+      "disciplina": "datos",
+      "titulo": "Integridad de copia no verificada (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-008",
+      "disciplina": "datos",
+      "titulo": "Dato crítico sin respaldo reciente (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-009",
+      "disciplina": "datos",
+      "titulo": "Esquema de datos desactualizado (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-010",
+      "disciplina": "datos",
+      "titulo": "Registro de cambios incompleto (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-011",
+      "disciplina": "datos",
+      "titulo": "Fuente de datos sin contraste (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-012",
+      "disciplina": "datos",
+      "titulo": "Volumen de datos sin umbral de alerta (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-013",
+      "disciplina": "datos",
+      "titulo": "Integridad de copia no verificada (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-014",
+      "disciplina": "datos",
+      "titulo": "Dato crítico sin respaldo reciente (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-015",
+      "disciplina": "datos",
+      "titulo": "Esquema de datos desactualizado (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-016",
+      "disciplina": "datos",
+      "titulo": "Registro de cambios incompleto (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-017",
+      "disciplina": "datos",
+      "titulo": "Fuente de datos sin contraste (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-018",
+      "disciplina": "datos",
+      "titulo": "Volumen de datos sin umbral de alerta (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-019",
+      "disciplina": "datos",
+      "titulo": "Integridad de copia no verificada (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-020",
+      "disciplina": "datos",
+      "titulo": "Dato crítico sin respaldo reciente (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-021",
+      "disciplina": "datos",
+      "titulo": "Esquema de datos desactualizado (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-022",
+      "disciplina": "datos",
+      "titulo": "Registro de cambios incompleto (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-023",
+      "disciplina": "datos",
+      "titulo": "Fuente de datos sin contraste (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-024",
+      "disciplina": "datos",
+      "titulo": "Volumen de datos sin umbral de alerta (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-025",
+      "disciplina": "datos",
+      "titulo": "Integridad de copia no verificada (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-026",
+      "disciplina": "datos",
+      "titulo": "Dato crítico sin respaldo reciente (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-027",
+      "disciplina": "datos",
+      "titulo": "Esquema de datos desactualizado (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-028",
+      "disciplina": "datos",
+      "titulo": "Registro de cambios incompleto (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-029",
+      "disciplina": "datos",
+      "titulo": "Fuente de datos sin contraste (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-030",
+      "disciplina": "datos",
+      "titulo": "Volumen de datos sin umbral de alerta (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-031",
+      "disciplina": "datos",
+      "titulo": "Integridad de copia no verificada (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-032",
+      "disciplina": "datos",
+      "titulo": "Dato crítico sin respaldo reciente (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-033",
+      "disciplina": "datos",
+      "titulo": "Esquema de datos desactualizado (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-034",
+      "disciplina": "datos",
+      "titulo": "Registro de cambios incompleto (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-035",
+      "disciplina": "datos",
+      "titulo": "Fuente de datos sin contraste (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-036",
+      "disciplina": "datos",
+      "titulo": "Volumen de datos sin umbral de alerta (datos)",
+      "categoria": "datos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-037",
+      "disciplina": "sistemas",
+      "titulo": "Servicio crítico sin redundancia (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-038",
+      "disciplina": "sistemas",
+      "titulo": "Configuración de arranque no documentada (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-039",
+      "disciplina": "sistemas",
+      "titulo": "Dependencia de un único nodo (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-040",
+      "disciplina": "sistemas",
+      "titulo": "Actualización de sistema pendiente (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-041",
+      "disciplina": "sistemas",
+      "titulo": "Permisos de sistema demasiado amplios (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-042",
+      "disciplina": "sistemas",
+      "titulo": "Recurso del sistema cerca del límite (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-043",
+      "disciplina": "sistemas",
+      "titulo": "Servicio crítico sin redundancia (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-044",
+      "disciplina": "sistemas",
+      "titulo": "Configuración de arranque no documentada (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-045",
+      "disciplina": "sistemas",
+      "titulo": "Dependencia de un único nodo (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-046",
+      "disciplina": "sistemas",
+      "titulo": "Actualización de sistema pendiente (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-047",
+      "disciplina": "sistemas",
+      "titulo": "Permisos de sistema demasiado amplios (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-048",
+      "disciplina": "sistemas",
+      "titulo": "Recurso del sistema cerca del límite (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-049",
+      "disciplina": "sistemas",
+      "titulo": "Servicio crítico sin redundancia (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-050",
+      "disciplina": "sistemas",
+      "titulo": "Configuración de arranque no documentada (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-051",
+      "disciplina": "sistemas",
+      "titulo": "Dependencia de un único nodo (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-052",
+      "disciplina": "sistemas",
+      "titulo": "Actualización de sistema pendiente (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-053",
+      "disciplina": "sistemas",
+      "titulo": "Permisos de sistema demasiado amplios (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-054",
+      "disciplina": "sistemas",
+      "titulo": "Recurso del sistema cerca del límite (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-055",
+      "disciplina": "sistemas",
+      "titulo": "Servicio crítico sin redundancia (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-056",
+      "disciplina": "sistemas",
+      "titulo": "Configuración de arranque no documentada (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-057",
+      "disciplina": "sistemas",
+      "titulo": "Dependencia de un único nodo (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-058",
+      "disciplina": "sistemas",
+      "titulo": "Actualización de sistema pendiente (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-059",
+      "disciplina": "sistemas",
+      "titulo": "Permisos de sistema demasiado amplios (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-060",
+      "disciplina": "sistemas",
+      "titulo": "Recurso del sistema cerca del límite (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-061",
+      "disciplina": "sistemas",
+      "titulo": "Servicio crítico sin redundancia (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-062",
+      "disciplina": "sistemas",
+      "titulo": "Configuración de arranque no documentada (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-063",
+      "disciplina": "sistemas",
+      "titulo": "Dependencia de un único nodo (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-064",
+      "disciplina": "sistemas",
+      "titulo": "Actualización de sistema pendiente (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-065",
+      "disciplina": "sistemas",
+      "titulo": "Permisos de sistema demasiado amplios (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-066",
+      "disciplina": "sistemas",
+      "titulo": "Recurso del sistema cerca del límite (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-067",
+      "disciplina": "sistemas",
+      "titulo": "Servicio crítico sin redundancia (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-068",
+      "disciplina": "sistemas",
+      "titulo": "Configuración de arranque no documentada (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-069",
+      "disciplina": "sistemas",
+      "titulo": "Dependencia de un único nodo (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-070",
+      "disciplina": "sistemas",
+      "titulo": "Actualización de sistema pendiente (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-071",
+      "disciplina": "sistemas",
+      "titulo": "Permisos de sistema demasiado amplios (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-072",
+      "disciplina": "sistemas",
+      "titulo": "Recurso del sistema cerca del límite (sistemas)",
+      "categoria": "sistemas",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-073",
+      "disciplina": "monitorizacion",
+      "titulo": "Métrica crítica sin umbral (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-074",
+      "disciplina": "monitorizacion",
+      "titulo": "Alerta desactivada o silenciada (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-075",
+      "disciplina": "monitorizacion",
+      "titulo": "Retención de logs insuficiente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-076",
+      "disciplina": "monitorizacion",
+      "titulo": "Falta de comprobación de disponibilidad (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-077",
+      "disciplina": "monitorizacion",
+      "titulo": "Dashboard sin actualización reciente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-078",
+      "disciplina": "monitorizacion",
+      "titulo": "Evento anómalo no investigado (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-079",
+      "disciplina": "monitorizacion",
+      "titulo": "Métrica crítica sin umbral (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-080",
+      "disciplina": "monitorizacion",
+      "titulo": "Alerta desactivada o silenciada (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-081",
+      "disciplina": "monitorizacion",
+      "titulo": "Retención de logs insuficiente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-082",
+      "disciplina": "monitorizacion",
+      "titulo": "Falta de comprobación de disponibilidad (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-083",
+      "disciplina": "monitorizacion",
+      "titulo": "Dashboard sin actualización reciente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-084",
+      "disciplina": "monitorizacion",
+      "titulo": "Evento anómalo no investigado (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-085",
+      "disciplina": "monitorizacion",
+      "titulo": "Métrica crítica sin umbral (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-086",
+      "disciplina": "monitorizacion",
+      "titulo": "Alerta desactivada o silenciada (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-087",
+      "disciplina": "monitorizacion",
+      "titulo": "Retención de logs insuficiente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-088",
+      "disciplina": "monitorizacion",
+      "titulo": "Falta de comprobación de disponibilidad (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-089",
+      "disciplina": "monitorizacion",
+      "titulo": "Dashboard sin actualización reciente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-090",
+      "disciplina": "monitorizacion",
+      "titulo": "Evento anómalo no investigado (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-091",
+      "disciplina": "monitorizacion",
+      "titulo": "Métrica crítica sin umbral (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-092",
+      "disciplina": "monitorizacion",
+      "titulo": "Alerta desactivada o silenciada (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-093",
+      "disciplina": "monitorizacion",
+      "titulo": "Retención de logs insuficiente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-094",
+      "disciplina": "monitorizacion",
+      "titulo": "Falta de comprobación de disponibilidad (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-095",
+      "disciplina": "monitorizacion",
+      "titulo": "Dashboard sin actualización reciente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-096",
+      "disciplina": "monitorizacion",
+      "titulo": "Evento anómalo no investigado (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-097",
+      "disciplina": "monitorizacion",
+      "titulo": "Métrica crítica sin umbral (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-098",
+      "disciplina": "monitorizacion",
+      "titulo": "Alerta desactivada o silenciada (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-099",
+      "disciplina": "monitorizacion",
+      "titulo": "Retención de logs insuficiente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-100",
+      "disciplina": "monitorizacion",
+      "titulo": "Falta de comprobación de disponibilidad (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-101",
+      "disciplina": "monitorizacion",
+      "titulo": "Dashboard sin actualización reciente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-102",
+      "disciplina": "monitorizacion",
+      "titulo": "Evento anómalo no investigado (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-103",
+      "disciplina": "monitorizacion",
+      "titulo": "Métrica crítica sin umbral (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-104",
+      "disciplina": "monitorizacion",
+      "titulo": "Alerta desactivada o silenciada (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-105",
+      "disciplina": "monitorizacion",
+      "titulo": "Retención de logs insuficiente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-106",
+      "disciplina": "monitorizacion",
+      "titulo": "Falta de comprobación de disponibilidad (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-107",
+      "disciplina": "monitorizacion",
+      "titulo": "Dashboard sin actualización reciente (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-108",
+      "disciplina": "monitorizacion",
+      "titulo": "Evento anómalo no investigado (monitorizacion)",
+      "categoria": "monitorizacion",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-109",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Riesgo identificado sin medida (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-110",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Evaluación de impacto desactualizada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-111",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Dependencia de alto riesgo no mitigada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-112",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Plan de continuidad sin prueba (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-113",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Amenaza conocida sin control (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-114",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Priorización de riesgos inconsistente (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-115",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Riesgo identificado sin medida (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-116",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Evaluación de impacto desactualizada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-117",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Dependencia de alto riesgo no mitigada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-118",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Plan de continuidad sin prueba (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-119",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Amenaza conocida sin control (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-120",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Priorización de riesgos inconsistente (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-121",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Riesgo identificado sin medida (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-122",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Evaluación de impacto desactualizada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-123",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Dependencia de alto riesgo no mitigada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-124",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Plan de continuidad sin prueba (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-125",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Amenaza conocida sin control (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-126",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Priorización de riesgos inconsistente (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-127",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Riesgo identificado sin medida (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-128",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Evaluación de impacto desactualizada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-129",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Dependencia de alto riesgo no mitigada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-130",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Plan de continuidad sin prueba (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-131",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Amenaza conocida sin control (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-132",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Priorización de riesgos inconsistente (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-133",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Riesgo identificado sin medida (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-134",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Evaluación de impacto desactualizada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-135",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Dependencia de alto riesgo no mitigada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-136",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Plan de continuidad sin prueba (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-137",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Amenaza conocida sin control (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-138",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Priorización de riesgos inconsistente (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-139",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Riesgo identificado sin medida (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-140",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Evaluación de impacto desactualizada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-141",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Dependencia de alto riesgo no mitigada (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    },
+    {
+      "codigo": "CRIT-142",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Plan de continuidad sin prueba (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "alta"
+    },
+    {
+      "codigo": "CRIT-143",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Amenaza conocida sin control (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "media"
+    },
+    {
+      "codigo": "CRIT-144",
+      "disciplina": "analisis_riesgos",
+      "titulo": "Priorización de riesgos inconsistente (analisis_riesgos)",
+      "categoria": "analisis_riesgos",
+      "prioridadEditorial": "baja"
+    }
+  ]
+}

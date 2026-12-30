@@ -1,0 +1,1825 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-30",
+  "collectionMode": "referencias-editoriales",
+  "sourceCommits": [
+    "e5a3a5a1ff73d30fb46d5661c881f92dae3fd7db",
+    "81df00ca87cc54decaca58a013abca5211271adc"
+  ],
+  "publishers": [
+    {
+      "id": "ae-cert",
+      "name": "aeCERT",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://tdra.gov.ae/ar/aecert/resource-center/security-alerts",
+      "sources": [
+        "ae-cert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "cl-csirt-nacional",
+      "name": "Agencia Nacional de Ciberseguridad (ANCI)",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://anci.gob.cl/",
+      "sources": [
+        "cl-csirt-nacional"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "ad-anc",
+      "name": "ANC-AD / CSIRT-AD",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.anc.ad/",
+      "sources": [
+        "ad-anc"
+      ],
+      "channels": [
+        {
+          "id": "ad-anc-sub-0",
+          "title": "Butlletí d’alertes; formulario público",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.anc.ad/subscripcio-a-butlleti/",
+          "signup": "https://www.anc.ad/subscripcio-a-butlleti/",
+          "evidence": "https://www.anc.ad/subscripcio-a-butlleti/",
+          "note": "Butlletí d’alertes; formulario público",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "ad-anc-sub-1",
+          "title": "Alertas para empresas; condiciones del formulario",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.anc.ad/serveis/subscripcio-alertes-per-empreses/",
+          "signup": "https://www.anc.ad/serveis/subscripcio-alertes-per-empreses/",
+          "evidence": "https://www.anc.ad/serveis/subscripcio-alertes-per-empreses/",
+          "note": "Alertas para empresas; condiciones del formulario",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "cert-fr",
+      "name": "ANSSI / CERT-FR",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://cert.cyber.gouv.fr/",
+      "sources": [
+        "fr-cert-avis",
+        "fr-cert-recommandations"
+      ],
+      "channels": [
+        {
+          "id": "fr-cert-avis-sub-0",
+          "title": "Avisos de seguridad",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://cert.cyber.gouv.fr/avis/feed/",
+          "signup": "https://cert.cyber.gouv.fr/avis/feed/",
+          "evidence": "https://www.cert.cyber.gouv.fr/flux-rss/",
+          "note": "Avisos de seguridad",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "fr-cert-recommandations-sub-0",
+          "title": "Recomendaciones y actualizaciones",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://cert.cyber.gouv.fr/dur/feed/",
+          "signup": "https://cert.cyber.gouv.fr/dur/feed/",
+          "evidence": "https://www.cert.cyber.gouv.fr/flux-rss/",
+          "note": "Recomendaciones y actualizaciones",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "au-acsc",
+      "name": "Australian Cyber Security Centre",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.cyber.gov.au/sign-up-for-alerts",
+      "sources": [
+        "au-acsc"
+      ],
+      "channels": [
+        {
+          "id": "au-acsc-sub-0",
+          "title": "Alertas de ciberseguridad por correo",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.cyber.gov.au/sign-up-for-alerts",
+          "signup": "https://www.cyber.gov.au/sign-up-for-alerts",
+          "evidence": "https://www.cyber.gov.au/sign-up-for-alerts",
+          "note": "Alertas de ciberseguridad por correo",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "ca-cyber-centre",
+      "name": "Canadian Centre for Cyber Security",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.cyber.gc.ca/en/alerts-advisories/",
+      "sources": [
+        "ca-cyber-centre"
+      ],
+      "channels": [
+        {
+          "id": "ca-cyber-centre-sub-0",
+          "title": "RSS de alerts and advisories, enlace documentado en página de contacto",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.cyber.gc.ca/en/contact-cyber-centre",
+          "signup": "https://www.cyber.gc.ca/en/contact-cyber-centre",
+          "evidence": "https://www.cyber.gc.ca/en/contact-cyber-centre",
+          "note": "RSS de alerts and advisories, enlace documentado en página de contacto",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "ccn-cert",
+      "name": "CCN-CERT",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.ccn-cert.cni.es/",
+      "sources": [
+        "es-ccn-cert"
+      ],
+      "channels": [],
+      "documents": [
+        {
+          "id": "ccn-bp37",
+          "title": "CCN-TEC 009 BP/37 · Recomendaciones para una transición postcuántica segura",
+          "date": "2026-07",
+          "kind": "guía",
+          "url": "https://www.ccn-cert.cni.es/es/informes/informes-de-buenas-practicas-bp/7476-ccn-cert-bp-37-transicionpqc/file.html",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "criptoagilidad"
+          ],
+          "rights": "Consulta por enlace; reproducción/adaptación requiere autorización escrita. No archivado íntegro.",
+          "rightsEvidence": "https://www.ccn-cert.cni.es/es/aviso-legal.html",
+          "note": "Lectura orientativa para inventario, evaluación y planificación de la migración.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "ccn-guia862",
+          "title": "CCN-STIC-862 · Criterios de aplicabilidad de las medidas del ENS ante la amenaza cuántica",
+          "date": "2026-11",
+          "kind": "guía",
+          "url": "https://www.ccn-cert.cni.es/es/pdf/guias/series-ccn-stic/800-guia-esquema-nacional-de-seguridad/7532-ccn-stic-862-criterios-de-aplicabilidad-de-las-medidas-del-ens-ante-la-amenaza-cuantica/file.html",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "HNDL",
+            "confidencialidad"
+          ],
+          "rights": "Consulta por enlace; reproducción/adaptación requiere autorización escrita. No archivado íntegro.",
+          "rightsEvidence": "https://www.ccn-cert.cni.es/es/aviso-legal.html",
+          "note": "Orientación sobre el horizonte de protección y gestión del riesgo durante el ciclo de vida.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "ccn-hoja-ruta",
+          "title": "Hoja de ruta de la transición a la criptografía postcuántica en España",
+          "date": "2026-11-19",
+          "kind": "novedad institucional",
+          "url": "https://www.ccn-cert.cni.es/en/updated-security/ccn-news/13212-el-centro-criptologico-nacional-publica-la-hoja-de-ruta-de-la-transicion-a-la-criptografia-postcuantica-en-espana.html",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "criptoagilidad"
+          ],
+          "rights": "Consulta por enlace; reproducción/adaptación requiere autorización escrita. No archivado íntegro.",
+          "rightsEvidence": "https://www.ccn-cert.cni.es/es/aviso-legal.html",
+          "note": "Referencia de planificación nacional y organizativa.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "ccn-dic04",
+          "title": "Transición postcuántica: comunicado sobre los avances recientes en IA",
+          "date": "2026-12-04",
+          "kind": "novedad institucional",
+          "url": "https://www.ccn-cert.cni.es/es/seguridad-al-dia/actualidad-ccn/13220-el-ccn-pide-mantener-el-ritmo-de-la-transicion-postcuantica-los-avances-recientes-en-ia-no-cambian-el-riesgo-actual-pero-refuerzan-la-necesidad-de-planifica.html",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "ia-responsable"
+          ],
+          "rights": "Consulta por enlace; reproducción/adaptación requiere autorización escrita. No archivado íntegro.",
+          "rightsEvidence": "https://www.ccn-cert.cni.es/es/aviso-legal.html",
+          "note": "Diferenciar investigación reciente, riesgo actual y horizonte de transición.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "ccn-dic14",
+          "title": "Actualización CCN-STIC 221 y 807 y sello Quantum Resistant",
+          "date": "2026-12-14",
+          "kind": "novedad institucional",
+          "url": "https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13225-el-ccn-actualiza-sus-guias-de-criptografia-y-lanza-el-sello-quantum-resistant-para-facilitar-la-transicion-a-la-criptografia-postcuantica.html",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "mantenimiento"
+          ],
+          "rights": "Consulta por enlace; reproducción/adaptación requiere autorización escrita. No archivado íntegro.",
+          "rightsEvidence": "https://www.ccn-cert.cni.es/es/aviso-legal.html",
+          "note": "Consultar mecanismos criptográficos y requisitos de transición actualizados.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "ccn-jornadas-hndl",
+          "title": "XX Jornadas STIC · Automatización y criptografía postcuántica en un SOC institucional",
+          "date": "2026-11",
+          "kind": "ponencia (programa)",
+          "url": "https://jornadas.ccn-cert.cni.es/es/programa-xxjornadas/xx-jornadas/ponencia/del-soar-al-soc-ag-ntico-automatizaci-n-ia-y-criptograf-a-postcu-ntica-en-un-soc-institucional",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "HNDL",
+            "confidencialidad",
+            "monitorizacion"
+          ],
+          "rights": "Consulta por enlace; reproducción/adaptación requiere autorización escrita. No archivado íntegro.",
+          "rightsEvidence": "https://www.ccn-cert.cni.es/es/aviso-legal.html",
+          "note": "Ejemplo formativo de HNDL y de inventariado de activos criptográficos.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": [
+        "El CCN documentó boletines por correo; enlace de alta actual no comprobado."
+      ]
+    },
+    {
+      "id": "eu-cert",
+      "name": "CERT-EU",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://cert.europa.eu/publications/security-advisories/",
+      "sources": [
+        "eu-cert"
+      ],
+      "channels": [
+        {
+          "id": "eu-cert-sub-0",
+          "title": "RSS por categoría; elegir icono RSS",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://cert.europa.eu/publications/security-advisories/",
+          "signup": "https://cert.europa.eu/publications/security-advisories/",
+          "evidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+          "note": "RSS por categoría; elegir icono RSS",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "ar-cert",
+      "name": "CERT.ar",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.argentina.gob.ar/ciberseguridad/certar",
+      "sources": [
+        "ar-cert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "cert-br",
+      "name": "CERT.br / NIC.br",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://cert.br/",
+      "sources": [
+        "br-cert",
+        "br-cert-cartilha"
+      ],
+      "channels": [
+        {
+          "id": "br-cert-sub-0",
+          "title": "Anuncios de documentos, eventos y cursos; no equivale a alertas CVE",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://listas.cert.br/mailman/listinfo/certbr-anuncios",
+          "signup": "https://listas.cert.br/mailman/listinfo/certbr-anuncios",
+          "evidence": "https://cert.br/contato/",
+          "note": "Anuncios de documentos, eventos y cursos; no equivale a alertas CVE",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "br-cert-cartilha-sub-0",
+          "title": "Lista general del editor; no newsletter exclusiva de Cartilha",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://listas.cert.br/mailman/listinfo/certbr-anuncios",
+          "signup": "https://listas.cert.br/mailman/listinfo/certbr-anuncios",
+          "evidence": "https://cert.br/contato/",
+          "note": "Lista general del editor; no newsletter exclusiva de Cartilha",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "us-cisa",
+      "name": "CISA",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "sources": [
+        "us-cisa"
+      ],
+      "channels": [
+        {
+          "id": "us-cisa-sub-0",
+          "title": "Alta oficial en GovDelivery para alertas y notificaciones",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://public.govdelivery.com/accounts/USDHSCISA/subscriber/new?preferences=true",
+          "signup": "https://public.govdelivery.com/accounts/USDHSCISA/subscriber/new?preferences=true",
+          "evidence": "https://public.govdelivery.com/accounts/USDHSCISA/subscriber/new?preferences=true",
+          "note": "Alta oficial en GovDelivery para alertas y notificaciones",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "co-colcert",
+      "name": "colCERT",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://colcert.gov.co/800/w3-article-208774.html",
+      "sources": [
+        "co-colcert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "za-cshub",
+      "name": "Cybersecurity Hub",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.cybersecurityhub.gov.za/",
+      "sources": [
+        "za-cshub"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "eg-cert",
+      "name": "EG-CERT",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://egcert.eg/ar/",
+      "sources": [
+        "eg-cert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "first-irt-directory",
+      "name": "FIRST",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.first.org/members/teams/",
+      "sources": [
+        "first-irt-directory"
+      ],
+      "channels": [
+        {
+          "id": "first-irt-directory-sub-0",
+          "title": "FIRST Post, newsletter general mediante RSS",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.first.org/newsroom/newsletters/",
+          "signup": "https://www.first.org/newsroom/newsletters/",
+          "evidence": "https://www.first.org/newsroom/newsletters/",
+          "note": "FIRST Post, newsletter general mediante RSS",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "itu-cirt-directory",
+      "name": "ITU",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CIRTs/List-of-National-CIRTs.aspx",
+      "sources": [
+        "itu-cirt-directory"
+      ],
+      "channels": [
+        {
+          "id": "itu-cirt-directory-sub-0",
+          "title": "Boletín general UIT, no alertas CIRT específicas",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.itu.int/hub/news/itu-newsletter-subscribe/",
+          "signup": "https://www.itu.int/hub/news/itu-newsletter-subscribe/",
+          "evidence": "https://www.itu.int/hub/news/itu-newsletter-subscribe/",
+          "note": "Boletín general UIT, no alertas CIRT específicas",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "jp-jpcert",
+      "name": "JPCERT/CC",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://www.jpcert.or.jp/english/",
+      "sources": [
+        "jp-jpcert"
+      ],
+      "channels": [
+        {
+          "id": "jp-jpcert-sub-0",
+          "title": "Lista de avisos y Weekly Report; instrucciones de alta en japonés",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.jpcert.or.jp/announce.html",
+          "signup": "https://www.jpcert.or.jp/announce.html",
+          "evidence": "https://www.jpcert.or.jp/announce.html",
+          "note": "Lista de avisos y Weekly Report; instrucciones de alta en japonés",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "jp-jpcert-sub-1",
+          "title": "Documentación oficial de RSS",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.jpcert.or.jp/m/rss/",
+          "signup": "https://www.jpcert.or.jp/m/rss/",
+          "evidence": "https://www.jpcert.or.jp/m/rss/",
+          "note": "Documentación oficial de RSS",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "kz-cert",
+      "name": "KZ-CERT",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://cert.gov.kz/",
+      "sources": [
+        "kz-cert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "ke-csirt",
+      "name": "National KE-CIRT/CC (Communications Authority of Kenya)",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://ca.go.ke/cyber-security",
+      "sources": [
+        "ke-csirt"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "ng-cert",
+      "name": "ngCERT",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://cert.gov.ng/advisories",
+      "sources": [
+        "ng-cert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "nist",
+      "name": "NIST · Computer Security Resource Center",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://csrc.nist.gov/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "nist-csrc-email",
+          "title": "Actualizaciones CSRC por correo",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://csrc.nist.gov/",
+          "signup": "https://csrc.nist.gov/",
+          "evidence": "https://csrc.nist.gov/",
+          "note": "La página oficial ofrece el enlace de suscripción.",
+          "rights": "Publicaciones oficiales generalmente de dominio público en EE.UU.; comprobar material de terceros.",
+          "rightsEvidence": "https://www.nist.gov/nist-research-library/library-faqs"
+        }
+      ],
+      "documents": [
+        {
+          "id": "nist-ir8547",
+          "title": "NIST IR 8547 · Transition to Post-Quantum Cryptography Standards",
+          "date": "2026-10-27",
+          "kind": "informe",
+          "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "criptoagilidad"
+          ],
+          "rights": "Publicación oficial NIST: regla general dominio público en EE.UU.; excepciones de terceros; sólo referencia.",
+          "rightsEvidence": "https://www.nist.gov/nist-research-library/library-faqs",
+          "note": "Contraste internacional con los plazos y la metodología de migración.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "nist-pqc",
+          "title": "Post-Quantum Cryptography · FIPS 203, 204 y 205",
+          "date": "2024-08",
+          "kind": "programa de estándares",
+          "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "mantenimiento"
+          ],
+          "rights": "Publicación oficial NIST: regla general dominio público en EE.UU.; excepciones de terceros; sólo referencia.",
+          "rightsEvidence": "https://www.nist.gov/nist-research-library/library-faqs",
+          "note": "Distinguir establecimiento de claves de firmas digitales.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "nist-hndl",
+          "title": "What Is Post-Quantum Cryptography?",
+          "date": "2024",
+          "kind": "orientación",
+          "url": "https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos",
+            "HNDL",
+            "confidencialidad"
+          ],
+          "rights": "Publicación oficial NIST: regla general dominio público en EE.UU.; excepciones de terceros; sólo referencia.",
+          "rightsEvidence": "https://www.nist.gov/nist-research-library/library-faqs",
+          "note": "Introducción al riesgo de datos cifrados con confidencialidad prolongada.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "nist-dic03",
+          "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+          "date": "2026-12-03",
+          "kind": "comunicado",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "tags": [
+            "PostQuantum",
+            "criptografia",
+            "sistemas",
+            "riesgos"
+          ],
+          "rights": "Publicación oficial NIST: regla general dominio público en EE.UU.; excepciones de terceros; sólo referencia.",
+          "rightsEvidence": "https://www.nist.gov/nist-research-library/library-faqs",
+          "note": "Actualización sobre investigación y prioridades de transición.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "sa-cert",
+      "name": "Saudi CERT / NCA",
+      "group": "CERT, CSIRT e instituciones",
+      "home": "https://nca.gov.sa/ar/cert/",
+      "sources": [
+        "sa-cert"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se encontró un canal de suscripción oficial verificable en la revisión. No equivale a inexistencia."
+      ]
+    },
+    {
+      "id": "eff",
+      "name": "Electronic Frontier Foundation",
+      "group": "Derechos digitales y software libre",
+      "home": "https://www.eff.org/rss",
+      "sources": [],
+      "channels": [
+        {
+          "id": "eff-updates-extra",
+          "title": "EFF Updates RSS; noticias y blogs",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.eff.org/rss",
+          "signup": "https://www.eff.org/rss",
+          "evidence": "https://www.eff.org/rss",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "CC BY 4.0 para material original salvo excepción; terceros y marcas separados",
+          "rightsEvidence": "https://www.eff.org/copyright"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "derechos-digitales",
+        "privacidad",
+        "riesgos",
+        "software-libre"
+      ]
+    },
+    {
+      "id": "fsfe",
+      "name": "Free Software Foundation Europe",
+      "group": "Derechos digitales y software libre",
+      "home": "https://fsfe.org/news/newsletter.es.html",
+      "sources": [],
+      "channels": [
+        {
+          "id": "fsfe-newsletter-extra",
+          "title": "Newsletter y RSS",
+          "kind": "email/rss",
+          "status": "verified",
+          "url": "https://fsfe.org/news/newsletter.es.html",
+          "signup": "https://fsfe.org/news/newsletter.es.html",
+          "evidence": "https://fsfe.org/news/newsletter.es.html",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "CC BY-SA 4.0 salvo excepción; derivados mantienen licencia, marcas excluidas",
+          "rightsEvidence": "https://fsfe.org/about/license-policy.en.html"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "derechos-digitales",
+        "licencias",
+        "riesgos",
+        "software-libre"
+      ]
+    },
+    {
+      "id": "sfc",
+      "name": "Software Freedom Conservancy",
+      "group": "Derechos digitales y software libre",
+      "home": "https://sfconservancy.org/news/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "sfc-news-extra",
+          "title": "Noticias y blog; RSS anunciado, endpoint vigente pendiente de validar",
+          "kind": "rss",
+          "status": "documented-pending",
+          "url": "https://sfconservancy.org/news/",
+          "signup": null,
+          "evidence": "https://sfconservancy.org/blog/2010/oct/04/first-post/",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Documentos CC BY-SA 4.0, a veces licencia dual; no relicenciar",
+          "rightsEvidence": "https://sfconservancy.org/about/license/"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "derechos-digitales",
+        "licencias",
+        "riesgos",
+        "software-libre"
+      ]
+    },
+    {
+      "id": "amd-security",
+      "name": "AMD · Product Security",
+      "group": "Fabricantes y software",
+      "home": "https://www.amd.com/en/resources/product-security.html",
+      "sources": [
+        "amd-security"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "La suscripción de noticias corporativas no acredita alertas de Product Security."
+      ]
+    },
+    {
+      "id": "arm-security",
+      "name": "Arm · Product Security Center",
+      "group": "Fabricantes y software",
+      "home": "https://developer.arm.com/arm-product-security-center",
+      "sources": [
+        "arm-security"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "No se verificó suscripción pública específica de Product Security Center."
+      ]
+    },
+    {
+      "id": "certbot",
+      "name": "Certbot",
+      "group": "Fabricantes y software",
+      "home": "https://github.com/certbot/certbot/releases",
+      "sources": [],
+      "channels": [
+        {
+          "id": "certbot-releases-extra",
+          "title": "Publicaciones de releases, no se verificó un feed concreto",
+          "kind": "maintenance",
+          "status": "documentary",
+          "url": "https://github.com/certbot/certbot/releases",
+          "signup": null,
+          "evidence": "https://github.com/certbot/certbot/releases",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Licencia de los textos de publicación pendiente de verificar; código y textos no equivalentes",
+          "rightsEvidence": null
+        },
+        {
+          "id": "certbot-chat",
+          "title": "Certbot · EFF Mattermost",
+          "kind": "foro_desarrolladores",
+          "status": "documentary",
+          "url": "https://opensource.eff.org/eff-open-source/channels/certbot",
+          "signup": null,
+          "evidence": "https://certbot.eff.org/pages/contribute",
+          "note": "Canal de colaboradores enlazado en la guía oficial. No se ha comprobado un formulario directo de suscripción.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        },
+        {
+          "id": "certbot-forum",
+          "title": "Comunidad Let’s Encrypt / Certbot",
+          "kind": "foro_usuarios",
+          "status": "documentary",
+          "url": "https://community.letsencrypt.org/",
+          "signup": null,
+          "evidence": "https://certbot.eff.org/pages/contribute",
+          "note": "Foro de ayuda enlazado por Certbot; no constituye por sí solo un canal de anuncios de desarrolladores.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "actualizaciones",
+        "criptografia",
+        "mantenimiento",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "debian-security",
+      "name": "Debian Project",
+      "group": "Fabricantes y software",
+      "home": "https://www.debian.org/security/",
+      "sources": [
+        "debian-security"
+      ],
+      "channels": [
+        {
+          "id": "debian-security-sub-0",
+          "title": "Lista de avisos de seguridad Debian",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://lists.debian.org/debian-security-announce/",
+          "signup": "https://lists.debian.org/debian-security-announce/",
+          "evidence": "https://www.debian.org/security/",
+          "note": "Lista de avisos de seguridad Debian",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "debian-security-sub-1",
+          "title": "Página oficial que documenta feed de avisos",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.debian.org/security/",
+          "signup": "https://www.debian.org/security/",
+          "evidence": "https://www.debian.org/security/",
+          "note": "Página oficial que documenta feed de avisos",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "intel-security",
+      "name": "Intel · Product Security Center",
+      "group": "Fabricantes y software",
+      "home": "https://www.intel.com/content/www/us/en/security-center/default.html",
+      "sources": [
+        "intel-security"
+      ],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Preferencias generales Intel no acreditan alertas de producto; CSAF es distinto de suscripción voluntaria."
+      ]
+    },
+    {
+      "id": "letsencrypt",
+      "name": "ISRG · Let’s Encrypt",
+      "group": "Fabricantes y software",
+      "home": "https://letsencrypt.status.io/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "letsencrypt-status-extra",
+          "title": "RSS /pages/55957a99e800baa4470002da/rss anunciado; no se verificó la carga del feed",
+          "kind": "rss",
+          "status": "documented-pending",
+          "url": "https://letsencrypt.status.io/",
+          "signup": null,
+          "evidence": "https://letsencrypt.status.io/",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "No se verificó licencia de republicación íntegra del canal",
+          "rightsEvidence": null
+        },
+        {
+          "id": "letsencrypt-api-extra",
+          "title": "Categoría API Announcements, RSS y correo documentados",
+          "kind": "email/rss",
+          "status": "verified",
+          "url": "https://community.letsencrypt.org/t/about-the-api-announcements-category/23836",
+          "signup": "https://community.letsencrypt.org/t/about-the-api-announcements-category/23836",
+          "evidence": "https://community.letsencrypt.org/t/about-the-api-announcements-category/23836",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "No inferir licencias generales para todos los mensajes; conservar enlace",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "continuidad",
+        "criptografia",
+        "mantenimiento",
+        "monitorizacion",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "linux-kernel",
+      "name": "Linux kernel",
+      "group": "Fabricantes y software",
+      "home": "https://www.kernel.org/releases.html",
+      "sources": [
+        "kernel-lts"
+      ],
+      "channels": [
+        {
+          "id": "kernel-lts-sub-0",
+          "title": "Nuevas versiones kernel, no boletín específico de vulnerabilidades",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.kernel.org/feeds/kdist.xml",
+          "signup": "https://www.kernel.org/feeds/kdist.xml",
+          "evidence": "https://www.kernel.org/faq.html",
+          "note": "Nuevas versiones kernel, no boletín específico de vulnerabilidades",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "kernel-lists",
+          "title": "Listas de desarrollo del kernel",
+          "kind": "lista_desarrolladores",
+          "status": "verified",
+          "url": "https://subspace.kernel.org/vger.kernel.org.html",
+          "signup": "https://subspace.kernel.org/subscribing.html",
+          "evidence": "https://subspace.kernel.org/subscribing.html",
+          "note": "Elegir la lista en el directorio oficial. Las instrucciones explican correo, digest y lectura de archivos sin suscripción.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "mongodb-security-bulletins",
+      "name": "MongoDB",
+      "group": "Fabricantes y software",
+      "home": "https://www.mongodb.com/resources/products/alerts",
+      "sources": [
+        "mongodb-security-bulletins"
+      ],
+      "channels": [
+        {
+          "id": "mongodb-security-bulletins-sub-0",
+          "title": "Enlace RSS del índice mixto; carga del feed no verificada",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://www.mongodb.com/resources/products/alerts/rss",
+          "signup": "https://www.mongodb.com/resources/products/alerts/rss",
+          "evidence": "https://www.mongodb.com/resources/products/alerts",
+          "note": "Enlace RSS del índice mixto; carga del feed no verificada",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "oracle-security-alerts",
+      "name": "Oracle",
+      "group": "Fabricantes y software",
+      "home": "https://www.oracle.com/security-alerts/",
+      "sources": [
+        "oracle-security-alerts"
+      ],
+      "channels": [
+        {
+          "id": "oracle-security-alerts-sub-0",
+          "title": "Notificaciones de alertas; requiere cuenta Oracle",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.oracle.com/security-alerts/securityemail.html",
+          "signup": "https://www.oracle.com/security-alerts/securityemail.html",
+          "evidence": "https://www.oracle.com/security-alerts/securityemail.html",
+          "note": "Notificaciones de alertas; requiere cuenta Oracle",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "redhat",
+      "name": "Red Hat",
+      "group": "Fabricantes y software",
+      "home": "https://access.redhat.com/security/data",
+      "sources": [
+        "redhat-security-data"
+      ],
+      "channels": [
+        {
+          "id": "redhat-security-data-sub-0",
+          "title": "Preferencias de errata; requiere cuenta de cliente Red Hat",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://access.redhat.com/security/updates/advisory",
+          "signup": "https://access.redhat.com/security/updates/advisory",
+          "evidence": "https://access.redhat.com/security/updates/advisory",
+          "note": "Preferencias de errata; requiere cuenta de cliente Red Hat",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "redhat-security-data-sub-1",
+          "title": "Página oficial que documenta RSS RHSA",
+          "kind": "rss",
+          "status": "verified",
+          "url": "https://access.redhat.com/security/updates/advisory",
+          "signup": "https://access.redhat.com/security/updates/advisory",
+          "evidence": "https://access.redhat.com/security/updates/advisory",
+          "note": "Página oficial que documenta RSS RHSA",
+          "rights": "",
+          "rightsEvidence": null
+        },
+        {
+          "id": "redhat-security-data-extra",
+          "title": "CSAF y Security Data API documentadas; ya en directorio de 31",
+          "kind": "api/csaf",
+          "status": "documentary",
+          "url": "https://access.redhat.com/security/data",
+          "signup": null,
+          "evidence": "https://access.redhat.com/security/data",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "CC BY 4.0 para datos indicados; no aplica a todo el portal",
+          "rightsEvidence": "https://access.redhat.com/security/data"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "csaf",
+        "linux",
+        "mantenimiento",
+        "monitorizacion",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "suse",
+      "name": "SUSE",
+      "group": "Fabricantes y software",
+      "home": "https://www.suse.com/fr-fr/support/security/csaf/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "suse-csaf-extra",
+          "title": "Datos CSAF 2.0",
+          "kind": "api/csaf",
+          "status": "documentary",
+          "url": "https://www.suse.com/fr-fr/support/security/csaf/",
+          "signup": null,
+          "evidence": "https://www.suse.com/fr-fr/support/security/csaf/",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "CC BY 4.0 para los datos especificados",
+          "rightsEvidence": "https://www.suse.com/fr-fr/support/security/csaf/"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "csaf",
+        "linux",
+        "mantenimiento",
+        "monitorizacion",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "auditd",
+      "name": "auditd",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "cip-kernel",
+      "name": "CIP kernel",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "fail2ban",
+      "name": "fail2ban",
+      "group": "Mantenimiento Linux",
+      "home": "https://github.com/fail2ban/fail2ban",
+      "sources": [],
+      "channels": [
+        {
+          "id": "fail2ban-discussions",
+          "title": "Fail2Ban Discussions",
+          "kind": "foro_usuarios",
+          "status": "documentary",
+          "url": "https://github.com/fail2ban/fail2ban/discussions",
+          "signup": null,
+          "evidence": "https://github.com/fail2ban/fail2ban",
+          "note": "Foro del proyecto para dudas e ideas. La lista de SourceForge sugerida por Avatar no se ha podido comprobar; no se publica su supuesto formulario de alta.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "glibc",
+      "name": "glibc",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "grub",
+      "name": "GRUB",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "group": "Mantenimiento Linux",
+      "home": "https://dev.mysql.com/community/contributing/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "mysql-discussions",
+          "title": "MySQL Community Discussions",
+          "kind": "foro_desarrolladores",
+          "status": "documentary",
+          "url": "https://github.com/mysql/mysql-community/discussions",
+          "signup": null,
+          "evidence": "https://dev.mysql.com/community/contributing/",
+          "note": "La guía de contribución identifica este foro de desarrollo; la URL de alta específica no se ha comprobado.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "nftables",
+      "name": "nftables",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "openssh",
+      "name": "OpenSSH",
+      "group": "Mantenimiento Linux",
+      "home": "https://www.openssh.org/list.html",
+      "sources": [],
+      "channels": [
+        {
+          "id": "openssh-unix-announce",
+          "title": "openssh-unix-announce",
+          "kind": "boletin",
+          "status": "verified",
+          "url": "https://www.openssh.org/list.html",
+          "signup": "https://lists.mindrot.org/mailman/listinfo/openssh-unix-announce",
+          "evidence": "https://www.openssh.org/list.html",
+          "note": "Lista de anuncios del port Unix/Linux. Bajo volumen.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        },
+        {
+          "id": "openssh-unix-dev",
+          "title": "openssh-unix-dev",
+          "kind": "lista_desarrolladores",
+          "status": "verified",
+          "url": "https://www.openssh.org/list.html",
+          "signup": "https://lists.mindrot.org/mailman/listinfo/openssh-unix-dev",
+          "evidence": "https://www.openssh.org/list.html",
+          "note": "Lista pública de desarrollo de OpenSSH. El formulario oficial está documentado; no se ha realizado el alta.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "openssl",
+      "name": "OpenSSL",
+      "group": "Mantenimiento Linux",
+      "home": "https://openssl-library.org/community/mailinglists/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "openssl-announce",
+          "title": "openssl-announce",
+          "kind": "boletin",
+          "status": "verified",
+          "url": "https://openssl-library.org/community/mailinglists/",
+          "signup": "https://openssl-library.org/community/mailinglists/",
+          "evidence": "https://openssl-library.org/community/mailinglists/",
+          "note": "La página oficial incluye un formulario de anuncios y enlaza sus listas.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        },
+        {
+          "id": "openssl-project",
+          "title": "openssl-project",
+          "kind": "lista_desarrolladores",
+          "status": "documentary",
+          "url": "https://openssl-library.org/community/mailinglists/",
+          "signup": null,
+          "evidence": "https://openssl-library.org/community/mailinglists/",
+          "note": "La página oficial enlaza el grupo para debate del proyecto. No se ha comprobado una URL directa de alta para este grupo.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "group": "Mantenimiento Linux",
+      "home": "https://www.postgresql.org/list/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "pgsql-hackers",
+          "title": "pgsql-hackers",
+          "kind": "lista_desarrolladores",
+          "status": "verified",
+          "url": "https://www.postgresql.org/list/pgsql-hackers/",
+          "signup": "https://lists.postgresql.org/",
+          "evidence": "https://www.postgresql.org/list/",
+          "note": "Elige la lista pgsql-hackers en el gestor oficial.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        },
+        {
+          "id": "pgsql-announce",
+          "title": "pgsql-announce",
+          "kind": "boletin",
+          "status": "verified",
+          "url": "https://www.postgresql.org/list/pgsql-announce/",
+          "signup": "https://lists.postgresql.org/",
+          "evidence": "https://www.postgresql.org/list/",
+          "note": "Anuncios del proyecto; elige pgsql-announce.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "prometheus-node-exporter",
+      "name": "Prometheus node exporter",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "rsync",
+      "name": "rsync",
+      "group": "Mantenimiento Linux",
+      "home": "https://rsync.samba.org/lists.html",
+      "sources": [],
+      "channels": [
+        {
+          "id": "rsync",
+          "title": "rsync · uso y desarrollo",
+          "kind": "lista_desarrolladores",
+          "status": "verified",
+          "url": "https://rsync.samba.org/lists.html",
+          "signup": "https://lists.samba.org/mailman/listinfo/rsync",
+          "evidence": "https://rsync.samba.org/lists.html",
+          "note": "La lista incluye discusión sobre uso y desarrollo de rsync, no otros programas de copia.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        },
+        {
+          "id": "rsync-announce",
+          "title": "rsync-announce",
+          "kind": "boletin",
+          "status": "verified",
+          "url": "https://rsync.samba.org/lists.html",
+          "signup": "https://lists.samba.org/mailman/listinfo/rsync-announce",
+          "evidence": "https://rsync.samba.org/lists.html",
+          "note": "Anuncios de versiones y avisos de seguridad. Es una lista de bajo volumen.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "selinux",
+      "name": "SELinux",
+      "group": "Mantenimiento Linux",
+      "home": "https://subspace.kernel.org/vger.kernel.org.html",
+      "sources": [],
+      "channels": [
+        {
+          "id": "selinux-vger",
+          "title": "selinux@vger.kernel.org",
+          "kind": "lista_desarrolladores",
+          "status": "verified",
+          "url": "https://subspace.kernel.org/vger.kernel.org.html",
+          "signup": "https://subspace.kernel.org/subscribing.html",
+          "evidence": "https://subspace.kernel.org/vger.kernel.org.html",
+          "note": "Directorio oficial de listas del kernel: contiene la entrada selinux y su dirección de alta. Instrucciones de suscripción por correo; no se ha realizado el alta.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "sudo",
+      "name": "sudo",
+      "group": "Mantenimiento Linux",
+      "home": null,
+      "sources": [],
+      "channels": [],
+      "documents": [],
+      "notes": [
+        "Proyecto identificado; canal de mantenimiento todavía sin verificar."
+      ]
+    },
+    {
+      "id": "systemd",
+      "name": "systemd",
+      "group": "Mantenimiento Linux",
+      "home": "https://systemd.io/CONTRIBUTING/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "systemd-devel",
+          "title": "systemd-devel",
+          "kind": "lista_desarrolladores",
+          "status": "documentary",
+          "url": "https://systemd.io/CONTRIBUTING/",
+          "signup": null,
+          "evidence": "https://systemd.io/CONTRIBUTING/",
+          "note": "La guía oficial de systemd recomienda systemd-devel; no se ha comprobado el formulario de alta. La vinculación incluye journald y otros componentes nombrados del proyecto, no las alternativas genéricas de las fichas.",
+          "rights": "Canal técnico; licencia de cada mensaje por verificar.",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [],
+      "notes": []
+    },
+    {
+      "id": "un-desa",
+      "name": "ONU DESA · Voice",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/en/desa/",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-desa-voice-extra",
+          "title": "Newsletter mensual",
+          "kind": "email",
+          "status": "documented-pending",
+          "url": "https://www.un.org/en/desa/",
+          "signup": null,
+          "evidence": "https://desapublications.un.org/un-desa-voice/december-2026",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
+        }
+      ],
+      "documents": [
+        {
+          "id": "un-desa-dec",
+          "title": "UN DESA Voice · diciembre 2026",
+          "date": "2026-12",
+          "kind": "boletín",
+          "url": "https://desapublications.un.org/un-desa-voice/december-2026",
+          "tags": [
+            "gobernanza-digital",
+            "ia-responsable",
+            "derechos-digitales"
+          ],
+          "rights": "Boletín informativo ONU: regla general dominio público para material propio, excepciones y terceros por comprobar; sólo referencia.",
+          "rightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46",
+          "note": "Boletín público con gobernanza de Internet y gobierno digital.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "datos",
+        "desarrollo-sostenible",
+        "gobernanza-digital",
+        "riesgos"
+      ]
+    },
+    {
+      "id": "un-dgacm",
+      "name": "ONU · DGACM",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/dgacm/en/content/uncorpus",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-parallel-corpus-extra",
+          "title": "Descarga corpus paralelo v1.0, seis idiomas, 1990–2014",
+          "kind": "corpus",
+          "status": "documentary",
+          "url": "https://www.un.org/dgacm/en/content/uncorpus",
+          "signup": null,
+          "evidence": "https://www.un.org/dgacm/en/content/uncorpus",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Corpus de documentos en dominio público; respetar atribución y descargo de responsabilidad del editor. No fuente de alertas recientes; candidato para AlaWise.",
+          "rightsEvidence": "https://www.un.org/dgacm/en/content/uncorpus"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "datos",
+        "formacion",
+        "multilingue"
+      ]
+    },
+    {
+      "id": "un-ai-dialogue",
+      "name": "ONU · Global Dialogue on AI Governance",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/global-dialogue-ai-governance/es/faq",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-ai-dialogue-extra",
+          "title": "Actualizaciones y documentos; suscripción anunciada, URL directa de alta pendiente",
+          "kind": "governance",
+          "status": "documented-pending",
+          "url": "https://www.un.org/global-dialogue-ai-governance/es/faq",
+          "signup": null,
+          "evidence": "https://www.un.org/global-dialogue-ai-governance/en/faq-old",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "derechos-digitales",
+        "gobernanza-digital",
+        "ia-responsable",
+        "riesgos"
+      ]
+    },
+    {
+      "id": "un-igf",
+      "name": "ONU · Internet Governance Forum",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-igf-extra",
+          "title": "IGF Info Mailing List y newsletter mensual",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
+          "signup": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
+          "evidence": "https://www.intgovforum.org/en/content/sign-up-and-contribute-to-igf-mailing-lists",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
+        }
+      ],
+      "documents": [
+        {
+          "id": "igf-nairobi",
+          "title": "IGF Nairobi 2026 · resultados y materiales oficiales",
+          "date": "2026-12",
+          "kind": "directorio de actas",
+          "url": "https://www.intgovforum.org/en/dashboard/igf-2026",
+          "tags": [
+            "gobernanza-digital",
+            "derechos-digitales"
+          ],
+          "rights": "Documento oficial: regla general dominio público salvo excepciones y publicaciones editoriales; referencia sin copia.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+          "note": "Directorio de resultados, no boletín recibido personalmente.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "derechos-digitales",
+        "gobernanza-digital",
+        "riesgos",
+        "software-libre"
+      ]
+    },
+    {
+      "id": "un-pact",
+      "name": "ONU · Pacto para el Futuro",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/pact-for-the-future/en/get-involved",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-pact-newsletter",
+          "title": "Boletín del Pacto para el Futuro",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.un.org/pact-for-the-future/en/get-involved",
+          "signup": "https://www.un.org/pact-for-the-future/en/get-involved",
+          "evidence": "https://www.un.org/pact-for-the-future/en/get-involved",
+          "note": "Alta voluntaria en la web oficial.",
+          "rights": "",
+          "rightsEvidence": null
+        }
+      ],
+      "documents": [
+        {
+          "id": "un-pact-march",
+          "title": "Pact for the Future newsletter · marzo 2026",
+          "date": "2026-03",
+          "kind": "boletín",
+          "url": "https://www.un.org/pact-for-the-future/en/media/80",
+          "tags": [
+            "gobernanza-digital",
+            "desarrollo-sostenible"
+          ],
+          "rights": "Boletín informativo ONU: regla general dominio público para material propio, excepciones y terceros por comprobar; sólo referencia.",
+          "rightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46",
+          "note": "Edición pública del boletín, no copia de correspondencia personal.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "un-pact-april",
+          "title": "Pact for the Future newsletter · abril 2026",
+          "date": "2026-04",
+          "kind": "boletín",
+          "url": "https://www.un.org/pact-for-the-future/en/media/85",
+          "tags": [
+            "gobernanza-digital",
+            "desarrollo-sostenible"
+          ],
+          "rights": "Boletín informativo ONU: regla general dominio público para material propio, excepciones y terceros por comprobar; sólo referencia.",
+          "rightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46",
+          "note": "Edición pública de abril.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "un-pact-may",
+          "title": "Pact for the Future newsletter · mayo 2026",
+          "date": "2026-05",
+          "kind": "boletín",
+          "url": "https://www.un.org/pact-for-the-future/en/media/88",
+          "tags": [
+            "gobernanza-digital",
+            "desarrollo-sostenible"
+          ],
+          "rights": "Boletín informativo ONU: regla general dominio público para material propio, excepciones y terceros por comprobar; sólo referencia.",
+          "rightsEvidence": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46",
+          "note": "Edición pública de mayo.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "un-ai-panel",
+      "name": "ONU · Panel Científico Internacional Independiente sobre IA",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-ai-panel-extra",
+          "title": "Informes anuales y notas temáticas; no se verificó un boletín propio",
+          "kind": "science",
+          "status": "documentary",
+          "url": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
+          "signup": null,
+          "evidence": "https://www.un.org/independent-international-scientific-panel-ai/en/faq",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Actas/documentos formales pueden ser dominio público; informes editoriales requieren verificación individual. Informe preliminar 2026: copyright ONU, reserva derechos, reproducción comercial requiere permiso escrito.",
+          "rightsEvidence": "https://moldova.un.org/sites/default/files/2026-07/en_Preliminary%20Report_.pdf#page=2"
+        }
+      ],
+      "documents": [
+        {
+          "id": "un-ai-preliminary",
+          "title": "Informe preliminar del Panel científico internacional sobre IA",
+          "date": "2026-07",
+          "kind": "informe editorial",
+          "url": "https://moldova.un.org/en/318912-independent%C2%A0international%C2%A0scientific%C2%A0panel%C2%A0%C2%A0ai-launches%C2%A0preliminary%C2%A0report%C2%A0%C2%A0ai%C2%A0opportunities",
+          "tags": [
+            "ia-responsable",
+            "datos",
+            "riesgos"
+          ],
+          "rights": "Copyright y reserva de derechos de la ONU; verificar permisos específicos. Sólo referencia.",
+          "rightsEvidence": "https://moldova.un.org/sites/default/files/2026-07/en_Preliminary%20Report_.pdf#page=2",
+          "note": "Distinguir evaluación científica de documentos oficiales de dominio público.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "ciencia",
+        "datos",
+        "desarrollo-sostenible",
+        "ia-responsable",
+        "riesgos"
+      ]
+    },
+    {
+      "id": "un-ods",
+      "name": "ONU · Sistema de Documentos Oficiales",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/our-work/documents",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-ods-documents-extra",
+          "title": "Acceso por signatura UNDOCS; no API masiva verificada",
+          "kind": "governance",
+          "status": "documentary",
+          "url": "https://www.un.org/our-work/documents",
+          "signup": null,
+          "evidence": "https://docs.un.org/en/",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Regla general documentos oficiales dominio público salvo excepciones y doble publicación. La base de datos/plataforma no se relicencia; acceder a documentos individuales por signatura.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
+        }
+      ],
+      "documents": [
+        {
+          "id": "un-res-79-325",
+          "title": "A/RES/79/325 · Panel científico internacional y Diálogo mundial de gobernanza de IA",
+          "date": "2025-08-26",
+          "kind": "resolución oficial",
+          "url": "https://digitallibrary.un.org/record/4087699?ln=es",
+          "tags": [
+            "gobernanza-digital",
+            "ia-responsable",
+            "riesgos"
+          ],
+          "rights": "Documento oficial: regla general dominio público salvo excepciones y publicaciones editoriales; referencia sin copia.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+          "note": "Signatura y documento oficial de referencia.",
+          "mode": "reference-only"
+        },
+        {
+          "id": "un-res-79-1",
+          "title": "A/RES/79/1 · Pacto para el Futuro y Pacto Digital Global",
+          "date": "2024-09-22",
+          "kind": "resolución oficial",
+          "url": "https://docs.un.org/es/A/RES/79/1",
+          "tags": [
+            "gobernanza-digital",
+            "desarrollo-sostenible"
+          ],
+          "rights": "Documento oficial: regla general dominio público salvo excepciones y publicaciones editoriales; referencia sin copia.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3",
+          "note": "Marco formal de cooperación y gobernanza.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "datos",
+        "desarrollo-sostenible",
+        "gobernanza-digital",
+        "ia-responsable",
+        "riesgos"
+      ]
+    },
+    {
+      "id": "undp",
+      "name": "PNUD · Digital for Development",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.undp.org/digital-innovation/newsletters",
+      "sources": [],
+      "channels": [
+        {
+          "id": "undp-digital-development-extra",
+          "title": "Newsletter mensual con suscripción oficial",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.undp.org/digital-innovation/newsletters",
+          "signup": "https://www.undp.org/digital-innovation/newsletters",
+          "evidence": "https://www.undp.org/digital/newsletters",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Acceso automatizado público no comercial de investigación permitido sujeto a restricciones; reproducción o redistribución sistemática requiere permiso escrito. No extrapolar a terceros.",
+          "rightsEvidence": "https://www.undp.org/copyright-terms-use"
+        }
+      ],
+      "documents": [
+        {
+          "id": "undp-digital-archive",
+          "title": "Digital for Development · archivo de newsletters",
+          "date": "2026",
+          "kind": "directorio de boletines",
+          "url": "https://www.undp.org/digital/newsletters",
+          "tags": [
+            "gobernanza-digital",
+            "desarrollo-sostenible"
+          ],
+          "rights": "Política PNUD: reproducción sistemática requiere permiso; sólo referencia.",
+          "rightsEvidence": "https://www.undp.org/copyright-terms-use",
+          "note": "Archivo público de ediciones, no copias del correo recibido.",
+          "mode": "reference-only"
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "datos",
+        "desarrollo-sostenible",
+        "ia-responsable",
+        "riesgos",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "un-odet",
+      "name": "UN ODET",
+      "group": "ONU y gobernanza digital",
+      "home": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
+      "sources": [],
+      "channels": [
+        {
+          "id": "un-odet-dpi-extra",
+          "title": "Lista de correo DPI anunciada oficialmente",
+          "kind": "email",
+          "status": "verified",
+          "url": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
+          "signup": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
+          "evidence": "https://www.un.org/digital-emerging-technologies/es/content/digital-public-infrastructure",
+          "note": "Canal documentado; no habilitado automáticamente.",
+          "rights": "Documentos formales, actas y boletines informativos originales ONU: regla general dominio público; comprobar excepción, publicaciones editoriales, terceros y marcas. Acceso/redistribución de base de datos no extrapolado.",
+          "rightsEvidence": "https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=3"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "tags": [
+        "gobernanza-digital",
+        "infraestructura-publica-digital",
+        "riesgos",
+        "sistemas",
+        "software-libre"
+      ]
+    }
+  ]
+}

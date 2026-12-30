@@ -7,9 +7,9 @@ Una entrada para recuperar el conjunto completo del Guild y el observatorio FOX 
 | Componente | Código estable y recuperación |
 |---|---|
 | Guild nativo Camelot | Árbol consolidado G1.11–G1.16 (incluye catálogo Top144 y canales de mantenimiento). Fuentes `camelot/`, `src/`, `worker/`, `build.py`, `Avatar/`; ver [guía nativa](camelot/README.md) y [revisión](camelot/REVISION.md). |
-| FOX Ask-Jeeves NOC | 0.2.21, instalada 30/12/2026 21:13 CET; observatorio y archivo histórico compartido. [Paquete íntegro autocontenido de código y plantillas](recovery/fox-noc-0.2.21-full.tar.gz), [SHA-256](recovery/fox-noc-0.2.21-full.sha256), 139 pruebas locales. [Entrega y cambios de la 0.2.21](Avatar/crawler/out/2026-12-30-noc-0.2.21-archivo/README.md). |
+| FOX Ask-Jeeves NOC | 0.2.22, verificada públicamente el 30/12/2026; observatorio y archivo histórico compartido, 144 itinerarios y 140 etiquetas. [Paquete íntegro autocontenido de código y plantillas](recovery/fox-noc-0.2.22-full.tar.gz), [SHA-256](recovery/fox-noc-0.2.22-full.sha256), 148 pruebas locales. [Entrega y cambios de la 0.2.22](Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/README.md). |
 | Datos actualizados automáticamente | [Último observatorio en la rama de datos](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-observatorio/current); [archivo histórico](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-archivo/current) cuando exista primer corte. El recuperador verifica y obtiene ambas ediciones sin mezclar ramas. |
-| Contenidos y servicios | [Guild](https://fox.malapinta.es/) · [NOC](https://fox.ask-jeeves.pro/) · [Archivo histórico](https://fox.ask-jeeves.pro/noc-archivo.html) · [Juego FOX T42](https://fox.t42.pro/) · [Labyrinth](https://labyrinth.t42.pro/) · [Contacto](https://t42.pro/contacto/). Los proyectos periféricos tienen sus propios repositorios y despliegues. |
+| Contenidos y servicios | [Guild](https://fox.malapinta.es/) · [NOC](https://fox.ask-jeeves.pro/) · [Archivo histórico](https://fox.ask-jeeves.pro/noc-archivo.html) · [Árboles formativos](https://fox.ask-jeeves.pro/noc-formacion.html) · [Nube de etiquetas](https://fox.ask-jeeves.pro/noc-etiquetas.html) · [Juego FOX T42](https://fox.t42.pro/) · [Labyrinth](https://labyrinth.t42.pro/) · [Contacto](https://t42.pro/contacto/). Los proyectos periféricos tienen sus propios repositorios y despliegues. |
 
 ## Recuperación integral pública
 En una estación de trabajo o servidor nuevo, sin alterar una instalación activa:
@@ -20,7 +20,7 @@ bash recovery/prepare.sh "$HOME/fox-restauracion"
 ```
 El directorio nuevo contiene:
 - `guild/`: árbol íntegro del Git en el commit elegido; incluye instrucciones, fuente, aportaciones de Avatar y entregas históricas.
-- `noc/`: fuente completa 0.2.21, plantillas, catálogos y pruebas; SHA de cada archivo y [procedimiento de instalación limpia](recovery/RECUPERACION-NOC.md).
+- `noc/`: fuente completa 0.2.22, plantillas, catálogos y pruebas; SHA de cada archivo y [procedimiento de instalación limpia](recovery/RECUPERACION-NOC.md).
 - `datos/feeds/`: último corte publicado realmente, con verificación SHA-256 por archivo; deja explícito si el histórico todavía no se publicó.
 - `REVISIONES.txt`: commits exactos de código y datos.
 

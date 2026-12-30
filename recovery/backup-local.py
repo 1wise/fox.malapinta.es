@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     # Explicit service scope; excludes unrelated servers and the user's home/private SSH keys.
     units=Path('/etc/systemd/system')
     for p in sorted(units.iterdir()):
-        if re.fullmatch(r'fox-(?:ask-jeeves-(?:api|tick)|history-(?:tick|export)|git-export|noc-models|guild)(?:\.service(?:\.d)?|\.timer)',p.name):
+        if re.fullmatch(r'fox-(?:ask-jeeves-(?:api|tick)|history-(?:tick|export|tags)|git-export|noc-models|guild)(?:\.service(?:\.d)?|\.timer)',p.name):
             if p.is_symlink():
                 # Include the unit file contents, not a dangling package link.
                 d=stage/p.relative_to('/');d.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,d,follow_symlinks=True);inventory.append(str(p))

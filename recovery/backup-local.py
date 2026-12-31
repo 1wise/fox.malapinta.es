@@ -3,13 +3,47 @@
 Run as root. Restore into a staging directory, never blindly over production.
 """
 from pathlib import Path
-import datetime as dt, hashlib, json, os, re, shutil, sqlite3, tarfile, tempfile, time
+import datetime as dt, hashlib, json, os, pwd, re, shutil, sqlite3, subprocess, tarfile, tempfile, time
 if os.geteuid()!=0:raise SystemExit('Ejecutar como root')
 os.umask(0o077)
 base=Path('/var/backups/fox-recovery')
 base.mkdir(parents=True,exist_ok=True);base.chmod(0o700)
 stamp=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 inventory=[]
+EXPECTED_DBS=tuple(map(Path,('/var/lib/fox-ask-jeeves/state.sqlite','/var/lib/fox-ask-jeeves/archive/records.sqlite','/var/lib/fox-guild/guild.sqlite')))
+def effective_path(unit,key,default=None):
+    pid=subprocess.check_output(['systemctl','show',unit,'-p','MainPID','--value'],text=True).strip()
+    if not pid.isdigit() or int(pid)==0:raise ValueError(f'{unit}: no proceso activo; no se puede confirmar la ruta')
+    raw=Path(f'/proc/{pid}/environ').read_bytes().split(b'\0')
+    values=[x.split(b'=',1)[1].decode() for x in raw if x.startswith(key.encode()+b'=')]
+    if len(values)>1:raise ValueError(f'{unit}: configuración ambigua')
+    value=values[0] if values else default
+    if not value or not Path(value).is_absolute():raise ValueError(f'{unit}: ruta no comprobada')
+    return Path(value)
+def require_db_paths():
+    state=effective_path('fox-ask-jeeves-api','FOX_STATE','/var/lib/fox-ask-jeeves')
+    guild=effective_path('fox-guild','GUILD_DB')
+    actual=(state/'state.sqlite',state/'archive/records.sqlite',guild)
+    if actual!=EXPECTED_DBS:raise ValueError('Rutas efectivas diferentes: revisar configuración antes de certificar la copia')
+    if any(not p.is_file() or p.is_symlink() for p in actual):raise ValueError('Falta una base obligatoria o es un enlace simbólico')
+    return actual
+def publisher_units():
+    operator=os.environ.get('SUDO_USER','')
+    if not operator or operator=='root':raise ValueError('Ejecutar con sudo desde la cuenta del publicador Git')
+    root=Path(pwd.getpwnam(operator).pw_dir)/'.config/systemd/user'
+    units=tuple(root/name for name in ('fox-git-publish.service','fox-git-publish.timer'))
+    if any(not p.is_file() or p.is_symlink() or p.resolve()!=p for p in units):raise ValueError('Faltan unidades regulares del publicador de usuario; revisar ubicación')
+    return units
+def verify_members(tar,paths):
+    for path in paths:
+        if not tar.getmember(str(path).lstrip('/')).isfile():raise ValueError('Miembro obligatorio no regular: '+str(path))
+    manifest=tar.extractfile('INVENTORY.json')
+    if manifest is None:raise ValueError('missing inventory')
+    data=json.load(manifest)
+    if set(data['requiredSqlite'])!=set(map(str,EXPECTED_DBS)):raise ValueError('Inventario SQLite incompleto')
+    if not all(str(path)+' (SQLite online backup verified)' in data['paths'] for path in EXPECTED_DBS):raise ValueError('No se acreditaron las tres SQLite')
+    if not set(map(str,paths)).issubset(set(data['requiredMembers'])):raise ValueError('Inventario de miembros incompleto')
+
 def listed(src):
     return src.exists() or src.is_symlink()
 def ignore(path,names):
@@ -29,7 +63,7 @@ def copy_path(src,stage):
     inventory.append(str(src))
 def sqlite_copy(src,stage):
     src=Path(src)
-    if not src.is_file():return
+    if not src.is_file():raise FileNotFoundError(str(src))
     if src.is_symlink():raise ValueError('unexpected SQLite symlink')
     dst=stage/src.relative_to('/');dst.parent.mkdir(parents=True,exist_ok=True)
     start=time.monotonic()
@@ -40,6 +74,12 @@ def sqlite_copy(src,stage):
         if new.execute('PRAGMA quick_check').fetchone()[0]!='ok':raise ValueError('SQLite backup damaged')
     dst.chmod(0o600)
     inventory.append(str(src)+' (SQLite online backup verified)')
+databases=require_db_paths()
+publisher=publisher_units()
+required_units=tuple(Path('/etc/systemd/system')/name for name in ('fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer'))
+for unit in required_units:
+    if not unit.is_file():raise FileNotFoundError(str(unit))
+required_members=(*databases,*publisher,*required_units)
 with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     stage=Path(tmp)/'tree';stage.mkdir()
     for path in ('/etc/fox-ask-jeeves','/opt/fox-ask-jeeves/0.2.0','/opt/fox-guild/production','/srv/www/fox.malapinta.es/guild-native-current','/usr/local/sbin/fox-noc'):
@@ -55,21 +95,24 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     for p in Path('/etc/nginx/conf.d').glob('*.conf'):
         if re.search(r'(?m)^\s*server_name\s+[^;\n]*(?:fox\.ask-jeeves\.pro|fox\.malapinta\.es)(?=\s|;)',p.read_text(errors='replace')):
             copy_path(p,stage)
-    for name in ('/var/lib/fox-ask-jeeves/state.sqlite','/var/lib/fox-ask-jeeves/archive/records.sqlite','/var/lib/fox-guild/guild.sqlite'):
-        sqlite_copy(name,stage)
+    for path in publisher:copy_path(path,stage)
+    for name in databases:sqlite_copy(name,stage)
+    for path in required_members:
+        if not (stage/path.relative_to('/')).is_file():raise ValueError('Falta miembro obligatorio: '+str(path))
     # No raw temporary downloads; Git public snapshots are regenerated from the data branch.
-    (stage/'INVENTORY.json').write_text(json.dumps({'generatedAt':stamp,'paths':inventory,'note':'PRIVATE; TLS certificates, SSH keys, operator Git checkout and unrelated services excluded. Restore TLS and host-specific prerequisites separately.'},ensure_ascii=False,indent=2)+'\n')
+    (stage/'INVENTORY.json').write_text(json.dumps({'generatedAt':stamp,'paths':inventory,'requiredSqlite':list(map(str,databases)),'requiredMembers':list(map(str,required_members)),'note':'PRIVATE; TLS certificates, SSH keys, operator Git checkout and unrelated services excluded. Restore TLS and host-specific prerequisites separately.'},ensure_ascii=False,indent=2)+'\n')
     out=base/f'FOX-private-{stamp}.tar.gz'
     fd=os.open(out,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd)
     try:
         with tarfile.open(out,'w:gz') as tar:
             for x in sorted(stage.iterdir()):tar.add(x,arcname=x.name,recursive=True)
         with tarfile.open(out,'r:gz') as tar:
-            if not any(m.name=='INVENTORY.json' for m in tar):raise ValueError('missing inventory')
+            verify_members(tar,required_members)
         with out.open('rb') as f:sha=hashlib.file_digest(f,'sha256').hexdigest()
         h=out.with_suffix(out.suffix+'.sha256')
         h.write_text(f'{sha}  {out.name}\n')
         print('COPIA PRIVADA VERIFICADA:',out)
+        print('Tres SQLite y unidades del publicador incluidas; restauración integral aún no ensayada.')
         print('Conservar cifrada fuera de Camelot; no subir a Git.')
     except BaseException:
         out.unlink(missing_ok=True);raise

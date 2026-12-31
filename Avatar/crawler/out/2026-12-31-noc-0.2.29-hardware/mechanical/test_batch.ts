@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {compileMechanical,type MechanicalMap} from './mechanical-intelligence.ts';
+import {interpretMechanical as original} from './original-interpreter.ts';
+const hash=(data:string|Buffer)=>createHash('sha256').update(data).digest('hex');
+const map=JSON.parse(readFileSync(new URL('../data/fox-mechanical-map-v1.6.json',import.meta.url),'utf8')) as MechanicalMap;
+const names=Object.keys(map.labels).concat(Object.keys(map.candidateTags));
+const base={inputCommit:'a'.repeat(40),recordId:'b'.repeat(64),rowSha256:'c'.repeat(64)};
+const rows=Array.from({length:2000},(_,i)=>{
+ const tags=Array.from({length:5},(_,j)=>names[(i*73+j*37)%names.length]);
+ return {...base,recordId:hash(String(i)),tags,tagEvidence:Object.fromEntries(tags.map((x,j)=>[x,[j%2?'source-registry:example':'lexical:title:'+x]]))};
+});
+const compiled=compileMechanical(map);
+for(const row of rows.slice(0,100)) assert.deepEqual(compiled(row),original(map,row));
+const start=performance.now();const first=rows.map(compiled);const elapsed=performance.now()-start;
+assert.deepEqual(rows.map(compiled),first);
+const snapshot=structuredClone(map);snapshot.branches['hw-memoria-volatil'].anchor='control-riesgo';
+assert.throws(()=>compileMechanical(snapshot));
+const mutable=structuredClone(map);const fn=compileMechanical(mutable);const expected=fn(rows[0]);mutable.branches={};assert.deepEqual(fn(rows[0]),expected);
+console.log('PASS: 100 original comparisons; 2000 deterministic repeated results; snapshot isolation; invalid map rejected; compiled '+elapsed.toFixed(1)+'ms / 2000 synthetic rows.');

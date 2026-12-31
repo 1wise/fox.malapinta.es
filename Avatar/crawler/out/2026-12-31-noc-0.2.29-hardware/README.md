@@ -1,0 +1,5 @@
+# FOX NOC 0.2.29 · Mechanical Intelligence
+Activación aprobada de las 40 etiquetas específicas de hardware. Conserva los 140 IDs, términos y reglas anteriores; 180 activos, 12 grupos, 48 ramas, 67 conexiones. Las 40 propuestas históricas v1.4 permanecen pendientes.
+Alias completos y contextuales: no GPT, UPS, RAM, ECC, SMART, RAS, SOC, SAS o DMA ambiguos aislados. No se deduce daño o producto por editor. Etiquetas de navegación, no evidencia acreditada de juego. Los hashes de los documentos de origen permanecen inmutables.
+El índice histórico usa la nueva generación y se completa automáticamente desde los registros locales, sin consultas a fuentes. Los recuentos históricos son parciales hasta finalizar; no se elimina ni descarga ninguna ficha. No parar ni reiniciar las VMs. El RAG v1 permanece separado de la nueva selección de hardware.
+Instalación en Camelot desde 0.2.28 exacta; preflight, pruebas, copia y reversión. Trabaja en /srv y no modifica permisos de fuentes ni publicación de datos restringidos.

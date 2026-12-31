@@ -1,0 +1,14 @@
+{
+  "schema": "fox.mechanical-derivation.v1",
+  "version": "1.6.0",
+  "status": "active_contextual",
+  "fileSha256": {
+    "data/fox-mechanical-map-v1.6.json": "7d7310d5a6a7f0fc87fde1da918d7a5ba3d7f55b289ee6900a8c4aa7fa6cd95d",
+    "data/tag-rules.json": "4811fbdceaf8861b62a7a5f5090c5bad640f17463aad34d92a4bd81b228204c9",
+    "data/rag-tags-v1.3.json": "45fe7eef1af5796a8921c7795a0e247aa40fc4c98528855954ab30c10ddd7b9f",
+    "mechanical/mechanical-intelligence.ts": "abe203bfd6b3a39b5223365a11b43455092b5e5aff07c0fd2c1b373d05434432"
+  },
+  "taxonomyConfigurationSha256": "c2313f1236d7c299020f43d2b322791255058ae3a0264806e4667a4ea20f2995",
+  "mapSha256": "dcfc224b00f3cdf61ca26dad920467b21f12e44e50e74f1e3d22859ab64ead35",
+  "reusePolicy": "recordId + rowSha256 + digest of canonical tags and tagEvidence + derivation manifest SHA256; when inputCommit changes, reattach verified new provenance, never reuse stale source references. Changed derivation means recompute affected result; when impact cannot be proven, recompute shard. No automatic promotion to verified fact."
+}

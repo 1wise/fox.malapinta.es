@@ -1,0 +1,1394 @@
+{
+  "version": "1.6.0",
+  "attribution": "Vocabulario Avatar 1.3; reglas multilingües originales AlaWise / FOX, CC BY 4.0 para aportaciones propias.",
+  "rules": [
+    {
+      "id": "PostQuantum",
+      "aliases": [
+        "post quantum",
+        "postquantum",
+        "postcuántica",
+        "postcuantica",
+        "poscuántica",
+        "post quantique",
+        "postquantique",
+        "postquàntica",
+        "quantum resistant",
+        "pqc"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "HNDL",
+      "aliases": [
+        "hndl",
+        "harvest now decrypt later",
+        "collect now decrypt later",
+        "capturar ahora descifrar después",
+        "collecter maintenant déchiffrer plus tard"
+      ],
+      "implies": [
+        "PostQuantum",
+        "criptografia"
+      ]
+    },
+    {
+      "id": "criptoagilidad",
+      "aliases": [
+        "crypto agility",
+        "cryptoagility",
+        "criptoagilidad",
+        "agilité cryptographique",
+        "agilitat criptogràfica"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "criptografia",
+      "aliases": [
+        "cryptography",
+        "cryptographie",
+        "criptografía",
+        "criptografia",
+        "tls",
+        "ssl",
+        "encryption",
+        "chiffrement",
+        "cifrado",
+        "xifrat"
+      ],
+      "implies": []
+    },
+    {
+      "id": "certificados",
+      "aliases": [
+        "certificate authority",
+        "digital certificate",
+        "certificat numérique",
+        "certificado digital",
+        "certificat digital",
+        "let s encrypt",
+        "letsencrypt",
+        "x509",
+        "x 509"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "confidencialidad",
+      "aliases": [
+        "confidentiality",
+        "confidentialité",
+        "confidencialidad",
+        "confidencialitat"
+      ],
+      "implies": []
+    },
+    {
+      "id": "derechos-digitales",
+      "aliases": [
+        "digital rights",
+        "droits numériques",
+        "derechos digitales",
+        "drets digitals"
+      ],
+      "implies": []
+    },
+    {
+      "id": "gobernanza-digital",
+      "aliases": [
+        "digital governance",
+        "gouvernance numérique",
+        "gobernanza digital",
+        "governança digital",
+        "global digital compact",
+        "pacte numérique mondial"
+      ],
+      "implies": []
+    },
+    {
+      "id": "desarrollo-sostenible",
+      "aliases": [
+        "sustainable development",
+        "développement durable",
+        "desarrollo sostenible",
+        "desenvolupament sostenible"
+      ],
+      "implies": []
+    },
+    {
+      "id": "ia-responsable",
+      "aliases": [
+        "responsible ai",
+        "responsible artificial intelligence",
+        "ia responsable",
+        "intelligence artificielle responsable",
+        "ai governance",
+        "gouvernance de l ia"
+      ],
+      "implies": []
+    },
+    {
+      "id": "privacidad",
+      "aliases": [
+        "privacy",
+        "vie privée",
+        "privacidad",
+        "privadesa",
+        "data protection",
+        "protection des données",
+        "protección de datos",
+        "protecció de dades"
+      ],
+      "implies": []
+    },
+    {
+      "id": "software-libre",
+      "aliases": [
+        "free software",
+        "logiciel libre",
+        "software libre",
+        "programari lliure",
+        "open source"
+      ],
+      "implies": []
+    },
+    {
+      "id": "linux",
+      "aliases": [
+        "linux"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "kernel",
+      "aliases": [
+        "linux kernel",
+        "kernel linux",
+        "noyau linux",
+        "núcleo linux",
+        "kernel"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "debian",
+      "aliases": [
+        "debian"
+      ],
+      "implies": [
+        "linux",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "redhat",
+      "aliases": [
+        "red hat",
+        "redhat",
+        "rhel"
+      ],
+      "implies": [
+        "linux",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "intel",
+      "aliases": [
+        "intel"
+      ],
+      "implies": [
+        "hardware",
+        "silicio"
+      ]
+    },
+    {
+      "id": "amd",
+      "aliases": [
+        "amd",
+        "advanced micro devices"
+      ],
+      "implies": [
+        "hardware",
+        "silicio"
+      ]
+    },
+    {
+      "id": "arm",
+      "aliases": [
+        "arm architecture",
+        "architecture arm",
+        "arm cortex",
+        "arm64",
+        "aarch64"
+      ],
+      "implies": [
+        "hardware",
+        "silicio"
+      ]
+    },
+    {
+      "id": "x86",
+      "aliases": [
+        "x86",
+        "x86 64",
+        "amd64"
+      ],
+      "implies": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "firmware",
+      "aliases": [
+        "firmware",
+        "microcode",
+        "microcódigo",
+        "micrologiciel",
+        "microprogramari"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "gpu",
+      "aliases": [
+        "gpu",
+        "graphics processing unit",
+        "procesador gráfico"
+      ],
+      "implies": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "oracle",
+      "aliases": [
+        "oracle"
+      ],
+      "implies": []
+    },
+    {
+      "id": "mongodb",
+      "aliases": [
+        "mongodb"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "aliases": [
+        "postgresql",
+        "postgres"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "mysql",
+      "aliases": [
+        "mysql"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "mariadb",
+      "aliases": [
+        "mariadb"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "bases-de-datos",
+      "aliases": [
+        "database",
+        "databases",
+        "base de données",
+        "bases de données",
+        "base de datos",
+        "bases de datos",
+        "base de dades",
+        "bases de dades"
+      ],
+      "implies": [
+        "datos"
+      ]
+    },
+    {
+      "id": "openssl",
+      "aliases": [
+        "openssl"
+      ],
+      "implies": [
+        "criptografia"
+      ]
+    },
+    {
+      "id": "openssh",
+      "aliases": [
+        "openssh"
+      ],
+      "implies": [
+        "acceso"
+      ]
+    },
+    {
+      "id": "nginx",
+      "aliases": [
+        "nginx"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ],
+      "implies": [
+        "sistemas",
+        "contenedores"
+      ]
+    },
+    {
+      "id": "virtualizacion",
+      "aliases": [
+        "virtualization",
+        "virtualisation",
+        "virtualización",
+        "virtualització",
+        "hypervisor",
+        "hyperviseur",
+        "hipervisor"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "contenedores",
+      "aliases": [
+        "containers",
+        "conteneurs",
+        "contenedores",
+        "contenidors",
+        "podman",
+        "docker"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "respaldo",
+      "aliases": [
+        "backup",
+        "backups",
+        "sauvegarde",
+        "copias de seguridad",
+        "copia de seguridad",
+        "còpia de seguretat"
+      ],
+      "implies": [
+        "datos",
+        "continuidad"
+      ]
+    },
+    {
+      "id": "autenticacion",
+      "aliases": [
+        "authentication",
+        "authentification",
+        "autenticación",
+        "autenticació",
+        "mfa",
+        "multifactor"
+      ],
+      "implies": [
+        "acceso"
+      ]
+    },
+    {
+      "id": "identidad",
+      "aliases": [
+        "digital identity",
+        "identité numérique",
+        "identidad digital",
+        "identitat digital"
+      ],
+      "implies": []
+    },
+    {
+      "id": "gestion-parches",
+      "aliases": [
+        "security update",
+        "security updates",
+        "mise à jour de sécurité",
+        "actualización de seguridad",
+        "patch management",
+        "gestión de parches",
+        "correctif de sécurité"
+      ],
+      "implies": [
+        "actualizaciones"
+      ]
+    },
+    {
+      "id": "denegacion-servicio",
+      "aliases": [
+        "denial of service",
+        "déni de service",
+        "denegación de servicio",
+        "denegació de servei",
+        "ddos"
+      ],
+      "implies": [
+        "riesgos",
+        "disponibilidad"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "aliases": [
+        "supply chain",
+        "chaîne d approvisionnement",
+        "cadena de suministro",
+        "cadena de subministrament"
+      ],
+      "implies": [
+        "dependencias",
+        "riesgos"
+      ]
+    },
+    {
+      "id": "red",
+      "aliases": [
+        "firewall",
+        "pare feu",
+        "cortafuegos",
+        "wireguard",
+        "network security",
+        "sécurité réseau",
+        "seguridad de red"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "metricas",
+      "aliases": [
+        "metrics",
+        "métriques",
+        "métricas",
+        "mètriques"
+      ],
+      "implies": [
+        "monitorizacion"
+      ]
+    },
+    {
+      "id": "registros",
+      "aliases": [
+        "audit log",
+        "logs",
+        "journaux d audit",
+        "registros de auditoría",
+        "registres d auditoria"
+      ],
+      "implies": [
+        "monitorizacion"
+      ]
+    },
+    {
+      "id": "integridad",
+      "aliases": [
+        "data integrity",
+        "intégrité des données",
+        "integridad de datos",
+        "integritat de dades"
+      ],
+      "implies": [
+        "datos"
+      ]
+    },
+    {
+      "id": "continuidad",
+      "aliases": [
+        "business continuity",
+        "continuité d activité",
+        "continuidad del negocio",
+        "continuïtat del negoci"
+      ],
+      "implies": [
+        "riesgos"
+      ]
+    },
+    {
+      "id": "esquemas-datos",
+      "aliases": [
+        "esquema de datos",
+        "data schema",
+        "database schema",
+        "schéma de données",
+        "esquema de dades"
+      ],
+      "implies": [
+        "datos",
+        "bases-de-datos"
+      ]
+    },
+    {
+      "id": "redundancia",
+      "aliases": [
+        "redundancia",
+        "redundancy",
+        "redondance",
+        "redundància",
+        "failover"
+      ],
+      "implies": [
+        "sistemas",
+        "disponibilidad"
+      ]
+    },
+    {
+      "id": "arranque",
+      "aliases": [
+        "arranque",
+        "bootloader",
+        "proceso de arranque",
+        "démarrage",
+        "arrencada"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "retencion",
+      "aliases": [
+        "retención de logs",
+        "log retention",
+        "retención de registros",
+        "rétention des journaux",
+        "retenció de registres"
+      ],
+      "implies": [
+        "monitorizacion",
+        "registros"
+      ]
+    },
+    {
+      "id": "observabilidad",
+      "aliases": [
+        "observabilidad",
+        "observability",
+        "observabilité",
+        "observabilitat",
+        "dashboard"
+      ],
+      "implies": [
+        "monitorizacion",
+        "metricas"
+      ]
+    },
+    {
+      "id": "anomalias",
+      "aliases": [
+        "anomalía",
+        "anomalies",
+        "anomalie",
+        "anomalies",
+        "evento anómalo",
+        "anomalous event"
+      ],
+      "implies": [
+        "monitorizacion"
+      ]
+    },
+    {
+      "id": "evaluacion-impacto",
+      "aliases": [
+        "evaluación de impacto",
+        "impact assessment",
+        "évaluation d’impact",
+        "avaluació d’impacte"
+      ],
+      "implies": [
+        "riesgos"
+      ]
+    },
+    {
+      "id": "dependencia-critica",
+      "aliases": [
+        "dependencia de alto riesgo",
+        "dependencia crítica",
+        "critical dependency",
+        "dépendance critique",
+        "dependència crítica"
+      ],
+      "implies": [
+        "riesgos",
+        "dependencias"
+      ]
+    },
+    {
+      "id": "remediacion",
+      "aliases": [
+        "remediación",
+        "remediation",
+        "remédiation",
+        "remediació",
+        "mitigation plan"
+      ],
+      "implies": [
+        "riesgos",
+        "control"
+      ]
+    },
+    {
+      "id": "priorizacion",
+      "aliases": [
+        "priorización",
+        "prioritization",
+        "priorisation",
+        "priorització",
+        "triaje",
+        "triage"
+      ],
+      "implies": [
+        "riesgos"
+      ]
+    },
+    {
+      "id": "systemd",
+      "aliases": [
+        "systemd",
+        "systemctl"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "journald",
+      "aliases": [
+        "journald",
+        "journalctl"
+      ],
+      "implies": [
+        "monitorizacion",
+        "registros"
+      ]
+    },
+    {
+      "id": "rsync",
+      "aliases": [
+        "rsync"
+      ],
+      "implies": [
+        "datos",
+        "respaldo"
+      ]
+    },
+    {
+      "id": "grub",
+      "aliases": [
+        "grub",
+        "grub2"
+      ],
+      "implies": [
+        "arranque",
+        "sistemas"
+      ]
+    },
+    {
+      "id": "glibc",
+      "aliases": [
+        "glibc",
+        "gnu libc"
+      ],
+      "implies": [
+        "sistemas",
+        "dependencias"
+      ]
+    },
+    {
+      "id": "sudo",
+      "aliases": [
+        "sudo"
+      ],
+      "implies": [
+        "sistemas",
+        "acceso"
+      ]
+    },
+    {
+      "id": "fail2ban",
+      "aliases": [
+        "fail2ban"
+      ],
+      "implies": [
+        "monitorizacion",
+        "acceso"
+      ]
+    },
+    {
+      "id": "auditd",
+      "aliases": [
+        "auditd",
+        "auditctl",
+        "ausearch"
+      ],
+      "implies": [
+        "monitorizacion",
+        "registros"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "aliases": [
+        "prometheus",
+        "node exporter"
+      ],
+      "implies": [
+        "monitorizacion",
+        "metricas"
+      ]
+    },
+    {
+      "id": "cron",
+      "aliases": [
+        "cron",
+        "crond",
+        "systemd timer",
+        "cron timer",
+        "cron timers"
+      ],
+      "implies": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "selinux",
+      "aliases": [
+        "selinux",
+        "security enhanced linux"
+      ],
+      "implies": [
+        "sistemas",
+        "control"
+      ]
+    },
+    {
+      "id": "nftables",
+      "aliases": [
+        "nftables"
+      ],
+      "implies": [
+        "red",
+        "control"
+      ]
+    },
+    {
+      "id": "pam",
+      "aliases": [
+        "pam",
+        "pluggable authentication modules"
+      ],
+      "implies": [
+        "autenticacion",
+        "acceso"
+      ]
+    },
+    {
+      "id": "certbot",
+      "aliases": [
+        "certbot"
+      ],
+      "implies": [
+        "criptografia",
+        "certificados"
+      ]
+    },
+    {
+      "id": "wireguard",
+      "aliases": [
+        "wireguard"
+      ],
+      "implies": [
+        "red"
+      ]
+    },
+    {
+      "id": "cifrado",
+      "aliases": [
+        "cifrado",
+        "encryption",
+        "chiffrement",
+        "xifrat"
+      ],
+      "implies": [
+        "criptografia",
+        "confidencialidad"
+      ]
+    },
+    {
+      "id": "sistemas-archivos",
+      "aliases": [
+        "sistema de archivos",
+        "filesystem",
+        "file system",
+        "système de fichiers",
+        "sistema de fitxers",
+        "btrfs",
+        "ext4",
+        "xfs"
+      ],
+      "implies": [
+        "sistemas",
+        "datos"
+      ]
+    },
+    {
+      "id": "paquetes",
+      "aliases": [
+        "paquete",
+        "package",
+        "paquet",
+        "rpm",
+        "apk",
+        "dpkg"
+      ],
+      "implies": [
+        "sistemas",
+        "mantenimiento"
+      ]
+    },
+    {
+      "id": "lectura-critica",
+      "aliases": [
+        "lectura crítica",
+        "critical reading",
+        "lecture critique",
+        "lectura crítica"
+      ],
+      "implies": [
+        "formacion"
+      ]
+    },
+    {
+      "id": "evidencia",
+      "aliases": [
+        "evidencia verificable",
+        "verifiable evidence",
+        "preuve vérifiable",
+        "evidència verificable"
+      ],
+      "implies": [
+        "trazabilidad"
+      ]
+    },
+    {
+      "id": "restauracion",
+      "aliases": [
+        "prueba de restauración",
+        "restore test",
+        "test de restauration",
+        "prova de restauració"
+      ],
+      "implies": [
+        "respaldo",
+        "continuidad"
+      ]
+    },
+    {
+      "id": "memoria-volatil",
+      "aliases": [
+        "DRAM",
+        "SRAM",
+        "DDR memory",
+        "RAM module",
+        "RAM memory",
+        "memoria RAM",
+        "memoria volátil",
+        "mémoire vive",
+        "volatile memory"
+      ],
+      "implies": []
+    },
+    {
+      "id": "memoria-persistente",
+      "aliases": [
+        "EEPROM",
+        "eMMC",
+        "nonvolatile memory",
+        "non-volatile memory",
+        "flash memory",
+        "flash storage",
+        "ROM memory",
+        "read only memory",
+        "memoria flash",
+        "memoria no volátil"
+      ],
+      "implies": []
+    },
+    {
+      "id": "vram",
+      "aliases": [
+        "VRAM",
+        "video RAM",
+        "graphics memory",
+        "video memory",
+        "memoria de vídeo"
+      ],
+      "implies": []
+    },
+    {
+      "id": "swap",
+      "aliases": [
+        "swap space",
+        "swap partition",
+        "swap file",
+        "swapfile",
+        "pagefile",
+        "memory paging",
+        "espacio swap",
+        "partición swap"
+      ],
+      "implies": []
+    },
+    {
+      "id": "particiones",
+      "aliases": [
+        "partition table",
+        "disk partition",
+        "GPT partition",
+        "MBR partition",
+        "GUID partition table",
+        "master boot record",
+        "partición de disco",
+        "tabla de particiones",
+        "partition de disque"
+      ],
+      "implies": []
+    },
+    {
+      "id": "volumenes",
+      "aliases": [
+        "logical volume",
+        "LVM volume",
+        "physical volume",
+        "volume group",
+        "mount point",
+        "volumen lógico",
+        "punto de montaje"
+      ],
+      "implies": []
+    },
+    {
+      "id": "ecc",
+      "aliases": [
+        "ECC memory",
+        "memoria ECC",
+        "ECC RAM",
+        "ECC DRAM",
+        "memory error correction",
+        "error correcting memory"
+      ],
+      "implies": []
+    },
+    {
+      "id": "checksum",
+      "aliases": [
+        "checksum",
+        "checksums",
+        "block checksum",
+        "suma de comprobación",
+        "somme de contrôle"
+      ],
+      "implies": []
+    },
+    {
+      "id": "io-almacenamiento",
+      "aliases": [
+        "storage I/O",
+        "disk I/O",
+        "I/O queue",
+        "disk latency",
+        "storage latency",
+        "latencia de disco",
+        "cola de E/S"
+      ],
+      "implies": []
+    },
+    {
+      "id": "sanitizacion-medios",
+      "aliases": [
+        "media sanitization",
+        "media sanitisation",
+        "storage sanitization",
+        "secure erase",
+        "disk sanitization",
+        "borrado seguro de disco",
+        "saneamiento de medios"
+      ],
+      "implies": []
+    },
+    {
+      "id": "cpu",
+      "aliases": [
+        "CPU",
+        "central processing unit",
+        "CPU microarchitecture",
+        "procesador central",
+        "procesador x86",
+        "procesador ARM"
+      ],
+      "implies": []
+    },
+    {
+      "id": "soc",
+      "aliases": [
+        "system on chip",
+        "system-on-chip",
+        "SoC processor",
+        "SoC firmware",
+        "SoC chipset",
+        "système sur puce",
+        "sistema en un chip"
+      ],
+      "implies": []
+    },
+    {
+      "id": "risc-v",
+      "aliases": [
+        "RISC-V",
+        "RISCV"
+      ],
+      "implies": []
+    },
+    {
+      "id": "npu",
+      "aliases": [
+        "neural processing unit",
+        "NPU accelerator",
+        "NPU firmware",
+        "NPU driver",
+        "unidad de procesamiento neuronal"
+      ],
+      "implies": []
+    },
+    {
+      "id": "numa",
+      "aliases": [
+        "NUMA",
+        "non-uniform memory access",
+        "acceso no uniforme a memoria"
+      ],
+      "implies": []
+    },
+    {
+      "id": "chipset",
+      "aliases": [
+        "chipset",
+        "memory controller",
+        "controlador de memoria",
+        "conjunto de chips"
+      ],
+      "implies": []
+    },
+    {
+      "id": "uefi",
+      "aliases": [
+        "UEFI",
+        "BIOS firmware",
+        "system BIOS",
+        "BIOS update",
+        "boot firmware",
+        "firmware de arranque"
+      ],
+      "implies": []
+    },
+    {
+      "id": "microcodigo",
+      "aliases": [
+        "microcode",
+        "microcódigo",
+        "microcode update",
+        "mise à jour du microcode"
+      ],
+      "implies": []
+    },
+    {
+      "id": "tpm",
+      "aliases": [
+        "trusted platform module",
+        "TPM firmware",
+        "TPM chip",
+        "TPM 2.0",
+        "módulo de plataforma segura"
+      ],
+      "implies": []
+    },
+    {
+      "id": "acpi",
+      "aliases": [
+        "ACPI",
+        "advanced configuration and power interface"
+      ],
+      "implies": []
+    },
+    {
+      "id": "nvme",
+      "aliases": [
+        "NVMe",
+        "NVM Express"
+      ],
+      "implies": []
+    },
+    {
+      "id": "sata-sas",
+      "aliases": [
+        "SATA",
+        "serial attached SCSI",
+        "SAS disk",
+        "SAS drive",
+        "SAS controller",
+        "serial ATA"
+      ],
+      "implies": []
+    },
+    {
+      "id": "raid",
+      "aliases": [
+        "RAID array",
+        "RAID controller",
+        "RAID volume",
+        "software RAID",
+        "hardware RAID",
+        "RAID disk",
+        "disk array",
+        "matriz RAID",
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6",
+        "RAID 10"
+      ],
+      "implies": []
+    },
+    {
+      "id": "energia",
+      "aliases": [
+        "power supply",
+        "power consumption",
+        "power supply unit",
+        "electric power",
+        "consumo eléctrico",
+        "fuente de alimentación"
+      ],
+      "implies": []
+    },
+    {
+      "id": "refrigeracion",
+      "aliases": [
+        "cooling fan",
+        "heatsink",
+        "heat sink",
+        "thermal sensor",
+        "thermal management",
+        "ventilador de refrigeración",
+        "disipador térmico"
+      ],
+      "implies": []
+    },
+    {
+      "id": "pcie",
+      "aliases": [
+        "PCIe",
+        "PCI Express"
+      ],
+      "implies": []
+    },
+    {
+      "id": "usb",
+      "aliases": [
+        "USB",
+        "Universal Serial Bus"
+      ],
+      "implies": []
+    },
+    {
+      "id": "nic",
+      "aliases": [
+        "network interface card",
+        "network interface controller",
+        "NIC driver",
+        "NIC firmware",
+        "virtual NIC",
+        "tarjeta de red",
+        "carte réseau"
+      ],
+      "implies": []
+    },
+    {
+      "id": "sensores",
+      "aliases": [
+        "thermal sensor",
+        "voltage sensor",
+        "fan RPM",
+        "temperature sensor",
+        "sensor físico",
+        "sensor térmico",
+        "sensor de voltaje"
+      ],
+      "implies": []
+    },
+    {
+      "id": "ras",
+      "aliases": [
+        "hardware RAS",
+        "reliability availability serviceability",
+        "reliability availability and serviceability"
+      ],
+      "implies": []
+    },
+    {
+      "id": "edac",
+      "aliases": [
+        "EDAC",
+        "error detection and correction subsystem",
+        "EDAC driver"
+      ],
+      "implies": []
+    },
+    {
+      "id": "smart-disco",
+      "aliases": [
+        "SMART disk",
+        "SMART drive",
+        "SMART attribute",
+        "SMART attributes",
+        "SMART data",
+        "S.M.A.R.T. disk",
+        "self monitoring analysis and reporting technology"
+      ],
+      "implies": []
+    },
+    {
+      "id": "desgaste-medios",
+      "aliases": [
+        "wear leveling",
+        "wear levelling",
+        "SSD endurance",
+        "terabytes written",
+        "SSD TBW",
+        "desgaste de SSD"
+      ],
+      "implies": []
+    },
+    {
+      "id": "throttling",
+      "aliases": [
+        "thermal throttling",
+        "power throttling",
+        "CPU throttling",
+        "limitación térmica"
+      ],
+      "implies": []
+    },
+    {
+      "id": "aer-pcie",
+      "aliases": [
+        "PCIe AER",
+        "PCI Express AER",
+        "PCIe advanced error reporting"
+      ],
+      "implies": []
+    },
+    {
+      "id": "bmc",
+      "aliases": [
+        "baseboard management controller",
+        "BMC firmware",
+        "BMC controller",
+        "BMC chip"
+      ],
+      "implies": []
+    },
+    {
+      "id": "iommu",
+      "aliases": [
+        "IOMMU",
+        "DMA remapping",
+        "I/O memory management unit",
+        "unidad de gestión de memoria de E/S"
+      ],
+      "implies": []
+    },
+    {
+      "id": "acceso-fisico",
+      "aliases": [
+        "physical access",
+        "tamper evidence",
+        "physical tampering",
+        "acceso físico",
+        "manipulación física",
+        "custodia física"
+      ],
+      "implies": []
+    },
+    {
+      "id": "obsolescencia",
+      "aliases": [
+        "end-of-life hardware",
+        "EOL hardware",
+        "hardware end of support",
+        "hardware end of life",
+        "fin de soporte de hardware",
+        "equipo sin soporte"
+      ],
+      "implies": []
+    },
+    {
+      "id": "ups",
+      "aliases": [
+        "uninterruptible power supply",
+        "UPS battery",
+        "UPS firmware",
+        "UPS power supply",
+        "sistema de alimentación ininterrumpida",
+        "sistema alimentación ininterrumpida",
+        "alimentación ininterrumpida"
+      ],
+      "implies": []
+    }
+  ]
+}

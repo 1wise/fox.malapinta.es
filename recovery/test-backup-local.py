@@ -15,12 +15,14 @@ with tempfile.TemporaryDirectory() as d:
     for name in ['/etc/nginx/conf.d','/opt/fox-ask-jeeves/0.2.0','/opt/fox-guild/production','/srv/www/fox.malapinta.es/guild-native-current']:
         (fs/name.lstrip('/')).mkdir(parents=True,exist_ok=True)
     s=source.replace("if os.geteuid()!=0:raise SystemExit('Ejecutar como root')","")
-    for prefix in ['/var/backups/fox-recovery','/var/lib/fox-ask-jeeves','/var/lib/fox-guild','/etc/fox-ask-jeeves','/etc/systemd/system','/etc/nginx/conf.d','/opt/fox-ask-jeeves','/opt/fox-guild','/srv/www/fox.malapinta.es','/usr/local/sbin/fox-noc']:
+    s=s.replace("if not work_volume.is_dir() or work_volume.stat().st_dev==Path('/').stat().st_dev:\n    raise SystemExit('/srv no está en un sistema de archivos separado de root; copia abortada')","# mount check simulated in fixture")
+    s=s.replace("Path('/srv')",f"Path({str(fs/'srv')!r})")
+    for prefix in ['/var/lib/fox-ask-jeeves','/var/lib/fox-guild','/etc/fox-ask-jeeves','/etc/systemd/system','/etc/nginx/conf.d','/opt/fox-ask-jeeves','/opt/fox-guild','/srv/www/fox.malapinta.es','/usr/local/sbin/fox-noc']:
         s=s.replace(prefix,str(fs)+prefix)
     s=s.replace('databases=require_db_paths()', 'databases=EXPECTED_DBS\nif any(not p.is_file() for p in databases):raise ValueError("missing")').replace('publisher=publisher_units()',f"publisher=tuple(Path({str(pub)!r})/name for name in ('fox-git-publish.service','fox-git-publish.timer'))")
     f=base/'test.py';f.write_text(s)
     p=subprocess.run([sys.executable,str(f)],capture_output=True,text=True);print(p.stdout,p.stderr);assert p.returncode==0
-    backup=next((fs/'var/backups/fox-recovery').glob('*.tar.gz'))
+    backup=next((fs/'srv/fox-recovery').glob('*.tar.gz'))
     with tarfile.open(backup) as t:
         inv=json.load(t.extractfile('INVENTORY.json'));assert len(inv['requiredSqlite'])==3;assert len(inv['requiredMembers'])==12
         for path in inv['requiredMembers']:assert t.getmember(path.lstrip('/')).isfile()

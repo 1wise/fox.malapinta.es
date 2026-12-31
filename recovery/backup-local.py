@@ -6,7 +6,11 @@ from pathlib import Path
 import datetime as dt, hashlib, json, os, pwd, re, shutil, sqlite3, subprocess, tarfile, tempfile, time
 if os.geteuid()!=0:raise SystemExit('Ejecutar como root')
 os.umask(0o077)
-base=Path('/var/backups/fox-recovery')
+work_volume=Path('/srv')
+if not work_volume.is_dir() or work_volume.stat().st_dev==Path('/').stat().st_dev:
+    raise SystemExit('/srv no está en un sistema de archivos separado de root; copia abortada')
+base=work_volume/'fox-recovery'
+if base.is_symlink():raise SystemExit('Destino de copia inesperado: enlace simbólico')
 base.mkdir(parents=True,exist_ok=True);base.chmod(0o700)
 stamp=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 inventory=[]

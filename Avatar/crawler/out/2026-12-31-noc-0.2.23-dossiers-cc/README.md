@@ -1,0 +1,12 @@
+# FOX NOC 0.2.23 · Dossiers documentales y edición CC
+31 diciembre 2026. Actualización desde 0.2.22; no altera motores, corpus, historial, top144 ni índices de etiquetas.
+- 24 dossiers activos en las ramas del árbol, muestras de publicaciones reales, archivo factual y referencias bibliográficas por coincidencias temáticas verificables. Son muestras didácticas, no incidentes locales ni causalidad. Las guías son enlaces con sus derechos; no se inventan secciones o extractos. Los campos de sección/extracto permanecen nulos hasta acreditar edición y permiso. La nube conecta etiquetas tecnológicas y temáticas con dossiers (24 ramas, 144 itinerarios conceptuales preservados).
+- Exportador público rechaza/omite explícitos registros de acceso privado, registrado o restringido. **El futuro sistema de cuentas debe conservar los documentos privados en un almacén independiente; nunca incorporarlos a la instantánea HTTP pública.** No se amplía ningún permiso. El modo habitual sigue exportando metadatos públicos autorizados, no cuerpos de alertas.
+- Selector del publicador de usuario `FOX_GIT_EDITION=public-metadata|cc-only|both`. Por defecto no cambia la publicación habitual. La edición CC filtra por lista exacta de licencia abierta y evidencia de fuente, no por la palabra CC; excluye documentos protegidos, licencia ND y fuentes no confirmadas. Incluye únicamente proyecciones CC0/CC BY/CC BY-SA de fuentes explícitamente admitidas, conserva sus avisos y excepciones; el archivo CC solo incluye Alpine. No convierte la base ajena a CC BY. La edición adicional se guarda en `feeds/fox-cc/current`, con manifiesto, conteos por corpus, fuentes, hashes, cortes upstream y licencia. `cc-only` deja intacto el anterior feed público; `both` conserva los dos.
+- Activar ambos (una vez instalada y probado el modo): crear `~/.config/systemd/user/fox-git-publish.service.d/96-edition.conf` con:
+```ini
+[Service]
+Environment=FOX_GIT_EDITION=both
+```
+Después `systemctl --user daemon-reload`. El próximo timer publica el corte nocturno. Para reservar Git solo a CC cambiar a `cc-only`. Nunca ejecutar dos publicadores simultáneos. No se activa automáticamente al instalar.
+- Instalador verifica huellas del release y base, ejecuta todas las pruebas, guarda respaldo de código en /srv, espera que el publicador esté inactivo (sin interrumpir trabajo), reinicia API y prueba los dos dominios. No modifica Nginx: usa las rutas 0.2.22 existentes.

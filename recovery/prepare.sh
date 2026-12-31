@@ -6,11 +6,11 @@ src=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 repo=$(git -C "$src" rev-parse --show-toplevel)
 dst=$1
 [[ ! -e "$dst" ]]
-(cd "$src" && sha256sum -c fox-noc-0.2.26-full.sha256)
+(cd "$src" && sha256sum -c fox-noc-0.2.29-full.sha256)
 mkdir -p "$dst"/{guild,noc,datos}
 # Do not copy working-tree modifications; recover from the exact checked-out commit.
 git -C "$repo" archive HEAD | tar --no-same-owner -xf - -C "$dst/guild"
-tar --no-same-owner -xzf "$src/fox-noc-0.2.26-full.tar.gz" -C "$dst/noc"
+tar --no-same-owner -xzf "$src/fox-noc-0.2.29-full.tar.gz" -C "$dst/noc"
 (cd "$dst/noc" && sha256sum -c SOURCE.sha256 >/dev/null)
 tmp=$(mktemp -d "$dst/.fetch-XXXXXX")
 trap 'rm -rf "$tmp"' EXIT

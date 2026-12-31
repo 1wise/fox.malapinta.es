@@ -1,0 +1,11 @@
+{
+  "schema": "fox.avatar.editorial-batch.v1",
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "taxonomy": "1.6.0",
+  "taxonomyConfigurationSha256": "c2313f1236d7c299020f43d2b322791255058ae3a0264806e4667a4ea20f2995",
+  "shard": "amd-security",
+  "recordsProcessed": 2,
+  "status": "validation_complete",
+  "generatedAt": "2026-12-31T23:20:00Z",
+  "notes": "Small reproducible validation shard. Proposals use only public metadata from fixed cut. Compatible with editorial-proposal.schema.json."
+}

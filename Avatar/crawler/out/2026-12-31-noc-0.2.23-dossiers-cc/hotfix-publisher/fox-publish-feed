@@ -1,0 +1,109 @@
+#!/usr/bin/env bash
+# Publisher is run by the repository operator, never by the crawler.
+set -euo pipefail
+[[ $# == 1 || $# == 2 ]]
+checkout=$(realpath "$1")
+action=${2:---prepare}
+edition=${FOX_GIT_EDITION:-public-metadata}
+case "$edition" in public-metadata|cc-only|both) ;; *) echo "Edición Git no reconocida" >&2;exit 1;; esac
+[[ "$action" == --prepare || "$action" == --publish ]]
+[[ $(git -C "$checkout" branch --show-current) == datos/fox-observatorio ]]
+origin=$(git -C "$checkout" remote get-url origin)
+case "$origin" in git@github.com:1wise/fox.malapinta.es.git|git@github.com:1wise/fox.malapinta.es|https://github.com/1wise/fox.malapinta.es.git|https://github.com/1wise/fox.malapinta.es) ;; *) echo 'Origen no autorizado' >&2;exit 1;; esac
+[[ -d "$checkout/.git" ]]
+exec 9>"$checkout/.git/fox-publish.lock"
+flock -n 9 || { echo 'Publicación FOX ya en curso' >&2;exit 1; }
+[[ -z $(git -C "$checkout" status --porcelain) ]] || { echo 'El checkout de datos contiene cambios sin confirmar' >&2;exit 1; }
+root=/var/lib/fox-ask-jeeves/git-feed
+snapshot=$(realpath "$root/current")
+[[ "$snapshot" == "$root"/snapshot-* && -d "$snapshot" ]]
+base=/opt/fox-ask-jeeves/0.2.0
+verify(){ (cd "$base" && "$base/.venv/bin/python" -m fox_crawler.git_feed --verify "$1"); }
+verify "$snapshot"
+# Verify optional archive before touching the clean checkout. A failed historical
+# export must not prevent publication of a valid live snapshot.
+archroot=/var/lib/fox-ask-jeeves/archive/git
+archived=''
+archive_verify(){ (cd "$base" && "$base/.venv/bin/python" -m fox_archive.archive verify "$1" >/dev/null); }
+if [[ -L "$archroot/current" ]]; then
+ candidate=$(realpath "$archroot/current")
+ if [[ "$candidate" == "$archroot"/snapshot-* && -d "$candidate" ]] && archive_verify "$candidate";then archived=$candidate
+ else echo 'Archivo histórico no verificable; conserva última edición Git' >&2;fi
+fi
+# A scheduled publish always fetches first; never force pushes or merges.
+git -C "$checkout" fetch origin datos/fox-observatorio
+git -C "$checkout" merge --ff-only FETCH_HEAD
+# Never include unrelated local commits in an automated push.
+if git -C "$checkout" log --format= --name-only FETCH_HEAD..HEAD | grep -vE '^(feeds/fox-observatorio/current/.*|feeds/fox-archivo/current/.*|feeds/fox-cc/current/.*|)$'; then
+ echo 'Hay commits locales ajenos a la alimentación FOX' >&2;exit 1
+fi
+gen=$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["generatedAt"])' "$snapshot/manifest.json")
+commit_publish(){
+ local label=$1
+ if ! git -C "$checkout" diff --cached --quiet;then git -C "$checkout" commit -m "FOX $label: instantánea $gen";fi
+ if [[ "$action" == --publish ]];then git -C "$checkout" push origin HEAD:refs/heads/datos/fox-observatorio;fi
+}
+if [[ "$edition" != cc-only ]];then
+for p in "$checkout/feeds" "$checkout/feeds/fox-observatorio" "$checkout/feeds/fox-observatorio/current"; do
+ [[ ! -L "$p" ]] || { echo 'Ruta de datos con enlace simbólico' >&2;exit 1; }
+done
+dest="$checkout/feeds/fox-observatorio/current"
+mkdir -p "$dest"
+# Only this generated subdirectory is synchronized; never touch code or editorial branch.
+rsync -a --delete "$snapshot/" "$dest/"
+verify "$dest"
+git -C "$checkout" add -- feeds/fox-observatorio/current
+# Optional immutable, public-safe historical shard snapshot, separate from live feed.
+if [[ -n "$archived" ]]; then
+ for p in "$checkout/feeds/fox-archivo" "$checkout/feeds/fox-archivo/current"; do
+   [[ ! -L "$p" ]] || { echo 'Ruta de archivo con enlace simbólico' >&2;exit 1; }
+ done
+ adest="$checkout/feeds/fox-archivo/current"
+ mkdir -p "$adest"
+ rsync -a --delete "$archived/" "$adest/"
+ archive_verify "$adest"
+ git -C "$checkout" add -- feeds/fox-archivo/current
+fi
+
+ # Commit/push the ordinary edition before attempting the optional CC edition.
+ commit_publish public-metadata
+fi
+if [[ "$edition" == public-metadata ]];then
+ [[ "$action" == --publish ]] || echo 'Commit local preparado. Para publicar, ejecutar con --publish.'
+ exit 0
+fi
+cc_skipped(){
+ echo "CC_OMITIDA: $1; conserva la última edición CC." >&2
+ if [[ "$edition" == cc-only ]];then exit 1;fi
+ exit 0
+}
+[[ -n "$archived" ]] || cc_skipped 'archivo histórico no verificable'
+cc_work=$(mktemp -d "$checkout/.git/fox-cc-XXXXXX") || cc_skipped 'no se pudo preparar área de trabajo'
+trap 'rm -rf -- "$cc_work"' EXIT
+if ! (cd "$base" && "$base/.venv/bin/python" -m fox_crawler.cc_edition --observatory "$snapshot" --archive "$archived" --output "$cc_work/edition");then
+ cc_skipped 'falló la construcción/verificación CC'
+fi
+for p in "$checkout/feeds" "$checkout/feeds/fox-cc" "$checkout/feeds/fox-cc/current";do
+ [[ ! -L "$p" ]] || cc_skipped 'ruta CC con enlace simbólico'
+done
+cdest="$checkout/feeds/fox-cc/current"
+mkdir -p "$(dirname "$cdest")" || cc_skipped 'no se pudo preparar destino CC'
+if [[ -e "$cdest" ]];then
+ [[ -d "$cdest" ]] || cc_skipped 'destino CC inesperado'
+ mv "$cdest" "$cc_work/previous" || cc_skipped 'no se pudo reservar edición anterior'
+fi
+# Rename within the same filesystem: the previous edition remains available for rollback.
+if ! mv "$cc_work/edition" "$cdest";then
+ if [[ -d "$cc_work/previous" ]];then mv "$cc_work/previous" "$cdest";fi
+ cc_skipped 'no se pudo reemplazar edición CC'
+fi
+if ! (cd "$base" && "$base/.venv/bin/python" -m fox_crawler.cc_edition --verify "$cdest") || ! git -C "$checkout" add -- feeds/fox-cc/current;then
+ # Restore only the generated subtree. Never touch ordinary data.
+ git -C "$checkout" reset --quiet HEAD -- feeds/fox-cc/current
+ mv "$cdest" "$cc_work/rejected"
+ if [[ -d "$cc_work/previous" ]];then mv "$cc_work/previous" "$cdest";fi
+ cc_skipped 'no se pudo acreditar la edición CC en Git'
+fi
+commit_publish cc-only
+echo 'EDICIÓN CC VERIFICADA'
+[[ "$action" == --publish ]] || echo 'Commit local preparado. Para publicar, ejecutar con --publish.'

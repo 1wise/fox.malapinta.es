@@ -97,7 +97,7 @@ def sqlite_copy(src,stage):
     inventory.append(str(src)+' (SQLite online backup verified)')
 databases=require_db_paths()
 publisher=publisher_units()
-required_units=tuple(Path('/etc/systemd/system')/name for name in ('fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer','fox-reference-index.service','fox-reference-index.timer','fox-reference-cache.service','fox-reference-cache.timer'))
+required_units=tuple(Path('/etc/systemd/system')/name for name in ('fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer','fox-reference-index.service','fox-reference-index.timer','fox-reference-cache.service','fox-reference-cache.timer','fox-bugzilla-cache.service','fox-bugzilla-cache.timer'))
 for unit in required_units:
     if not unit.is_file():raise FileNotFoundError(str(unit))
 mount_units=storage_mount_units()
@@ -114,7 +114,7 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     # Explicit service scope; excludes unrelated servers and the user's home/private SSH keys.
     units=Path('/etc/systemd/system')
     for p in sorted(units.iterdir()):
-        if re.fullmatch(r'fox-(?:ask-jeeves-(?:api|tick)|history-(?:tick|export|tags)|reference-(?:index|cache)|git-export|noc-models|guild)(?:\.service(?:\.d)?|\.timer)',p.name):
+        if re.fullmatch(r'fox-(?:ask-jeeves-(?:api|tick)|history-(?:tick|export|tags)|reference-(?:index|cache)|bugzilla-cache|git-export|noc-models|guild)(?:\.service(?:\.d)?|\.timer)',p.name):
             if p.is_symlink():
                 # Include the unit file contents, not a dangling package link.
                 d=stage/p.relative_to('/');d.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,d,follow_symlinks=True);inventory.append(str(p))
@@ -142,7 +142,7 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
         h.write_text(f'{sha}  {out.name}\n')
         print('COPIA PRIVADA VERIFICADA:',out)
         print('Tres SQLite y unidades del publicador incluidas; restauración integral aún no ensayada.')
-        print('Caché solicitudes CWE:', 'SQLite verificada' if cache_exists else 'aún no inicializada; no se acredita')
+        print('Caché solicitudes CWE/Bugzilla:', 'SQLite verificada' if cache_exists else 'aún no inicializada; no se acredita')
         print('Índice derivado de referencias: regenerable, no incluido.')
         print('Conservar cifrada fuera de Camelot; no subir a Git.')
     except BaseException:

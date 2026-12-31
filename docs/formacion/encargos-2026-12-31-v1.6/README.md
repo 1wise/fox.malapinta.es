@@ -1,0 +1,2 @@
+# FOX · encargos de fin de año, 31/12
+Avatar: propuesta editorial y razones de etiquetas. Ei: interpretación determinista y contrastes formativos. El mismo corte de datos debe estar verificado para ambos; el commit 3538094730e373aac467320766387c15a6b7cf16 se comprobó a las 16:31 CET y es anterior a los datos live, reemplazar por un nuevo corte confirmado si está disponible. No enviar automáticamente. El historial anterior de propuestas se conserva; estas instrucciones incorporan la decisión de Henri sobre etiquetas hardware y uso por lotes.

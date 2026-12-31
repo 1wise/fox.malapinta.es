@@ -1,17 +1,54 @@
-import hashlib,json,tempfile,unittest
+import asyncio,hashlib,json,tempfile,unittest
+from urllib.parse import urlsplit,urlencode
 from pathlib import Path
 from unittest.mock import patch
 from fox_crawler import rag,catedra_rag,api
-from fastapi.testclient import TestClient
 import model_web
+
+def asgi_get(path,params=None):
+    """Exercise the real ASGI route without httpx/httpx2 or external I/O."""
+    async def request():
+        u=urlsplit(path)
+        query=u.query
+        if params:query=('&'.join(x for x in (query,urlencode(params)) if x))
+        messages=[]
+        sent_request=False
+        async def receive():
+            nonlocal sent_request
+            if not sent_request:
+                sent_request=True
+                return {'type':'http.request','body':b'','more_body':False}
+            return {'type':'http.disconnect'}
+        async def send(message):
+            messages.append(message)
+        scope={'type':'http','asgi':{'version':'3.0','spec_version':'2.4'},
+               'http_version':'1.1','method':'GET','scheme':'http','path':u.path,
+               'raw_path':u.path.encode('ascii'),'query_string':query.encode('ascii'),
+               'root_path':'','headers':[(b'host',b'localhost')],
+               'client':('127.0.0.1',12345),'server':('localhost',80)}
+        await api.app(scope,receive,send)
+        starts=[m for m in messages if m['type']=='http.response.start']
+        assert len(starts)==1, messages
+        bodies=[m for m in messages if m['type']=='http.response.body']
+        assert bodies and not bodies[-1].get('more_body',False), messages
+        return starts[0]['status'],dict(starts[0]['headers']),b''.join(m.get('body',b'') for m in bodies)
+    return asyncio.run(request())
+
 class TestCatedra(unittest.TestCase):
     def test_parity(self):
-        for q,p,h,n in [('copia integridad','datos','bf39a55d79c57b55665a7f5739e7d7c8201f7fad0021b83938ce5b6ca8b682cb',55),
-                        ('HNDL','all','9d3bc74487cc24aa4f1051fdce1cb3c70f9ce73562ab5d6392417ef66e35e48b',3),
-                        ('kernel','sistemas','27d3e2558d7025185e6da2518c965f0bbead421edd9671f5e581fa86694bef53',15),
-                        ('','all','e2d6d30d4e546289aa13481e796f4888196b14e4db65d951f2634ad9fde2629d',369)]:
+        # Reproduce 0.2.26 ranking using an isolated fixture, not mutable
+        # production bibliography or historical snapshots.
+        lib={'publishers':[]}
+        atlas={'classification':'conceptual_not_observed','cards':[
+            {'codigo':'CRIT-001','title':'Copia integridad','tags':['datos','integridad'],'disciplina':'datos','scenario':'Copia local','evidence':'Registro'},
+            {'codigo':'LINUX-001','title':'Kernel y copia','tags':['sistemas','linux'],'disciplina':'sistemas','scenario':'Kernel local','focus':'respaldo'},
+            {'codigo':'CRIT-037','title':'HNDL','tags':['riesgos','PostQuantum'],'disciplina':'analisis_riesgos','scenario':'Hipótesis HNDL','closure':'Contrastar'}]}
+        for q,p,h,n in [('copia integridad','datos','f0d56f01cc1451cbf0c5b351b28964e0290e4e2304a0668e0c05c3429f967d7f',2),
+                        ('HNDL','all','b862899609a154ab607f0e55f2bd66c520f6b8ec305e9c07ca19e2e244b66325',1),
+                        ('kernel','sistemas','e08b23b4c1f2473edc1c54bb57e088ff04f5c0c3e0e66f911604a9e5c98c526f',1),
+                        ('','all','aa19f92dc2dd4e2da6c893ae3a17289d89ebd9f4eace0acb17592ee1f889bcf0',3)]:
             with patch.object(catedra_rag,'load',side_effect=AssertionError('default did not opt in')):
-                res=rag.pick(q,p,'all','','gemma')
+                res=rag.pick(q,p,'all','','gemma',lib=lib,atlas=atlas)
                 self.assertEqual((res['contextSha256'],res['matches']),(h,n))
                 self.assertNotIn('curriculum',res)
     def test_exact_and_sources(self):
@@ -49,7 +86,7 @@ class TestCatedra(unittest.TestCase):
             with patch.object(catedra_rag,'MAP',p):
                 with self.assertRaises(ValueError):rag.pick('','all','catedra','','gemma')
                 with patch.object(api,'current_or_none',return_value=None):
-                    self.assertEqual(TestClient(api.app).get('/rag-export.html?collection=catedra').status_code,400)
+                    self.assertEqual(asgi_get('/rag-export.html?collection=catedra')[0],400)
     def test_structural_validation_even_with_updated_pin(self):
         m=catedra_rag.load();m['disciplines'][0]['branches'][0]['steps'][0]['alert']='CRIT-999'
         with tempfile.TemporaryDirectory() as td:
@@ -62,10 +99,10 @@ class TestCatedra(unittest.TestCase):
                 with self.assertRaises(ValueError):catedra_rag.load()
     def test_endpoint(self):
         with patch.object(api,'current_or_none',side_effect=AssertionError('unnecessary snapshot')):
-            r=TestClient(api.app).get('/rag-export.html',params={'collection':'catedra','theme':'integridad-copia'})
-            self.assertEqual(r.status_code,200)
-            self.assertEqual(r.json()['entries'][0]['id'],'integridad-copia')
-            self.assertEqual(r.headers['cache-control'],'no-store')
+            status,headers,body=asgi_get('/rag-export.html',params={'collection':'catedra','theme':'integridad-copia'})
+            self.assertEqual(status,200)
+            self.assertEqual(json.loads(body)['entries'][0]['id'],'integridad-copia')
+            self.assertEqual(headers[b'cache-control'],b'no-store')
         self.assertIn('value="catedra"',rag.page())
         self.assertIs(model_web.rag.COLLECTIONS,rag.COLLECTIONS)
 if __name__=='__main__':unittest.main()

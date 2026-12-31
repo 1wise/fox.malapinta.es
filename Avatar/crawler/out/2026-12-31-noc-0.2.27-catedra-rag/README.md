@@ -6,3 +6,5 @@ En el Taller RAG elegir **Cátedra**, disciplina y subrama opcional. Si no se el
 Ruta de prueba, válida tras desplegar: `/rag-export.html?collection=catedra&theme=integridad-copia`. El export de una rama no necesita observatorio ni realiza consultas externas.
 
 Instalación en Camelot: aplicar `sudo bash apply.sh` desde este directorio. Se requiere 0.2.26 con huellas exactas; preflight y copia en /srv, reversión ante fallo de verificación, reinicia solo API y servicio modelos si activo. No modifica el generador privado o el contrato Puck/Mariane. No instalar hasta terminar las consultas activas del NOC.
+
+Preflight compatible con el entorno instalado: las pruebas HTTP ejercitan directamente ASGI, sin httpx/httpx2. No instalar paquetes adicionales.

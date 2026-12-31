@@ -1,0 +1,8 @@
+[Unit]
+Description=FOX cotejo documental a demanda, sin consultas duplicadas
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=11min
+Unit=fox-reference-cache.service
+[Install]
+WantedBy=timers.target

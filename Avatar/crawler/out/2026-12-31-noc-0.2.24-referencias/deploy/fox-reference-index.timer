@@ -1,0 +1,8 @@
+[Unit]
+Description=FOX indexación incremental de referencias
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=1min
+Unit=fox-reference-index.service
+[Install]
+WantedBy=timers.target

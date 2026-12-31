@@ -11,6 +11,9 @@ Una entrada para recuperar el conjunto completo del Guild y el observatorio FOX 
 | Datos actualizados automáticamente | [Último observatorio en la rama de datos](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-observatorio/current); [archivo histórico](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-archivo/current) (primer corte publicado el 31 de diciembre). El recuperador verifica ambas y la edición optativa CC, cuando esté publicada, sin mezclar ramas. |
 | Contenidos y servicios | [Guild](https://fox.malapinta.es/) · [NOC](https://fox.ask-jeeves.pro/) · [Archivo histórico](https://fox.ask-jeeves.pro/noc-archivo.html) · [Árboles formativos](https://fox.ask-jeeves.pro/noc-formacion.html) · [Nube de etiquetas](https://fox.ask-jeeves.pro/noc-etiquetas.html) · [Referencias y tendencias](https://fox.ask-jeeves.pro/noc-referencia.html) · [Juego FOX T42](https://fox.t42.pro/) · [Labyrinth](https://labyrinth.t42.pro/) · [Contacto](https://t42.pro/contacto/). Los proyectos periféricos tienen sus propios repositorios y despliegues. |
 
+## Cátedra FOX · mapa formativo
+[Guía aprobada, edición 1](docs/formacion/README.md) · [Mindmap editable](docs/formacion/fox-catedra-plano-v1.mm) · [Plano JSON compacto para RAG](docs/formacion/fox-catedra-map-v1.json). Cuatro disciplinas en dos ejes complementarios, 24 ramas, 144 itinerarios y 288 referencias originales. La guía no altera la versión de producción 0.2.26.
+
 ## Recuperación integral pública
 En una estación de trabajo o servidor nuevo, sin alterar una instalación activa:
 ```bash

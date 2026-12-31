@@ -1,0 +1,10 @@
+d86442841349de3da19a58d3e37d0e289533aa59a8918eed0f90ec94b78646c5  ./README.md
+27e194ee2e7df1bcf291e9e41e9fac396693cdeb8cdb02175be018aa1bac428b  ./apply.sh
+85c44cb3bfbd1a60e1b1507816dcb3399e968badacc3a061489b7629fec09750  ./base.sha256
+dcfc224b00f3cdf61ca26dad920467b21f12e44e50e74f1e3d22859ab64ead35  ./data/fox-catedra-navigation-v2.json
+b3ce5b2f5cff4e5aa3448c14eebda1254fd3b895ae381a9a046017701d97e76b  ./data/fox-mechanical-map-v1.6.json
+e58e6073b50bb208cf68ca9fced960640e588c2bb59d31579e61190d4a40f9e0  ./fox_crawler/api.py
+973acc824e672e4fe70a634fb003dbfd42722cc81351d72219ddd95a1204a108  ./fox_crawler/mechanical_map.py
+13b2689fab5641782d681d010864bc36ab524ec23a2da569b494e09b81d90013  ./fox_crawler/rag.py
+bec23113e3f29525e30e4032fb1c69dab0cf08a6c17228de9f6e1e46df9b9058  ./fox_crawler/tag_cloud.py
+896fb25ff95d01d040a5fb3902d7eb8ca2d429ceae5923ad4d8eb32ffa919e98  ./tests/test_mechanical_map.py

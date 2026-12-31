@@ -6,13 +6,13 @@ src=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 repo=$(git -C "$src" rev-parse --show-toplevel)
 dst=$1
 [[ ! -e "$dst" ]]
-(cd "$src" && sha256sum -c fox-noc-0.2.22-full.sha256)
+(cd "$src" && sha256sum -c fox-noc-0.2.23-full.sha256)
 mkdir -p "$dst"/{guild,noc,datos}
 # Do not copy working-tree modifications; recover from the exact checked-out commit.
 git -C "$repo" archive HEAD | tar --no-same-owner -xf - -C "$dst/guild"
-tar --no-same-owner -xzf "$src/fox-noc-0.2.22-full.tar.gz" -C "$dst/noc"
+tar --no-same-owner -xzf "$src/fox-noc-0.2.23-full.tar.gz" -C "$dst/noc"
 (cd "$dst/noc" && sha256sum -c SOURCE.sha256 >/dev/null)
-tmp=$(mktemp -d)
+tmp=$(mktemp -d "$dst/.fetch-XXXXXX")
 trap 'rm -rf "$tmp"' EXIT
 git -C "$tmp" init -q
 git -C "$tmp" remote add origin https://github.com/1wise/fox.malapinta.es.git
@@ -23,11 +23,11 @@ python3 - "$dst/datos/feeds" <<'PY'
 import hashlib,json,re,sys
 from pathlib import Path
 p=Path(sys.argv[1]);found=0
-for name in ('fox-observatorio','fox-archivo'):
+for name in ('fox-observatorio','fox-archivo','fox-cc'):
     directory=p/name/'current'
     if not directory.is_dir():
         if name=='fox-observatorio':raise SystemExit('Falta corte del observatorio')
-        print('Archivo histórico: aún no existe corte Git');continue
+        print(name,': aún no existe corte Git');continue
     expected={}
     for line in (directory/'MANIFEST.sha256').read_text().splitlines():
         m=re.fullmatch(r'([a-f0-9]{64})  ([a-zA-Z0-9_.-]+(?:/[a-zA-Z0-9_.-]+)*)',line)
@@ -41,7 +41,7 @@ for name in ('fox-observatorio','fox-archivo'):
         with (directory/f).open('rb') as source:
             if hashlib.file_digest(source,'sha256').hexdigest()!=want:raise ValueError('Huella '+f)
     d=json.loads((directory/'manifest.json').read_text())
-    print(name,'· corte',d.get('generatedAt'),'· referencias',d.get('recordCount',d.get('recordsCount')),'· integridad OK')
+    print(name,'· corte',d.get('generatedAt',d.get('upstream')),'· referencias',d.get('recordCount',d.get('recordsCount')),'· integridad OK')
     found+=1
 assert found
 PY

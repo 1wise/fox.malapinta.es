@@ -1,5 +1,5 @@
 # Fox Malapinta · IT Breach Intelligence Guild
-**OpenMinds / 1wise · rama estable de recuperación `main` · 30 diciembre 2026**
+**OpenMinds / 1wise · rama estable de recuperación `main` · 31 diciembre 2026**
 
 Una entrada para recuperar el conjunto completo del Guild y el observatorio FOX NOC. Las ramas de edición se conservan como registro histórico; no es preciso escoger entre ellas para recuperar el código estable.
 
@@ -7,8 +7,8 @@ Una entrada para recuperar el conjunto completo del Guild y el observatorio FOX 
 | Componente | Código estable y recuperación |
 |---|---|
 | Guild nativo Camelot | Árbol consolidado G1.11–G1.16 (incluye catálogo Top144 y canales de mantenimiento). Fuentes `camelot/`, `src/`, `worker/`, `build.py`, `Avatar/`; ver [guía nativa](camelot/README.md) y [revisión](camelot/REVISION.md). |
-| FOX Ask-Jeeves NOC | 0.2.22, verificada públicamente el 30/12/2026; observatorio y archivo histórico compartido, 144 itinerarios y 140 etiquetas. [Paquete íntegro autocontenido de código y plantillas](recovery/fox-noc-0.2.22-full.tar.gz), [SHA-256](recovery/fox-noc-0.2.22-full.sha256), 148 pruebas locales. [Entrega y cambios de la 0.2.22](Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/README.md). |
-| Datos actualizados automáticamente | [Último observatorio en la rama de datos](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-observatorio/current); [archivo histórico](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-archivo/current) (primer corte publicado el 31 de diciembre). El recuperador verifica y obtiene ambas ediciones sin mezclar ramas. |
+| FOX Ask-Jeeves NOC | 0.2.23, verificada en ambos dominios el 31/12/2026; 24 dossiers vivos, 144 itinerarios y 140 etiquetas, edición CC optativa. [Paquete íntegro autocontenido de código y plantillas](recovery/fox-noc-0.2.23-full.tar.gz), [SHA-256](recovery/fox-noc-0.2.23-full.sha256), 154 pruebas locales. [Entrega 0.2.23](Avatar/crawler/out/2026-12-31-noc-0.2.23-dossiers-cc/README.md) y [publicador independiente CC](Avatar/crawler/out/2026-12-31-noc-0.2.23-dossiers-cc/hotfix-publisher/README.md). |
+| Datos actualizados automáticamente | [Último observatorio en la rama de datos](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-observatorio/current); [archivo histórico](https://github.com/1wise/fox.malapinta.es/tree/datos/fox-observatorio/feeds/fox-archivo/current) (primer corte publicado el 31 de diciembre). El recuperador verifica ambas y la edición optativa CC, cuando esté publicada, sin mezclar ramas. |
 | Contenidos y servicios | [Guild](https://fox.malapinta.es/) · [NOC](https://fox.ask-jeeves.pro/) · [Archivo histórico](https://fox.ask-jeeves.pro/noc-archivo.html) · [Árboles formativos](https://fox.ask-jeeves.pro/noc-formacion.html) · [Nube de etiquetas](https://fox.ask-jeeves.pro/noc-etiquetas.html) · [Juego FOX T42](https://fox.t42.pro/) · [Labyrinth](https://labyrinth.t42.pro/) · [Contacto](https://t42.pro/contacto/). Los proyectos periféricos tienen sus propios repositorios y despliegues. |
 
 ## Recuperación integral pública
@@ -20,8 +20,8 @@ bash recovery/prepare.sh "$HOME/fox-restauracion"
 ```
 El directorio nuevo contiene:
 - `guild/`: árbol íntegro del Git en el commit elegido; incluye instrucciones, fuente, aportaciones de Avatar y entregas históricas.
-- `noc/`: fuente completa 0.2.22, plantillas, catálogos y pruebas; SHA de cada archivo y [procedimiento de instalación limpia](recovery/RECUPERACION-NOC.md).
-- `datos/feeds/`: último corte publicado realmente, con verificación SHA-256 por archivo; deja explícito si el histórico todavía no se publicó.
+- `noc/`: fuente completa 0.2.23, plantillas, catálogos y pruebas; SHA de cada archivo y [procedimiento de instalación limpia](recovery/RECUPERACION-NOC.md).
+- `datos/feeds/`: último corte publicado realmente, con verificación SHA-256 por archivo; incluye la edición CC separada cuando exista; no mezcla ni suma los corpus.
 - `REVISIONES.txt`: commits exactos de código y datos.
 
 No ejecutar un instalador sobre producción que ya funciona. En un host limpio, consultar primero las instrucciones `noc/RECOVERY.md`; el instalador NOC inicia solo la API local, sin rastreo, secreto, Nginx ni interfaces públicas hasta restaurar configuración revisada. Para Guild, construir/preparar en un árbol vacío y probar de forma separada. No se afirma que una recuperación bare-metal haya sido ejecutada de principio a fin.
@@ -31,7 +31,10 @@ Git no contiene la base de cuentas, tokens, claves, configuraciones locales, per
 ```bash
 sudo python3 recovery/backup-local.py
 ```
-El script comprueba rutas efectivas de los procesos NOC y Guild, exige las tres bases SQLite, unidades del sistema y del publicador del usuario que ejecuta sudo, y guarda instantáneas SQLite coherentes mediante la API de copia de seguridad, código activo, configuración FOX y vhosts específicos. Aborta sin certificar si falta un miembro obligatorio. Las tres copias son coherentes individualmente; no son una transacción común ni acreditan un ensayo de restauración. Prueba aislada: `python3 recovery/test-backup-local.py`. Produce un archivo root-only con huella SHA-256 en `/srv/fox-recovery/`, incluidos los temporales. Aborta si `/srv` no está en un sistema de archivos separado de `/`: Camelot dispone de solo 60 GB en root. Mantener una copia cifrada y fuera de Camelot; no subirla a Git. Conservar o reemitir certificados TLS y claves de administración por separado. Para recuperación, abrir el archivo en una zona de staging, cotejar inventario, reponer las cuentas de servicio y dependencias y validar antes de sustituir nada. No restaurar sobre una base y conexiones activas.
+El script comprueba rutas efectivas de los procesos NOC y Guild, exige las tres bases SQLite, unidades del sistema, montajes persistentes detectados y unidades/configuración del publicador del usuario que ejecuta sudo, y guarda instantáneas SQLite coherentes mediante la API de copia de seguridad, código activo, configuración FOX y vhosts específicos. Aborta sin certificar si falta un miembro obligatorio. Las tres copias son coherentes individualmente; no son una transacción común ni acreditan un ensayo de restauración. Prueba aislada: `python3 recovery/test-backup-local.py`. Produce un archivo root-only con huella SHA-256 en `/srv/fox-recovery/`, incluidos los temporales. Aborta si `/srv` no está en un sistema de archivos separado de `/`: Camelot dispone de solo 60 GB en root. Mantener una copia cifrada y fuera de Camelot; no subirla a Git. Conservar o reemitir certificados TLS y claves de administración por separado. Para recuperación, abrir el archivo en una zona de staging, cotejar inventario, reponer las cuentas de servicio y dependencias y validar antes de sustituir nada. No restaurar sobre una base y conexiones activas.
+
+## Almacenamiento Camelot
+Partición de trabajo `/srv` separada de root. Montajes bind persistentes: `/srv/fox-storage/state` → `/var/lib/fox-ask-jeeves`, `/srv/fox-storage/git` → `/home/enki/fox-observatorio-data`, `/srv/t42-labyrinth` → `/opt/t42-labyrinth`. Restaurar montajes, equivalencias SELinux y dependencias de arranque antes de activar servicios. El recuperador público usa una zona temporal dentro del destino elegido; en Camelot elegir `/srv` para recuperaciones voluminosas.
 
 ## Disciplina de ramas
 - **`main`: única referencia del código estable y restauración.** Las siguientes entregas estables se incorporan aquí con su paquete íntegro y pruebas. No hay que escoger versiones viejas ni aplicar una secuencia larga de parches.

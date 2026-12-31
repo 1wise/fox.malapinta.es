@@ -36,8 +36,21 @@ def publisher_units():
     if not operator or operator=='root':raise ValueError('Ejecutar con sudo desde la cuenta del publicador Git')
     root=Path(pwd.getpwnam(operator).pw_dir)/'.config/systemd/user'
     units=tuple(root/name for name in ('fox-git-publish.service','fox-git-publish.timer'))
+    units+=tuple(root/'fox-git-publish.service.d'/n for n in ('95-storage.conf','96-edition.conf') if (root/'fox-git-publish.service.d'/n).exists())
     if any(not p.is_file() or p.is_symlink() or p.resolve()!=p for p in units):raise ValueError('Faltan unidades regulares del publicador de usuario; revisar ubicación')
     return units
+def storage_mount_units():
+    operator=os.environ.get('SUDO_USER','')
+    home=Path(pwd.getpwnam(operator).pw_dir)
+    paths=(Path('/var/lib/fox-ask-jeeves'),home/'fox-observatorio-data')
+    units=[]
+    for path in paths:
+        if subprocess.run(['mountpoint','-q',str(path)],check=False).returncode==0:
+            unit=subprocess.check_output(['systemd-escape','-p','--suffix=mount',str(path)],text=True).strip()
+            f=Path('/etc/systemd/system')/unit
+            if not f.is_file():raise ValueError('Falta unidad de montaje persistente: '+unit)
+            units.append(f)
+    return tuple(units)
 def verify_members(tar,paths):
     for path in paths:
         if not tar.getmember(str(path).lstrip('/')).isfile():raise ValueError('Miembro obligatorio no regular: '+str(path))
@@ -83,7 +96,8 @@ publisher=publisher_units()
 required_units=tuple(Path('/etc/systemd/system')/name for name in ('fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer'))
 for unit in required_units:
     if not unit.is_file():raise FileNotFoundError(str(unit))
-required_members=(*databases,*publisher,*required_units)
+mount_units=storage_mount_units()
+required_members=(*databases,*publisher,*required_units,*mount_units)
 with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     stage=Path(tmp)/'tree';stage.mkdir()
     for path in ('/etc/fox-ask-jeeves','/opt/fox-ask-jeeves/0.2.0','/opt/fox-guild/production','/srv/www/fox.malapinta.es/guild-native-current','/usr/local/sbin/fox-noc'):
@@ -99,6 +113,7 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     for p in Path('/etc/nginx/conf.d').glob('*.conf'):
         if re.search(r'(?m)^\s*server_name\s+[^;\n]*(?:fox\.ask-jeeves\.pro|fox\.malapinta\.es)(?=\s|;)',p.read_text(errors='replace')):
             copy_path(p,stage)
+    for path in mount_units:copy_path(path,stage)
     for path in publisher:copy_path(path,stage)
     for name in databases:sqlite_copy(name,stage)
     for path in required_members:

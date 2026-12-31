@@ -1,0 +1,11 @@
+{
+  "schema": "fox.avatar.editorial-batch.v1",
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "taxonomy": "1.6.0",
+  "taxonomyConfigurationSha256": "c2313f1236d7c299020f43d2b322791255058ae3a0264806e4667a4ea20f2995",
+  "batch": "small-sources-1",
+  "sources": ["oracle-security-alerts", "mongodb-security-bulletins", "fr-cert-recommandations"],
+  "recordsProcessed": 16,
+  "status": "processed_pending_review",
+  "generatedAt": "2026-12-31T23:55:00Z"
+}

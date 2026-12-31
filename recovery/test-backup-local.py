@@ -4,7 +4,7 @@ with tempfile.TemporaryDirectory() as d:
     base=pathlib.Path(d)
     fs=base/'host'; fs.mkdir()
     paths=['/var/lib/fox-ask-jeeves/state.sqlite','/var/lib/fox-ask-jeeves/archive/records.sqlite','/var/lib/fox-guild/guild.sqlite']
-    units=['fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer']
+    units=['fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer','fox-reference-index.service','fox-reference-index.timer','fox-reference-cache.service','fox-reference-cache.timer']
     for pos,name in enumerate(paths):
         p=fs/name.lstrip('/');p.parent.mkdir(parents=True,exist_ok=True)
         with sqlite3.connect(p) as c:c.execute('create table example(n int)');c.execute('insert into example values(?)',(pos,))
@@ -27,9 +27,17 @@ with tempfile.TemporaryDirectory() as d:
     p=subprocess.run([sys.executable,str(f)],capture_output=True,text=True);print(p.stdout,p.stderr);assert p.returncode==0
     backup=next((fs/'srv/fox-recovery').glob('*.tar.gz'))
     with tarfile.open(backup) as t:
-        inv=json.load(t.extractfile('INVENTORY.json'));assert len(inv['requiredSqlite'])==3;assert len(inv['requiredMembers'])==14
+        inv=json.load(t.extractfile('INVENTORY.json'));assert len(inv['requiredSqlite'])==3;assert len(inv['requiredMembers'])==18;assert inv['referenceCache']=='not-initialized'
         for path in inv['requiredMembers']:assert t.getmember(path.lstrip('/')).isfile()
     assert hashlib.sha256(backup.read_bytes()).hexdigest()==backup.with_suffix('.gz.sha256').read_text().split()[0]
+    backup.with_suffix('.gz.sha256').unlink();backup.unlink()
+    cache=fs/'var/lib/fox-ask-jeeves/reference-cache.sqlite'
+    with sqlite3.connect(cache) as c:c.execute('create table cwe(ref text)');c.execute("insert into cwe values('CWE-252')")
+    p=subprocess.run([sys.executable,str(f)],capture_output=True,text=True);assert p.returncode==0,p.stderr
+    backup=next((fs/'srv/fox-recovery').glob('*.tar.gz'))
+    with tarfile.open(backup) as t:
+        inv=json.load(t.extractfile('INVENTORY.json'));assert inv['referenceCache']=='verified';assert len(inv['requiredMembers'])==19
+        assert t.getmember(str(cache).lstrip('/')).isfile()
     (fs/paths[0].lstrip('/')).unlink()
     p=subprocess.run([sys.executable,str(f)],capture_output=True,text=True);assert p.returncode!=0;assert 'COPIA PRIVADA VERIFICADA' not in p.stdout
-    print('Fixture: 3 DB, 2 user units, 7 system units, hash; missing DB fails.')
+    print('Fixture: 3 core DB, optional cache absent/present, 2 user units, 11 system units, hash; missing DB fails.')

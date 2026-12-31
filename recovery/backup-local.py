@@ -15,6 +15,7 @@ base.mkdir(parents=True,exist_ok=True);base.chmod(0o700)
 stamp=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 inventory=[]
 EXPECTED_DBS=tuple(map(Path,('/var/lib/fox-ask-jeeves/state.sqlite','/var/lib/fox-ask-jeeves/archive/records.sqlite','/var/lib/fox-guild/guild.sqlite')))
+OPTIONAL_CACHE=Path('/var/lib/fox-ask-jeeves/reference-cache.sqlite')
 def effective_path(unit,key,default=None):
     pid=subprocess.check_output(['systemctl','show',unit,'-p','MainPID','--value'],text=True).strip()
     if not pid.isdigit() or int(pid)==0:raise ValueError(f'{unit}: no proceso activo; no se puede confirmar la ruta')
@@ -59,6 +60,9 @@ def verify_members(tar,paths):
     data=json.load(manifest)
     if set(data['requiredSqlite'])!=set(map(str,EXPECTED_DBS)):raise ValueError('Inventario SQLite incompleto')
     if not all(str(path)+' (SQLite online backup verified)' in data['paths'] for path in EXPECTED_DBS):raise ValueError('No se acreditaron las tres SQLite')
+    if OPTIONAL_CACHE in paths:
+        if data.get('referenceCache')!='verified' or str(OPTIONAL_CACHE)+' (SQLite online backup verified)' not in data['paths']:raise ValueError('Caché de referencias no acreditada')
+    elif data.get('referenceCache')!='not-initialized':raise ValueError('Estado de caché indeterminado')
     if not set(map(str,paths)).issubset(set(data['requiredMembers'])):raise ValueError('Inventario de miembros incompleto')
 
 def listed(src):
@@ -93,11 +97,16 @@ def sqlite_copy(src,stage):
     inventory.append(str(src)+' (SQLite online backup verified)')
 databases=require_db_paths()
 publisher=publisher_units()
-required_units=tuple(Path('/etc/systemd/system')/name for name in ('fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer'))
+required_units=tuple(Path('/etc/systemd/system')/name for name in ('fox-ask-jeeves-api.service','fox-guild.service','fox-history-tick.service','fox-history-tick.timer','fox-history-export.timer','fox-history-tags.timer','fox-git-export.timer','fox-reference-index.service','fox-reference-index.timer','fox-reference-cache.service','fox-reference-cache.timer'))
 for unit in required_units:
     if not unit.is_file():raise FileNotFoundError(str(unit))
 mount_units=storage_mount_units()
-required_members=(*databases,*publisher,*required_units,*mount_units)
+# Cache is authoritative queued state; derived graph index can be rebuilt.
+if OPTIONAL_CACHE.is_symlink():raise ValueError('Caché de referencias: enlace inesperado')
+cache_exists=OPTIONAL_CACHE.exists()
+if cache_exists and not OPTIONAL_CACHE.is_file():raise ValueError('Caché de referencias no regular')
+cached=(OPTIONAL_CACHE,) if cache_exists else ()
+required_members=(*databases,*cached,*publisher,*required_units,*mount_units)
 with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     stage=Path(tmp)/'tree';stage.mkdir()
     for path in ('/etc/fox-ask-jeeves','/opt/fox-ask-jeeves/0.2.0','/opt/fox-guild/production','/srv/www/fox.malapinta.es/guild-native-current','/usr/local/sbin/fox-noc'):
@@ -105,7 +114,7 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
     # Explicit service scope; excludes unrelated servers and the user's home/private SSH keys.
     units=Path('/etc/systemd/system')
     for p in sorted(units.iterdir()):
-        if re.fullmatch(r'fox-(?:ask-jeeves-(?:api|tick)|history-(?:tick|export|tags)|git-export|noc-models|guild)(?:\.service(?:\.d)?|\.timer)',p.name):
+        if re.fullmatch(r'fox-(?:ask-jeeves-(?:api|tick)|history-(?:tick|export|tags)|reference-(?:index|cache)|git-export|noc-models|guild)(?:\.service(?:\.d)?|\.timer)',p.name):
             if p.is_symlink():
                 # Include the unit file contents, not a dangling package link.
                 d=stage/p.relative_to('/');d.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,d,follow_symlinks=True);inventory.append(str(p))
@@ -115,11 +124,12 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
             copy_path(p,stage)
     for path in mount_units:copy_path(path,stage)
     for path in publisher:copy_path(path,stage)
-    for name in databases:sqlite_copy(name,stage)
+    for name in (*databases,*cached):sqlite_copy(name,stage)
+    if not cache_exists and OPTIONAL_CACHE.exists():raise ValueError('Caché inicializada durante copia; repetir')
     for path in required_members:
         if not (stage/path.relative_to('/')).is_file():raise ValueError('Falta miembro obligatorio: '+str(path))
     # No raw temporary downloads; Git public snapshots are regenerated from the data branch.
-    (stage/'INVENTORY.json').write_text(json.dumps({'generatedAt':stamp,'paths':inventory,'requiredSqlite':list(map(str,databases)),'requiredMembers':list(map(str,required_members)),'note':'PRIVATE; TLS certificates, SSH keys, operator Git checkout and unrelated services excluded. Restore TLS and host-specific prerequisites separately.'},ensure_ascii=False,indent=2)+'\n')
+    (stage/'INVENTORY.json').write_text(json.dumps({'generatedAt':stamp,'paths':inventory,'requiredSqlite':list(map(str,databases)),'referenceCache':'verified' if cache_exists else 'not-initialized','requiredMembers':list(map(str,required_members)),'note':'PRIVATE; TLS certificates, SSH keys, operator Git checkout and unrelated services excluded. Restore TLS and host-specific prerequisites separately.'},ensure_ascii=False,indent=2)+'\n')
     out=base/f'FOX-private-{stamp}.tar.gz'
     fd=os.open(out,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd)
     try:
@@ -132,6 +142,8 @@ with tempfile.TemporaryDirectory(prefix='.fox-private-',dir=base) as tmp:
         h.write_text(f'{sha}  {out.name}\n')
         print('COPIA PRIVADA VERIFICADA:',out)
         print('Tres SQLite y unidades del publicador incluidas; restauración integral aún no ensayada.')
+        print('Caché solicitudes CWE:', 'SQLite verificada' if cache_exists else 'aún no inicializada; no se acredita')
+        print('Índice derivado de referencias: regenerable, no incluido.')
         print('Conservar cifrada fuera de Camelot; no subir a Git.')
     except BaseException:
         out.unlink(missing_ok=True);raise

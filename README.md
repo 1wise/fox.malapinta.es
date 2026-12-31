@@ -14,6 +14,8 @@ Una entrada para recuperar el conjunto completo del Guild y el observatorio FOX 
 ## Cátedra FOX · mapa formativo
 [Guía aprobada, edición 1](docs/formacion/README.md) · [Mindmap editable](docs/formacion/fox-catedra-plano-v1.mm) · [Plano JSON compacto para RAG](docs/formacion/fox-catedra-map-v1.json). Cuatro disciplinas en dos ejes complementarios, 24 ramas, 144 itinerarios y 288 referencias originales. La guía no altera la versión de producción 0.2.26. [Candidata RAG optativa 0.2.27](Avatar/crawler/out/2026-12-31-noc-0.2.27-catedra-rag/README.md), 181 pruebas locales superadas; pendiente de instalación y verificación en Camelot.
 
+[Navegador cardinal edición 2](docs/formacion/web/README.md) · [Guía completa con hardware](docs/formacion/web/public/guia.html) · [Plano JSON de 48 ramas](docs/formacion/web/public/mapa.json). Candidato estático para Camelot y Excalibur, sin alterar la versión NOC.
+
 ## Recuperación integral pública
 En una estación de trabajo o servidor nuevo, sin alterar una instalación activa:
 ```bash

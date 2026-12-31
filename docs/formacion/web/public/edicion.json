@@ -1,0 +1,16 @@
+{
+  "schema": "fox.catedra.web.v2",
+  "counts": {
+    "disciplines": 4,
+    "fundamentals": 24,
+    "hardware": 24,
+    "atlasItineraries": 144,
+    "atlasReferences": 288,
+    "connections": 67
+  },
+  "sourceGuideSha256": "f94d470cc591834d39091bae4327d33931ffde9a9e90da368aaaeb02ed8ce15b",
+  "sources": {
+    "base": "dd839ad7e2f0437908ad900d4ae04efa213cc9af542e0318394f0e1a8948bcb2",
+    "hardware": "500027148c7945ddfbf6f33fc5ac3c76758e1167c8d0d0c37099533e877ab7b3"
+  }
+}

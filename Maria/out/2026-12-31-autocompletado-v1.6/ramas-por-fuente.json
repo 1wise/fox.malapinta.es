@@ -1,0 +1,2713 @@
+{
+  "actualizacion-sistema": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 1
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 2
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 5
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 12,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 3183,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "redhat-nvd": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1882,
+      "titleCheck": 1
+    }
+  },
+  "alertas-silencios": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 15,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    }
+  },
+  "anomalias-eventos": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 17,
+      "titleCheck": 0
+    }
+  },
+  "arranque-configuracion": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 1
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 45,
+      "titleCheck": 2
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 14,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1061,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 235,
+      "titleCheck": 0
+    }
+  },
+  "capacidad-datos": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 17,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 29,
+      "titleCheck": 0
+    },
+    "mongodb-security-bulletins": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 166,
+      "titleCheck": 0
+    },
+    "oracle-security-alerts": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 12,
+      "titleCheck": 0
+    }
+  },
+  "capacidad-sistema": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 16,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 123,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 24,
+      "titleCheck": 9
+    }
+  },
+  "continuidad-prueba": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 15,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 29,
+      "titleCheck": 0
+    }
+  },
+  "control-acceso": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 12,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 1
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 18,
+      "titleCheck": 3
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 1
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 127,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    }
+  },
+  "control-riesgo": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 45,
+      "titleCheck": 1
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 1
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 3
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 16,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 2
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 216,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    }
+  },
+  "dependencia-critica": {
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 42,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 14,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1090,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 236,
+      "titleCheck": 0
+    }
+  },
+  "dependencia-nodo": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10589,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 212,
+      "titleCheck": 0
+    }
+  },
+  "disponibilidad-servicio": {
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 16,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 54,
+      "titleCheck": 0
+    }
+  },
+  "esquemas-datos": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 11,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 1
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 21,
+      "titleCheck": 2
+    },
+    "mongodb-security-bulletins": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 165,
+      "titleCheck": 0
+    },
+    "oracle-security-alerts": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 12,
+      "titleCheck": 0
+    }
+  },
+  "fuentes-contraste": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 51,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 0
+    },
+    "mongodb-security-bulletins": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 3183,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "oracle-security-alerts": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "redhat-nvd": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1882,
+      "titleCheck": 0
+    }
+  },
+  "hw-acceso-fisico": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 45,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 11,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 61,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 17,
+      "titleCheck": 0
+    }
+  },
+  "hw-aislamiento": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 11,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 127,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 14,
+      "titleCheck": 0
+    }
+  },
+  "hw-almacenamiento": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 22,
+      "titleCheck": 0
+    }
+  },
+  "hw-arquitectura": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 70,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 39,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 31,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 45,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 148,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 13,
+      "titleCheck": 9
+    }
+  },
+  "hw-arranque": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 7
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 2
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 89,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 205,
+      "titleCheck": 4
+    }
+  },
+  "hw-baselines": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 27,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "redhat-nvd": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    }
+  },
+  "hw-buses-red": {
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 16,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    }
+  },
+  "hw-confianza-firmware": {
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 7
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 2
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 57,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 206,
+      "titleCheck": 4
+    }
+  },
+  "hw-datos-riesgo": {
+    "eff": {
+      "direct": 0,
+      "navigation": 45,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 16,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 57,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    }
+  },
+  "hw-disco-salud": {
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    }
+  },
+  "hw-energia": {
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 15,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    }
+  },
+  "hw-integridad-medios": {
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    }
+  },
+  "hw-io-datos": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 15,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    }
+  },
+  "hw-memoria-persistente": {
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    }
+  },
+  "hw-memoria-volatil": {
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 60,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 36,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 30,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 39,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 135,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    }
+  },
+  "hw-particiones": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 23,
+      "titleCheck": 0
+    }
+  },
+  "hw-perifericos": {
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 13,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    }
+  },
+  "hw-placa": {
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 56,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 205,
+      "titleCheck": 0
+    }
+  },
+  "hw-procedencia": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 57,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 208,
+      "titleCheck": 0
+    }
+  },
+  "hw-ras-memoria": {
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    }
+  },
+  "hw-rendimiento": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 13,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 60,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 36,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 30,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 39,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 135,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    }
+  },
+  "hw-resiliencia": {
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 15,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 29,
+      "titleCheck": 0
+    }
+  },
+  "hw-retencion": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 45,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 53,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 23,
+      "titleCheck": 0
+    }
+  },
+  "hw-sensores": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 11,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    }
+  },
+  "impacto": {
+    "eff": {
+      "direct": 0,
+      "navigation": 11,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 21,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 22,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    }
+  },
+  "integridad-copia": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 51,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 0
+    },
+    "mongodb-security-bulletins": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 3183,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "oracle-security-alerts": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "redhat-nvd": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1882,
+      "titleCheck": 0
+    }
+  },
+  "metricas-umbral": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 11,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    }
+  },
+  "observabilidad-panel": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 3
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 6
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 25,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    }
+  },
+  "priorizacion": {
+    "eff": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    }
+  },
+  "redundancia-servicio": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 15,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 38,
+      "titleCheck": 0
+    }
+  },
+  "registro-cambios": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 51,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 0
+    },
+    "mongodb-security-bulletins": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 3183,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "oracle-security-alerts": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "redhat-nvd": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1882,
+      "titleCheck": 0
+    }
+  },
+  "remediacion": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 7,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 3,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 25,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 3183,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1882,
+      "titleCheck": 0
+    }
+  },
+  "respaldo-datos": {
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 1,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 4,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 9,
+      "titleCheck": 4
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 8,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 18,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 23,
+      "titleCheck": 12
+    }
+  },
+  "retencion-registros": {
+    "alpine-community": {
+      "direct": 0,
+      "navigation": 521,
+      "titleCheck": 0
+    },
+    "alpine-main": {
+      "direct": 0,
+      "navigation": 306,
+      "titleCheck": 0
+    },
+    "altlinux-advisory": {
+      "direct": 0,
+      "navigation": 32,
+      "titleCheck": 0
+    },
+    "amd-security": {
+      "direct": 0,
+      "navigation": 2,
+      "titleCheck": 0
+    },
+    "debian-dla": {
+      "direct": 0,
+      "navigation": 33,
+      "titleCheck": 0
+    },
+    "debian-dsa": {
+      "direct": 0,
+      "navigation": 34,
+      "titleCheck": 0
+    },
+    "eff": {
+      "direct": 0,
+      "navigation": 51,
+      "titleCheck": 0
+    },
+    "eu-cert-security-advisories": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-security-guidance": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "eu-cert-threat-intelligence": {
+      "direct": 0,
+      "navigation": 10,
+      "titleCheck": 0
+    },
+    "fedora-security": {
+      "direct": 0,
+      "navigation": 1666,
+      "titleCheck": 0
+    },
+    "fr-cert-avis": {
+      "direct": 0,
+      "navigation": 43,
+      "titleCheck": 0
+    },
+    "fr-cert-recommandations": {
+      "direct": 0,
+      "navigation": 6,
+      "titleCheck": 0
+    },
+    "intel-security": {
+      "direct": 0,
+      "navigation": 315,
+      "titleCheck": 0
+    },
+    "letsencrypt": {
+      "direct": 0,
+      "navigation": 128,
+      "titleCheck": 0
+    },
+    "mongodb-security-bulletins": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "nvd-cve": {
+      "direct": 0,
+      "navigation": 3183,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2022": {
+      "direct": 0,
+      "navigation": 113,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2023": {
+      "direct": 0,
+      "navigation": 93,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2024": {
+      "direct": 0,
+      "navigation": 94,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2025": {
+      "direct": 0,
+      "navigation": 188,
+      "titleCheck": 0
+    },
+    "nvidia-psirt-2026": {
+      "direct": 0,
+      "navigation": 473,
+      "titleCheck": 0
+    },
+    "openeuler-osv": {
+      "direct": 0,
+      "navigation": 10592,
+      "titleCheck": 0
+    },
+    "oracle-security-alerts": {
+      "direct": 0,
+      "navigation": 5,
+      "titleCheck": 0
+    },
+    "redhat-nvd": {
+      "direct": 0,
+      "navigation": 19,
+      "titleCheck": 0
+    },
+    "us-cisa": {
+      "direct": 0,
+      "navigation": 1882,
+      "titleCheck": 0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "orderCommit": "fa4f4c9478adf55928b190051e17d1b2b316f209",
+  "reviewBase": "4e2a4ecedb4aef3f60489cdf90ef84b30659003d",
+  "contractCommit": "d82aa695783cdb81fcb157e82bd316b5d5de483f",
+  "contractPath": "Avatar/crawler/out/2026-12-31-noc-0.2.29-hardware",
+  "contractListSha256": "7775d173d9a8090934335427428e851dd53f1d0835bd4df0aa341c247884a9c7",
+  "derivationSha256": "42f3389f1c6b93fddc2969b09368ecb045374107faa97d508cc4811af6f499aa",
+  "avatarCommit": "a2c298028b7170f9217d6c68ae2810ed2f19b76d",
+  "avatarPath": "Avatar/out/2026-12-31-autocompletado-v1.6/validation-amd-security",
+  "eiCommit": null,
+  "feeds": {
+    "observatorio": "e898044a8cb8579a52f1e7ab3415dd42ffa83d4ca3ec36b4493d968594235260",
+    "archivo": "d17cee659b1847b5a37200ca7ab4facb198081b7398308ac8e9034b449e7d1aa",
+    "cc": "69f8b6dd405930badcb3709782fec757ace734cb5b710b6c3ac22ce725f9ff85"
+  },
+  "support": {
+    "Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/data/rag-tags-v1.3.json": "974d6ef7b24a4cd52e751100573f11b81ad0b5f7fb419374b8a80a656222946e",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/data/tag-rules.json": "aacb400ad61677f46c94f9b37a2ba82c49af6609b6e03c6b009c2dfd627edcb9",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/fox_crawler/tag_engine.py": "4cdeea0d69696799b62656748efaccf0b93e5f94b1b8597f27c2594009fce5b0",
+    "Avatar/crawler/out/2026-12-31-noc-0.2.23-dossiers-cc/fox_crawler/formative_trees.py": "3b05812ccf2959aa5ca4bab860be04e52376d0f9dceff13d45fc8c11fd360dee",
+    "Avatar/crawler/out/2026-12-31-noc-0.2.27-catedra-rag/data/fox-catedra-map-v1.json": "dd839ad7e2f0437908ad900d4ae04efa213cc9af542e0318394f0e1a8948bcb2",
+    "Avatar/crawler/out/2026-12-31-noc-0.2.27-catedra-rag/fox_crawler/catedra_rag.py": "8daf0a847fd2d432350847ac2cac93394ceab402ef4ef2fa7363bd02a59e63f0",
+    "Avatar/crawler/out/2026-12-31-noc-0.2.28-mechanical/data/fox-catedra-navigation-v2.json": "dcfc224b00f3cdf61ca26dad920467b21f12e44e50e74f1e3d22859ab64ead35",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.0/data/top144-alertas.json": "e8a41129eb511dee6683ee569aec6f3f68267e889cced0d0b059265693f0ca82",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.0/data/top144-mantenimiento.json": "603a737ad9dc7110ca766ab23beb62886a6543ab729a5c6238b1566dd25f2da2",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/data/formative-trees-v1.json": "75d0d0b77c5c462142dde3cb1405427a25d35dab0d2e7d102a69d35eb5961821",
+    "Avatar/crawler/out/2026-12-31-noc-0.2.26-trackers/fox_crawler/formative_dossiers.py": "39f072f1aaa9c0d26d1d49250147f719709d15c22fe5f21e0bc26f3eb95426ab",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.22-formacion/fox_archive/archive_tags.py": "a6f730c6cc35a0e2cb321e07fa036c3e36eae9d2c146e4fbced21de79b333eb1",
+    "Avatar/crawler/out/2026-12-31-noc-0.2.25-bugzilla-formacion/propuestas-etiquetas-v1.4.json": "c132de073ef30c4e70815d615dee546a59ff8fba506f6791cdaa61fb71747323",
+    "Avatar/crawler/out/2026-12-30-git-feed-v1/editorial-proposal.schema.json": "791451adcd274c35a0fb7a55f37198e8b4fdec735f5d0b486cbc60cfec97a8da",
+    "Avatar/crawler/out/2026-12-30-noc-0.2.20-nvidia/library.py": "ae3fe0924e260ea11137b94b01edf5fc6ed0a454a1cb506291102b7e3a75dda3"
+  },
+  "avatar": {
+    "Avatar/out/2026-12-31-autocompletado-v1.6/validation-amd-security/MANIFEST.sha256": "1eb607a36c115b7165f93ff46b7b1bb5998d21f16df1d6751f5f6da85e6e9a90",
+    "Avatar/out/2026-12-31-autocompletado-v1.6/validation-amd-security/README.md": "a114c0d34eba5066292c69b5d0ae760d76dae2a9b15ba1b87af12d526a4a8b7d",
+    "Avatar/out/2026-12-31-autocompletado-v1.6/validation-amd-security/manifest.json": "a4afad4c4a926d327ed66679121964c2c2c6fd755452a6ed60254cd3e4429cd6",
+    "Avatar/out/2026-12-31-autocompletado-v1.6/validation-amd-security/proposals-amd-security.jsonl": "f5dd3ef089e411df6a06a70859fbe1ba3f6de7d45382a29089ae243092a5ce64"
+  },
+  "manifestSha256": {
+    "observatorio": "d21a67efca92aa45b2d65aa10e6e354e81fa35668e732ddc7182d533667a18d4",
+    "archivo": "8ed4f119055e9a24575d407a88b812c2b6034da46265407ed9d14f09b6bafc9e",
+    "cc": "092623fd3ac3a315f225459e62692d4c42e1dd951800b1f4202819017607482b"
+  }
+}

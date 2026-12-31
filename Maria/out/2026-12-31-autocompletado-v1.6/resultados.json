@@ -1,0 +1,306 @@
+{
+  "archivo": {
+    "declaredPartitions": 74,
+    "distinctSharedUrls": 2576,
+    "duplicateNativeKeys": 0,
+    "idsInMultiplePartitions": {
+      "alpine": 0,
+      "nvd": 0
+    },
+    "partitionsWithRows": 73,
+    "pilotUrlMatches": [],
+    "rowsSharingObservatoryUrl": 2576,
+    "shards": 105,
+    "sourceCounts": {
+      "alpine": 11306,
+      "nvd": 456182
+    },
+    "uniqueIdsPerSource": {
+      "alpine": 11306,
+      "nvd": 456182
+    },
+    "verifiedRows": 467488,
+    "withRecordId": 0,
+    "withTagEvidence": 0,
+    "withTags": 0
+  },
+  "avatar": {
+    "acceptedForIntegration": 0,
+    "auditReplayVerified": true,
+    "authorReplayVerified": false,
+    "cacheable": 0,
+    "derivationProvided": false,
+    "evidenceProvided": false,
+    "generatedAtDeclared": "2026-12-31T23:20:00Z",
+    "hashesListed": {
+      "proposals-amd-security.jsonl": "f5dd3ef089e411df6a06a70859fbe1ba3f6de7d45382a29089ae243092a5ce64"
+    },
+    "notCoveredByAuthor": [
+      "README.md",
+      "manifest.json"
+    ],
+    "pending": 2,
+    "rejectedRows": 0,
+    "verified": 2
+  },
+  "cc": {
+    "files": 55,
+    "identicalToUpstream": 55,
+    "proposals": 0,
+    "records": {
+      "archivo": 11306,
+      "observatorio": 13331
+    },
+    "sourceCounts": {
+      "archivo": {
+        "alpine": 11306
+      },
+      "observatorio": {
+        "alpine-community": 521,
+        "alpine-main": 306,
+        "eu-cert-security-advisories": 10,
+        "eu-cert-security-guidance": 10,
+        "eu-cert-threat-intelligence": 10,
+        "openeuler-osv": 10592,
+        "us-cisa": 1882
+      }
+    }
+  },
+  "contract": {
+    "branches": 48,
+    "connections": 67,
+    "fileSha256": {
+      "data/fox-mechanical-map-v1.6.json": "7d7310d5a6a7f0fc87fde1da918d7a5ba3d7f55b289ee6900a8c4aa7fa6cd95d",
+      "data/rag-tags-v1.3.json": "45fe7eef1af5796a8921c7795a0e247aa40fc4c98528855954ab30c10ddd7b9f",
+      "data/tag-rules.json": "4811fbdceaf8861b62a7a5f5090c5bad640f17463aad34d92a4bd81b228204c9",
+      "mechanical/mechanical-intelligence.ts": "abe203bfd6b3a39b5223365a11b43455092b5e5aff07c0fd2c1b373d05434432"
+    },
+    "filesChecked": 18,
+    "groups": 12,
+    "hardware": 40,
+    "hardwareTests": 4,
+    "mapSha256": "dcfc224b00f3cdf61ca26dad920467b21f12e44e50e74f1e3d22859ab64ead35",
+    "originalComparisons": 100,
+    "pendingV14": 40,
+    "previousLabels": 140,
+    "previousRules": 76,
+    "rag": {
+      "catedra": {
+        "contextsSha256": "3f885ec85c064ea574dedc740061728bda9e3795d9f9b15c72a6882867c55a70",
+        "themes": 24
+      },
+      "catedra-v2": {
+        "contextsSha256": "4d2bc916884dcabea3c234d02bef4c4a1e3e2e7c0cac08ae332f639219ea3922",
+        "themes": 48
+      }
+    },
+    "reusePolicy": "recordId + rowSha256 + digest of canonical tags and tagEvidence + derivation manifest SHA256; when inputCommit changes, reattach verified new provenance, never reuse stale source references. Changed derivation means recompute affected result; when impact cannot be proven, recompute shard. No automatic promotion to verified fact.",
+    "schema": "fox.mechanical-derivation.v1",
+    "status": "active_contextual",
+    "syntheticRepeat": 2000,
+    "taxonomyConfigurationSha256": "c2313f1236d7c299020f43d2b322791255058ae3a0264806e4667a4ea20f2995",
+    "version": "1.6.0"
+  },
+  "derivationSha256": "42f3389f1c6b93fddc2969b09368ecb045374107faa97d508cc4811af6f499aa",
+  "eiCommit": null,
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "integrity": {
+    "archivo": {
+      "bytesChecked": 441203236,
+      "files": 107,
+      "manifestSha256": "8ed4f119055e9a24575d407a88b812c2b6034da46265407ed9d14f09b6bafc9e",
+      "sha256List": "d17cee659b1847b5a37200ca7ab4facb198081b7398308ac8e9034b449e7d1aa"
+    },
+    "cc": {
+      "bytesChecked": 40159895,
+      "files": 57,
+      "manifestSha256": "092623fd3ac3a315f225459e62692d4c42e1dd951800b1f4202819017607482b",
+      "sha256List": "69f8b6dd405930badcb3709782fec757ace734cb5b710b6c3ac22ce725f9ff85"
+    },
+    "observatorio": {
+      "bytesChecked": 33173362,
+      "files": 30,
+      "manifestSha256": "d21a67efca92aa45b2d65aa10e6e354e81fa35668e732ddc7182d533667a18d4",
+      "sha256List": "e898044a8cb8579a52f1e7ab3415dd42ffa83d4ca3ec36b4493d968594235260"
+    }
+  },
+  "observatorio": {
+    "counts": {
+      "added": 2377,
+      "direct": 0,
+      "hardwareTags": 47,
+      "hasEvidence": 0,
+      "languageOutsideV1": 32,
+      "missingEnrichment": 180,
+      "multipleRoutes": 19814,
+      "navigation": 19814,
+      "noTags": 0,
+      "records": 19814,
+      "titleCheck": 69,
+      "unknownTags": 0,
+      "updated": 4482
+    },
+    "duplicateRecordIds": 0,
+    "languages": {
+      "en": 19733,
+      "fr": 49,
+      "ru": 32
+    },
+    "missingEnrichmentInDelta": 0,
+    "missingEnrichmentOutsideDelta": 180,
+    "navigationResultSha256": "dc1bd28a5644e5ddba5bbfbd19fd8dfd0b66ad37da93272db03293c695981168",
+    "pilotInDelta": 2,
+    "queue": 6859,
+    "recordHashesSha256": "04afa0040af992c60c3aca302f6238000823070c8473298462aedecb14106ca4",
+    "repeatedUrls": 6,
+    "sharedNonFacetTags": {
+      "trazabilidad": {
+        "primary": [
+          "registro-cambios"
+        ],
+        "related": [
+          "fuentes-contraste",
+          "integridad-copia",
+          "retencion-registros"
+        ]
+      }
+    },
+    "sharedReferences": [
+      {
+        "differingFields": [
+          "tags",
+          "licenseNotice",
+          "publisher",
+          "metadataSha256",
+          "rightsEvidence"
+        ],
+        "rows": [
+          {
+            "recordId": "72f39b0a0c7bc859ec538f9df6f2e501e68ab7284f969906305a8913b6c4f27e",
+            "rowSha256": "7a2914ad90e5182874e2455a345cc8cb3e0aa0f0f49f2c9c7a84ffe837f5bde9",
+            "sourceId": "amd-security"
+          },
+          {
+            "recordId": "3abf3f764893d06cfd020e1f7a7c09dfefc0f4f0c64460a9ee9115473816c558",
+            "rowSha256": "0209c30ae65362c7229590c7389beb145985e7677e5bccac111f2ea1bcd6ed47",
+            "sourceId": "nvd-cve"
+          }
+        ],
+        "urlSha256": "6e75d801cd3e74fa8a4a06d6e77a4acd57e05eb4c3e8904da91dd8e34dffbdfa"
+      },
+      {
+        "differingFields": [
+          "tags",
+          "licenseNotice",
+          "publisher",
+          "metadataSha256",
+          "rightsEvidence"
+        ],
+        "rows": [
+          {
+            "recordId": "04cbf9235509e8532bbc6d47b6078edb4db597c3caff5747d12759de535225c7",
+            "rowSha256": "72a899c87dda0c35b65d0e4a04b175820d8bdf5cec890de3ba7669c310e657ca",
+            "sourceId": "amd-security"
+          },
+          {
+            "recordId": "486c3ec1c0a9cb798cbd0b66fccd45c657d5c39d9b9ecc4f2bc8d1cbbd122d5b",
+            "rowSha256": "0fc24668863be2f06e69b7337e07b413377f951c73c4aec8e1e8b38a0c9c3945",
+            "sourceId": "nvd-cve"
+          }
+        ],
+        "urlSha256": "88bbe73ef3717d1b82efabee99b92d7948a83065e4cc92b47679ec04c0f6d86b"
+      },
+      {
+        "differingFields": [
+          "tags",
+          "licenseNotice",
+          "publisher",
+          "metadataSha256",
+          "rightsEvidence"
+        ],
+        "rows": [
+          {
+            "recordId": "283bc07a29413d068d45a05cbe01701aec5c33847a4cd0a3e063c390bddbbf2e",
+            "rowSha256": "9139ef1601a80b7544ff5b06ae820b3c3684168b1dfae77195e6fc4cf4e62929",
+            "sourceId": "nvd-cve"
+          },
+          {
+            "recordId": "93bf0495b55eced6f6057ac82ce3ec7a928dafc433d39d9aff123638eca26f33",
+            "rowSha256": "274eae666df183ddc4f044217ac9238f8bdd4581b924fddd78c233ed7a85d6bc",
+            "sourceId": "redhat-nvd"
+          }
+        ],
+        "urlSha256": "f281632b4d12b76fac1d5925bfed7fbcefa31e9c0785e8eb620ab9a23c893f3c"
+      },
+      {
+        "differingFields": [
+          "tags",
+          "licenseNotice",
+          "publisher",
+          "metadataSha256",
+          "rightsEvidence"
+        ],
+        "rows": [
+          {
+            "recordId": "7a7e7bd5d2169a5d67789deb6eba5b3578a605c82f3667c3addbb15c65959960",
+            "rowSha256": "b42d28e93126e572aa2b39bc7941d077ccc7b622b49a5ccc72689757895e7ac7",
+            "sourceId": "mongodb-security-bulletins"
+          },
+          {
+            "recordId": "33638f861a0daf4699fa7407fa7f4eb069217e8c2543feaa13a791c94b7d7d01",
+            "rowSha256": "5ed8a03d316c1885b055824f93da952da48c0ce8abc95c31903a821c2bc31191",
+            "sourceId": "nvd-cve"
+          }
+        ],
+        "urlSha256": "cecd7ed0913f38a0eec0aceca0de0d2088cf914ecd108d1b24469439625e134e"
+      },
+      {
+        "differingFields": [
+          "tags",
+          "licenseNotice",
+          "publisher",
+          "metadataSha256",
+          "rightsEvidence"
+        ],
+        "rows": [
+          {
+            "recordId": "45e5ea0d049f5af4deddfd244ce66efcb58ceb861f867320cb86d9f296302fe1",
+            "rowSha256": "04982a6d0f2f92d69ffb3fc2accb088df8ab9d906ecbe39712f52d0464eeab0f",
+            "sourceId": "nvd-cve"
+          },
+          {
+            "recordId": "899585cab70007a42144a1260c6b446c42cd04b18251c1a304f4ac2051bbeb70",
+            "rowSha256": "0f9eb197636900012d804b424c9cc663685047c97df53eb3238c3350d75b2a91",
+            "sourceId": "redhat-nvd"
+          }
+        ],
+        "urlSha256": "61b7b455c7e8725d339f72649d24b9a5416832d962a3e855c39f13fee8d10d55"
+      },
+      {
+        "differingFields": [
+          "tags",
+          "licenseNotice",
+          "publisher",
+          "metadataSha256",
+          "rightsEvidence"
+        ],
+        "rows": [
+          {
+            "recordId": "e60e96911ac56cca304b56b8f2288395d3e5366066810dafc497a073adeb0d7d",
+            "rowSha256": "5e1a83fdc31dcf0ecffae3485d21e67a0d905b5ec5de82206c1eb52967b357fc",
+            "sourceId": "nvd-cve"
+          },
+          {
+            "recordId": "97bf48798c2027a43553b0eec8ba3308e26c5e2e7eb39ca5ac220e71efb06c5f",
+            "rowSha256": "c6fc099d5fd2ba956de1a404ba75b0debce3db03317973025b8572e9e736776d",
+            "sourceId": "redhat-nvd"
+          }
+        ],
+        "urlSha256": "4ef756d84d82518cb27c44c270e10b11eeb63c1dd15f381f9b0691b82aab5859"
+      }
+    ],
+    "surplusUrlRows": 6,
+    "unchanged": 12955,
+    "verifiedRows": 19814
+  }
+}

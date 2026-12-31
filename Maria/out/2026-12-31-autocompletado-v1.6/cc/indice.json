@@ -1,0 +1,428 @@
+{
+  "files": [
+    {
+      "path": "archivo/records/alpine/edge.community/000001.jsonl",
+      "records": 531,
+      "sha256": "319e461338c704a8d4667a84cc683e335c9c8ebe16048138f40fccf56d2423de",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/edge.main/000001.jsonl",
+      "records": 313,
+      "sha256": "9bf62308a9bf04b56909a24a75e409f3ccca1c66f58220ea214979a51b08a37f",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.10.community/000001.jsonl",
+      "records": 80,
+      "sha256": "320378378697a9d3ae4b06681c0112f270b37d4d36d0c52b9be3652f02c00299",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.10.main/000001.jsonl",
+      "records": 205,
+      "sha256": "a787b7984467735ba12fe5a858454d49832c60db7cf27693527ea82347957f08",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.11.community/000001.jsonl",
+      "records": 99,
+      "sha256": "7657bfbc4f30f8961ea2adedcd0f272e110105ef2cb2fd1a366b02570e0ccf86",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.11.main/000001.jsonl",
+      "records": 223,
+      "sha256": "617556a270a250e84795b26eb1fbaf04a63f3b6806fb42a412ad0c4d188c4526",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.12.community/000001.jsonl",
+      "records": 156,
+      "sha256": "a68f06e9d69ed0ac5c78444dbf32bf7f03880ef4c32ce54b5f0501f67f4ac400",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.12.main/000001.jsonl",
+      "records": 209,
+      "sha256": "a2564f72766b4d9bcaebbfb00cf411c252b02f50ad5d24fc1ab223b2cd9ba5ff",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.13.community/000001.jsonl",
+      "records": 211,
+      "sha256": "d9e624327c5c675bdb3038bc2090bcc3f58105680b01c0c9a98e570a66ddcccb",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.13.main/000001.jsonl",
+      "records": 218,
+      "sha256": "ec67fc9f501e0325e365063bf50936e621497406c4322536417910eb210bce52",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.14.community/000001.jsonl",
+      "records": 235,
+      "sha256": "4dda812d6758013b432a1457ce56f83802305f21405094f721996b745a6b1626",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.14.main/000001.jsonl",
+      "records": 227,
+      "sha256": "0847bdc0b05f97876a16727f3170be3cec69a7c92fa8a6d8cf6034a7e199075a",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.15.community/000001.jsonl",
+      "records": 266,
+      "sha256": "5e286cd322895788152ccf555159c05495465e375b54777b5c91e01ed1af411c",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.15.main/000001.jsonl",
+      "records": 237,
+      "sha256": "79ddb89ea044c1ff8e8241a26fa67a08d2fb9f0d99991bd0579d20f52f5ad527",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.16.community/000001.jsonl",
+      "records": 304,
+      "sha256": "1d919d6ac06600f4eb9bb6ce30bbb6788728ceea8791665caa5b68460983d137",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.16.main/000001.jsonl",
+      "records": 244,
+      "sha256": "b015c521e8410ff675692e4a55f42f818131cb1bd5973f5cda6aaae8e3954341",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.17.community/000001.jsonl",
+      "records": 328,
+      "sha256": "ef83b7486fe551775b16816ef0ae267127d186fab78b85e8ecdc8fc56bf25b27",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.17.main/000001.jsonl",
+      "records": 248,
+      "sha256": "3e7910ca25d8b7e348805523802849e4d6d10e3acb10759affdc2aacdc387685",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.18.community/000001.jsonl",
+      "records": 355,
+      "sha256": "647c84eaa3c342f1698adfe54fefae6a7bff2ab98ee469d856659bbd5b4ef12b",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.18.main/000001.jsonl",
+      "records": 248,
+      "sha256": "d75ec352733a634d9e2b1e9cd00f87e005893b6a4dca594ffa87316c9ebe292a",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.19.community/000001.jsonl",
+      "records": 384,
+      "sha256": "fb6dcae7354e6b25dd0c68b4548d38bdde997853aa16f73d1f9a92912083148e",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.19.main/000001.jsonl",
+      "records": 261,
+      "sha256": "8d20692da91f879e149563da64ab19905aff51e86a2f654416fd68d05d03ae25",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.2.main/000001.jsonl",
+      "records": 57,
+      "sha256": "d92433d65fa1588d742f63a93c8a0b01bb3a7292e7052fa5788b19133b9e007b",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.20.community/000001.jsonl",
+      "records": 410,
+      "sha256": "44ed84cbb45123fc828f0251548c781881e6b6237709ac82f557b5c1cf9cdffe",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.20.main/000001.jsonl",
+      "records": 266,
+      "sha256": "fa4f35235f6fe746c8b96a1c906c49010c94d33b0c961d4a2e04082affc984a7",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.21.community/000001.jsonl",
+      "records": 425,
+      "sha256": "6b6937d955a394a9e8f6a1e63abe4410309c53ce352653c99a13379f64cf864e",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.21.main/000001.jsonl",
+      "records": 275,
+      "sha256": "04b1dbca02fe4bd89b1b0b68a585f2c8f8203526570ee8ae428138b2134bbeb7",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.22.community/000001.jsonl",
+      "records": 439,
+      "sha256": "58177cf4dfd54ead889593d5ddeb29a3df3b380af31cd00e1cf6386d43afbd29",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.22.main/000001.jsonl",
+      "records": 279,
+      "sha256": "80a4bec4eaad05e94cbc4ee88d630be377b193e7482efa065c6f0370b3a712f8",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.23.community/000001.jsonl",
+      "records": 461,
+      "sha256": "03b0be5cdb43c515dba20f3b27c311af870493a0b53cc1c0140a1bd4c3d27a73",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.23.main/000001.jsonl",
+      "records": 288,
+      "sha256": "cf9f351a5dba0344469a1d07025ba0a04ed2599c8c0cb556708fe636b5e9f881",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.24.community/000001.jsonl",
+      "records": 492,
+      "sha256": "599e54b7fbefa794ca2521dbcf36e8c83e458d702c4fc4cca3af21e86e275c8b",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.24.main/000001.jsonl",
+      "records": 295,
+      "sha256": "fa7035c6be0bd018b7fed536c8b2fa495419756adcb237b7a9a0d87d19b630d2",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.25.community/000001.jsonl",
+      "records": 526,
+      "sha256": "1a88112f9ab118e17f13612f6d463ad5979afeb9cb3b269f753983079c7fdf25",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.25.main/000001.jsonl",
+      "records": 306,
+      "sha256": "8d269607bc2075f113616a9705781de79c4ca9790e1940aef4dacd5951e0bb83",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.3.main/000001.jsonl",
+      "records": 93,
+      "sha256": "32164c92c4d89afcf3a800f58f3607fbe7c2012a81ae601773210601fb8bfe9e",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.4.community/000001.jsonl",
+      "records": 2,
+      "sha256": "a4f40085c325f8e31e517c3b9f6442851998f357fe2b38dbdceb9f52c60045da",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.4.main/000001.jsonl",
+      "records": 117,
+      "sha256": "a69270ef302dc00fbd8510de9d7f1a58f68c49dcd646d029f530b78bdb4e3a4d",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.5.community/000001.jsonl",
+      "records": 20,
+      "sha256": "7ffc8e5a9d1508ec63b72eff55c88fbde52aab66b9e9d28802c6febad1742194",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.5.main/000001.jsonl",
+      "records": 131,
+      "sha256": "75c37d42bf8e54deb5315f87eb5ea2fc8bac4f2435644aa992e976ec2ce2626e",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.6.community/000001.jsonl",
+      "records": 31,
+      "sha256": "e5d0d96a5485239441508b59cd108ed750892be50a29381ce25c9d931f21e316",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.6.main/000001.jsonl",
+      "records": 137,
+      "sha256": "e5a3855d812f2a88388dab91b2dabbd370da44305b26a1f49004bae39b83733e",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.7.community/000001.jsonl",
+      "records": 37,
+      "sha256": "7e38874b69546f1d4914d0100ff23ba494ec58dccc0fbd08344c4a891da764e1",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.7.main/000001.jsonl",
+      "records": 165,
+      "sha256": "cd2780cac915ae3ae9dfd3eb4ccd1d64dbac76d8df7440574a87aa802987799f",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.8.community/000001.jsonl",
+      "records": 45,
+      "sha256": "a269ed842f86962f1a8013bf2ab2ffe1c18e4d6684b1687cf4886d37937e3962",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.8.main/000001.jsonl",
+      "records": 179,
+      "sha256": "dca6732edbf74895f516c6de8dbb799cc5e72c54568f91b2391ad1825214ae63",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.9.community/000001.jsonl",
+      "records": 61,
+      "sha256": "85f6d6ca5acb8ee59c81ad126f2c8650c7f9bac042d66d3e14b9ebd08b6696a9",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "archivo/records/alpine/v3.9.main/000001.jsonl",
+      "records": 187,
+      "sha256": "1e24413217a500e097b3a5205779ced580b50d42d59d6b2a4e05ff797b0b079c",
+      "sourceKey": "archivo/alpine"
+    },
+    {
+      "path": "observatorio/records/alpine-community.jsonl",
+      "records": 521,
+      "sha256": "4a5a9aa97d965db52e29c900e55ffc860911277720afebbd408d6a0392da41d2",
+      "sourceKey": "observatorio/alpine-community"
+    },
+    {
+      "path": "observatorio/records/alpine-main.jsonl",
+      "records": 306,
+      "sha256": "2a0b5d735a7a816244a3ee47bcece35ed9101990aa44e2639a914b6727307c13",
+      "sourceKey": "observatorio/alpine-main"
+    },
+    {
+      "path": "observatorio/records/eu-cert-security-advisories.jsonl",
+      "records": 10,
+      "sha256": "4a40320466b7ce57306f37dad4d4145c185e5b1fee446f00a2a524525f00735d",
+      "sourceKey": "observatorio/eu-cert-security-advisories"
+    },
+    {
+      "path": "observatorio/records/eu-cert-security-guidance.jsonl",
+      "records": 10,
+      "sha256": "53f26927ebd16f919a265b2c0a13b457092c50b9b2a90f3e90cf51be6849f4e2",
+      "sourceKey": "observatorio/eu-cert-security-guidance"
+    },
+    {
+      "path": "observatorio/records/eu-cert-threat-intelligence.jsonl",
+      "records": 10,
+      "sha256": "c653c8ba0945a75caed5fe43edf04a3fe957b8656069ebdc8db734131fbf7c33",
+      "sourceKey": "observatorio/eu-cert-threat-intelligence"
+    },
+    {
+      "path": "observatorio/records/openeuler-osv.jsonl",
+      "records": 10592,
+      "sha256": "b5d5c5034e3c9026a71d4b652184863a8eaad5955be607a7fdb71e095557dd80",
+      "sourceKey": "observatorio/openeuler-osv"
+    },
+    {
+      "path": "observatorio/records/us-cisa.jsonl",
+      "records": 1882,
+      "sha256": "2eadb7b1f60db62a94b083e36544b8a5637c6ba3bf59e2483f1f96682c2eb98e",
+      "sourceKey": "observatorio/us-cisa"
+    }
+  ],
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "originalNotice": "LICENSE-DATA.md",
+  "proposalCount": 0,
+  "publicationAuthorized": false,
+  "recordsByCorpus": {
+    "archivo": 11306,
+    "observatorio": 13331
+  },
+  "root": "feeds/fox-cc/current",
+  "scope": "pointers_to_public_metadata_only",
+  "sourceTerms": {
+    "archivo/alpine": {
+      "accessEvidence": "https://secdb.alpinelinux.org/",
+      "attribution": [
+        "Alpine Linux Security Database"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "licenseNotice": "CC BY-SA 4.0, Alpine Linux SecDB; selección y transformación factual FOX.",
+      "rightsEvidence": "https://secdb.alpinelinux.org/license.txt"
+    },
+    "observatorio/alpine-community": {
+      "accessEvidence": "https://secdb.alpinelinux.org/",
+      "attribution": [
+        "Alpine Linux · v3.25 community"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "licenseNotice": "CC BY-SA 4.0 · proyección factual de Alpine SecDB",
+      "rightsEvidence": "https://secdb.alpinelinux.org/license.txt"
+    },
+    "observatorio/alpine-main": {
+      "accessEvidence": "https://secdb.alpinelinux.org/",
+      "attribution": [
+        "Alpine Linux · v3.25 main"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "licenseNotice": "CC BY-SA 4.0 · proyección factual de Alpine SecDB",
+      "rightsEvidence": "https://secdb.alpinelinux.org/license.txt"
+    },
+    "observatorio/eu-cert-security-advisories": {
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "attribution": [
+        "CERT-EU"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseNotice": "CC BY 4.0",
+      "rightsEvidence": "https://cert.europa.eu/legal-notice"
+    },
+    "observatorio/eu-cert-security-guidance": {
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "attribution": [
+        "CERT-EU"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseNotice": "CC BY 4.0",
+      "rightsEvidence": "https://cert.europa.eu/legal-notice"
+    },
+    "observatorio/eu-cert-threat-intelligence": {
+      "accessEvidence": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "attribution": [
+        "CERT-EU"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseNotice": "CC BY 4.0",
+      "rightsEvidence": "https://cert.europa.eu/legal-notice"
+    },
+    "observatorio/openeuler-osv": {
+      "accessEvidence": "https://repo.openeuler.org/security/data/osv/",
+      "attribution": [
+        "openEuler · OSV"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseNotice": "CC BY 4.0 · openEuler; excepciones de terceros",
+      "rightsEvidence": "https://repo.openeuler.org/security/data/osv/License.txt"
+    },
+    "observatorio/us-cisa": {
+      "accessEvidence": "https://github.com/cisagov/kev-data",
+      "attribution": [
+        "CISA"
+      ],
+      "license": "CC0-1.0",
+      "licenseNotice": "CC0 1.0",
+      "rightsEvidence": "https://github.com/cisagov/kev-data/blob/develop/LICENSE"
+    }
+  },
+  "upstream": {
+    "archivo": {
+      "generatedAt": "2026-12-31T22:05:49+00:00",
+      "manifestSha256": "8ed4f119055e9a24575d407a88b812c2b6034da46265407ed9d14f09b6bafc9e"
+    },
+    "observatorio": {
+      "generatedAt": "2026-12-31T21:58:05+00:00",
+      "manifestSha256": "d21a67efca92aa45b2d65aa10e6e354e81fa35668e732ddc7182d533667a18d4"
+    }
+  }
+}

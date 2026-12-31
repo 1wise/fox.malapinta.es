@@ -1,4 +1,4 @@
-# FOX NOC 0.2.29 — fuente completa de recuperación
+# FOX NOC 0.2.30 — fuente completa de recuperación
 Reconstruida a partir de las entregas estables, con árboles formativos, dossiers vivos, nube común y selector de edición CC, referencias cruzadas y cotejo CWE y Bugzilla a demanda y lecturas transversales. Contiene módulos, pruebas, plantillas estáticas utilizadas por la aplicación, catálogos de ejemplo, unidades de API/crawler/archivo/exportación/indexación local de etiquetas y publicador Git. Sin VMs, perfiles, claves, credenciales, datos de ejecución ni binarios dependientes de servidor.
 
 - `sha256sum -c SOURCE.sha256` verifica la entrega; `python3 -m unittest discover -s tests -q` desde este directorio con las dependencias instaladas verifica el código.
@@ -20,3 +20,5 @@ Reconstruida a partir de las entregas estables, con árboles formativos, dossier
 
 - Las versiones 0.2.27–0.2.29 integran mapa Cátedra v1/v2, 48 ramas y 67 conexiones; 180 etiquetas activas, 40 de hardware con reglas contextuales. La nube y el RAG v2 están en ambos dominios mediante las rutas existentes; la exportación RAG canónica sigue en fox.ask-jeeves.pro. Las 40 propuestas previas v1.4 no activadas conservan sus archivos.
 - El navegador estático está en dist/catedra/; servir una copia idéntica en el docroot del Guild, nunca pisar las cuentas. El intérprete TypeScript compilable, las pruebas de lotes y las instrucciones de derivación están en docs/mechanical/. El manifiesto de trabajo tiene rutas relativas al paquete de parche 0.2.29 publicado en Avatar/crawler/out; verificar allí las huellas. La reindexación histórica se completa localmente con el temporizador existente; los registros y sus hashes originales no se modifican.
+
+- FOX 0.2.30 incorpora en ambas fichas comunes el archivo público NVD/Alpine, con paginación independiente, filtro histórico por fuente/año y detalles en la misma vista. El parámetro opcional corpus=common añade commonCatalog al JSON sin cambiar el contrato por defecto. No se publican las fichas Debian locales. Los recuentos recientes/históricos pueden solaparse; no sumarlos como incidentes únicos. Producción comprobada el 31/12 a las 19:18 CET (467.488 registros históricos, 244.389 reetiquetados); el nuevo catálogo no reindexa ni descarga fichas.

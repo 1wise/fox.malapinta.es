@@ -1,0 +1,3561 @@
+{
+  "schema": "fox.catedra-mechanical-map.v1",
+  "status": "proposal_not_active",
+  "version": "1.6.0-candidate",
+  "mapSha256": "dcfc224b00f3cdf61ca26dad920467b21f12e44e50e74f1e3d22859ab64ead35",
+  "taxonomyConfigurationSha256": "fbb80a04fa15331bc8776c802c68fddb0a23e1fd105626eaf933ad9a40f9335e",
+  "baseTaxonomyVersion": "1.5.0",
+  "legacyProposalsStatus": "v1.4 proposals remain separately pending; no automatic activation",
+  "disciplineAliases": {
+    "data": "datos",
+    "systems": "sistemas",
+    "sys": "sistemas",
+    "monitor": "monitorizacion",
+    "penetration": "analisis_riesgos",
+    "risk_analysis": "analisis_riesgos",
+    "riesgos": "analisis_riesgos"
+  },
+  "labels": {
+    "datos": "Datos",
+    "sistemas": "Sistemas",
+    "monitorizacion": "Monitorización",
+    "riesgos": "Análisis de riesgos",
+    "cert": "CERT / CSIRT",
+    "directorio": "Directorios",
+    "alertas": "Boletines y alertas",
+    "mantenimiento": "Mantenimiento",
+    "formacion": "Formación",
+    "linux": "Linux",
+    "silicio": "Silicio",
+    "firmware": "Firmware",
+    "x86": "x86",
+    "arm": "Arm",
+    "gpu": "GPU",
+    "csaf": "CSAF",
+    "rss": "RSS",
+    "api": "API",
+    "respaldo": "Copias de seguridad",
+    "integridad": "Integridad",
+    "continuidad": "Continuidad",
+    "configuracion": "Configuración",
+    "actualizaciones": "Actualizaciones",
+    "registros": "Registros",
+    "trazabilidad": "Trazabilidad",
+    "capacidad": "Capacidad",
+    "metricas": "Métricas",
+    "disponibilidad": "Disponibilidad",
+    "dependencias": "Dependencias",
+    "acceso": "Control de acceso",
+    "autenticacion": "Autenticación",
+    "control": "Controles y mitigaciones",
+    "bases-de-datos": "Bases de datos",
+    "inventario": "Inventario",
+    "criptografia": "Criptografía y TLS",
+    "red": "Redes",
+    "procedencia": "Procedencia y atribución",
+    "derechos": "Metadatos de derechos (no autorización)",
+    "canal": "Canal de publicación",
+    "cobertura": "Cobertura geográfica o sectorial",
+    "laguna": "Información documental pendiente",
+    "hipotesis": "Hipótesis didáctica (Atlas)",
+    "observado": "Publicación observada (no incidente local)",
+    "vendor": "Fabricante",
+    "proyecto-libre": "Proyecto de software libre",
+    "hardware": "Hardware y plataformas",
+    "oracle": "Oracle",
+    "mongodb": "MongoDB",
+    "postgresql": "PostgreSQL",
+    "kernel": "Kernel",
+    "debian": "Debian",
+    "redhat": "Red Hat",
+    "referencia": "Referencia bibliográfica o canal",
+    "PostQuantum": "PostQuantum",
+    "HNDL": "Harvest Now, Decrypt Later",
+    "confidencialidad": "Confidencialidad",
+    "criptoagilidad": "Criptoagilidad",
+    "derechos-digitales": "Derechos digitales",
+    "desarrollo-sostenible": "Desarrollo sostenible",
+    "gobernanza-digital": "Gobernanza digital",
+    "ia-responsable": "IA responsable",
+    "privacidad": "Privacidad",
+    "software-libre": "Software libre",
+    "licencias": "Licencias",
+    "infraestructura-publica-digital": "Infraestructura pública digital",
+    "ciencia": "Ciencia",
+    "multilingue": "Multilingüe",
+    "intel": "Intel",
+    "amd": "AMD",
+    "mysql": "MySQL",
+    "mariadb": "MariaDB",
+    "openssl": "OpenSSL",
+    "openssh": "OpenSSH",
+    "nginx": "Nginx",
+    "kubernetes": "Kubernetes",
+    "virtualizacion": "Virtualización",
+    "contenedores": "Contenedores",
+    "cve": "Identificadores CVE",
+    "gestion-parches": "Gestión de parches",
+    "denegacion-servicio": "Denegación de servicio (según publicación)",
+    "certificados": "Certificados digitales",
+    "supply-chain": "Cadena de suministro",
+    "identidad": "Identidad digital",
+    "cert-eu": "CERT-EU",
+    "cert-fr": "CERT-FR",
+    "cisa-kev": "CISA · Catálogo KEV",
+    "conjunto-datos": "Conjunto de datos",
+    "eff": "EFF",
+    "letsencrypt": "Let’s Encrypt",
+    "nvd": "NVD / NIST",
+    "fedora": "Fedora",
+    "alpine": "Alpine Linux",
+    "openeuler": "openEuler",
+    "altlinux": "ALT Linux",
+    "bosslinux": "BOSS GNU/Linux",
+    "cnnvd": "CNNVD",
+    "cert-in": "CERT-In",
+    "bdu": "FSTEC / BDU",
+    "nvidia": "NVIDIA",
+    "edge-ai": "Edge AI",
+    "embedded": "Sistemas empotrados",
+    "esquemas-datos": "Esquemas y modelos de datos",
+    "redundancia": "Redundancia",
+    "arranque": "Arranque y recuperación",
+    "retencion": "Retención documental y de registros",
+    "observabilidad": "Observabilidad",
+    "anomalias": "Detección de anomalías",
+    "evaluacion-impacto": "Evaluación de impacto",
+    "dependencia-critica": "Dependencias críticas",
+    "remediacion": "Remediación verificable",
+    "priorizacion": "Priorización y triaje",
+    "cvss": "CVSS · puntuación de la fuente",
+    "cwe": "CWE · categoría documentada",
+    "severidad-critica": "Severidad crítica (publicada)",
+    "severidad-alta": "Severidad alta (publicada)",
+    "severidad-media": "Severidad media (publicada)",
+    "severidad-baja": "Severidad baja (publicada)",
+    "systemd": "systemd",
+    "journald": "journald",
+    "rsync": "rsync",
+    "grub": "GRUB",
+    "glibc": "glibc",
+    "sudo": "sudo",
+    "fail2ban": "Fail2Ban",
+    "auditd": "auditd",
+    "prometheus": "Prometheus",
+    "cron": "cron y temporizadores",
+    "selinux": "SELinux",
+    "nftables": "nftables",
+    "pam": "PAM",
+    "certbot": "Certbot",
+    "wireguard": "WireGuard",
+    "cifrado": "Cifrado",
+    "sistemas-archivos": "Sistemas de archivos",
+    "paquetes": "Paquetes y versiones",
+    "archivo-historico": "Archivo histórico",
+    "lectura-critica": "Lectura crítica y contraste",
+    "evidencia": "Evidencia verificable",
+    "restauracion": "Prueba de restauración",
+    "severidad-ninguna": "Severidad ninguna (publicada)"
+  },
+  "candidateTags": {
+    "memoria-volatil": {
+      "label": "Memoria volátil",
+      "aliases": [
+        "DRAM",
+        "SRAM",
+        "RAM",
+        "caché física"
+      ],
+      "activationGate": "Tipo de memoria mencionado explícitamente. RAM aislada puede ser ambigua; exigir contexto de hardware.",
+      "state": "candidate_not_active"
+    },
+    "memoria-persistente": {
+      "label": "Memoria persistente",
+      "aliases": [
+        "ROM",
+        "EEPROM",
+        "flash",
+        "eMMC"
+      ],
+      "activationGate": "Medio persistente concreto; no inferir que toda base de datos está en SSD.",
+      "state": "candidate_not_active"
+    },
+    "vram": {
+      "label": "Memoria de vídeo (VRAM)",
+      "aliases": [
+        "VRAM",
+        "video RAM",
+        "graphics memory"
+      ],
+      "activationGate": "VRAM o memoria de vídeo explicitada, no toda GPU.",
+      "state": "candidate_not_active"
+    },
+    "swap": {
+      "label": "Paginación / swap",
+      "aliases": [
+        "swap",
+        "swap space",
+        "pagefile"
+      ],
+      "activationGate": "Paginación de memoria o swap explícitos, no cualquier intercambio.",
+      "state": "candidate_not_active"
+    },
+    "particiones": {
+      "label": "Particiones y tablas",
+      "aliases": [
+        "partition table",
+        "GPT",
+        "MBR",
+        "partición de disco"
+      ],
+      "activationGate": "Contexto de discos/volúmenes; GPT solo no basta para evitar confundir modelo IA.",
+      "state": "candidate_not_active"
+    },
+    "volumenes": {
+      "label": "Volúmenes y montajes",
+      "aliases": [
+        "logical volume",
+        "LVM",
+        "mount point",
+        "volumen lógico"
+      ],
+      "activationGate": "Volumen de almacenamiento/montaje, no volumen genérico.",
+      "state": "candidate_not_active"
+    },
+    "ecc": {
+      "label": "ECC e integridad de memoria",
+      "aliases": [
+        "ECC memory",
+        "error correcting code",
+        "memoria ECC"
+      ],
+      "activationGate": "ECC de memoria explícito; no confundir criptografía elliptic curve.",
+      "state": "candidate_not_active"
+    },
+    "checksum": {
+      "label": "Sumas de comprobación",
+      "aliases": [
+        "checksum",
+        "SHA-256",
+        "checksum de bloque"
+      ],
+      "activationGate": "Integridad comprobable; algoritmo solo si se documenta uso de checksum, no autenticación.",
+      "state": "candidate_not_active"
+    },
+    "io-almacenamiento": {
+      "label": "E/S y colas de almacenamiento",
+      "aliases": [
+        "I/O queue",
+        "storage I/O",
+        "latencia disco"
+      ],
+      "activationGate": "Flujo físico o lógico de E/S documentado; no toda I/O.",
+      "state": "candidate_not_active"
+    },
+    "sanitizacion-medios": {
+      "label": "Sanitización de medios",
+      "aliases": [
+        "media sanitization",
+        "secure erase",
+        "borrado seguro"
+      ],
+      "activationGate": "Retirada o saneamiento de medio explícito; no confundir eliminación de archivo.",
+      "state": "candidate_not_active"
+    },
+    "cpu": {
+      "label": "CPU y procesadores",
+      "aliases": [
+        "CPU",
+        "processor",
+        "procesador"
+      ],
+      "activationGate": "Producto CPU explícito, no todo fabricante.",
+      "state": "candidate_not_active"
+    },
+    "soc": {
+      "label": "Sistemas en chip",
+      "aliases": [
+        "SoC",
+        "system on chip",
+        "système sur puce"
+      ],
+      "activationGate": "Arquitectura SoC explícita.",
+      "state": "candidate_not_active"
+    },
+    "risc-v": {
+      "label": "Arquitectura RISC-V",
+      "aliases": [
+        "RISC-V",
+        "RISCV"
+      ],
+      "activationGate": "Identificador exacto.",
+      "state": "candidate_not_active"
+    },
+    "npu": {
+      "label": "Aceleradores NPU",
+      "aliases": [
+        "NPU",
+        "neural processing unit"
+      ],
+      "activationGate": "Acelerador de inferencia explícito, no toda IA.",
+      "state": "candidate_not_active"
+    },
+    "numa": {
+      "label": "Memoria NUMA",
+      "aliases": [
+        "NUMA",
+        "non-uniform memory access"
+      ],
+      "activationGate": "Topología NUMA explícita.",
+      "state": "candidate_not_active"
+    },
+    "chipset": {
+      "label": "Chipset y controladoras",
+      "aliases": [
+        "chipset",
+        "memory controller",
+        "chipset de placa"
+      ],
+      "activationGate": "Componente explícito.",
+      "state": "candidate_not_active"
+    },
+    "uefi": {
+      "label": "BIOS / UEFI",
+      "aliases": [
+        "UEFI",
+        "BIOS",
+        "boot firmware"
+      ],
+      "activationGate": "BIOS o UEFI explícitos.",
+      "state": "candidate_not_active"
+    },
+    "microcodigo": {
+      "label": "Microcódigo",
+      "aliases": [
+        "microcode",
+        "microcódigo",
+        "microcode update"
+      ],
+      "activationGate": "Actualizar microcódigo no prueba que esté aplicado en un equipo.",
+      "state": "candidate_not_active"
+    },
+    "tpm": {
+      "label": "Trusted Platform Module",
+      "aliases": [
+        "TPM",
+        "trusted platform module"
+      ],
+      "activationGate": "Módulo TPM explícito; no toda autenticación.",
+      "state": "candidate_not_active"
+    },
+    "acpi": {
+      "label": "ACPI",
+      "aliases": [
+        "ACPI",
+        "advanced configuration and power interface"
+      ],
+      "activationGate": "Interfaz ACPI explícita.",
+      "state": "candidate_not_active"
+    },
+    "nvme": {
+      "label": "NVMe",
+      "aliases": [
+        "NVMe",
+        "NVM Express"
+      ],
+      "activationGate": "Protocolo o dispositivo explícito.",
+      "state": "candidate_not_active"
+    },
+    "sata-sas": {
+      "label": "SATA / SAS",
+      "aliases": [
+        "SATA",
+        "serial attached SCSI",
+        "SAS disk"
+      ],
+      "activationGate": "Interfaz documentada; SAS solo puede ser ambiguo.",
+      "state": "candidate_not_active"
+    },
+    "raid": {
+      "label": "RAID",
+      "aliases": [
+        "RAID",
+        "disk array",
+        "RAID array"
+      ],
+      "activationGate": "Matriz RAID explícita.",
+      "state": "candidate_not_active"
+    },
+    "energia": {
+      "label": "Potencia y alimentación",
+      "aliases": [
+        "power supply",
+        "UPS",
+        "consumo eléctrico"
+      ],
+      "activationGate": "Alimentación/potencia del equipo, no energía genérica.",
+      "state": "candidate_not_active"
+    },
+    "refrigeracion": {
+      "label": "Refrigeración y temperatura",
+      "aliases": [
+        "cooling fan",
+        "heatsink",
+        "thermal sensor",
+        "refrigeración"
+      ],
+      "activationGate": "Fenómeno térmico o ventilación explícito; no prueba un defecto.",
+      "state": "candidate_not_active"
+    },
+    "pcie": {
+      "label": "PCI Express",
+      "aliases": [
+        "PCIe",
+        "PCI Express"
+      ],
+      "activationGate": "Bus explícito.",
+      "state": "candidate_not_active"
+    },
+    "usb": {
+      "label": "USB",
+      "aliases": [
+        "USB",
+        "Universal Serial Bus"
+      ],
+      "activationGate": "Dispositivo/bus explícito.",
+      "state": "candidate_not_active"
+    },
+    "nic": {
+      "label": "Interfaz física de red",
+      "aliases": [
+        "NIC",
+        "network interface card",
+        "tarjeta de red"
+      ],
+      "activationGate": "NIC física o virtual identificada; no toda conectividad.",
+      "state": "candidate_not_active"
+    },
+    "sensores": {
+      "label": "Sensores y telemetría física",
+      "aliases": [
+        "thermal sensor",
+        "voltage sensor",
+        "fan RPM",
+        "sensor físico"
+      ],
+      "activationGate": "Sensor o magnitud explícitos. No confundir con métricas observadas propias.",
+      "state": "candidate_not_active"
+    },
+    "ras": {
+      "label": "RAS de hardware",
+      "aliases": [
+        "hardware RAS",
+        "reliability availability serviceability"
+      ],
+      "activationGate": "RAS de hardware explícito; no acceso remoto RAS.",
+      "state": "candidate_not_active"
+    },
+    "edac": {
+      "label": "EDAC",
+      "aliases": [
+        "EDAC",
+        "error detection and correction"
+      ],
+      "activationGate": "Subsistema EDAC del hardware, no corrección genérica.",
+      "state": "candidate_not_active"
+    },
+    "smart-disco": {
+      "label": "SMART de almacenamiento",
+      "aliases": [
+        "S.M.A.R.T.",
+        "SMART disk",
+        "SMART attribute"
+      ],
+      "activationGate": "Dato SMART del disco, no adjetivo smart.",
+      "state": "candidate_not_active"
+    },
+    "desgaste-medios": {
+      "label": "Desgaste de almacenamiento",
+      "aliases": [
+        "wear leveling",
+        "TBW",
+        "endurance SSD"
+      ],
+      "activationGate": "Indicador de desgaste explícito.",
+      "state": "candidate_not_active"
+    },
+    "throttling": {
+      "label": "Reducción térmica de rendimiento",
+      "aliases": [
+        "thermal throttling",
+        "power throttling"
+      ],
+      "activationGate": "Causa térmica/energética explícita; no toda limitación de API.",
+      "state": "candidate_not_active"
+    },
+    "aer-pcie": {
+      "label": "PCIe AER",
+      "aliases": [
+        "PCIe AER",
+        "advanced error reporting"
+      ],
+      "activationGate": "AER de PCIe explícito.",
+      "state": "candidate_not_active"
+    },
+    "bmc": {
+      "label": "Gestión BMC",
+      "aliases": [
+        "BMC",
+        "baseboard management controller"
+      ],
+      "activationGate": "Componente BMC explícito.",
+      "state": "candidate_not_active"
+    },
+    "iommu": {
+      "label": "IOMMU / DMA",
+      "aliases": [
+        "IOMMU",
+        "DMA remapping",
+        "direct memory access"
+      ],
+      "activationGate": "Mención explícita con contexto técnico; no prueba explotación.",
+      "state": "candidate_not_active"
+    },
+    "acceso-fisico": {
+      "label": "Acceso y custodia física",
+      "aliases": [
+        "physical access",
+        "tamper evidence",
+        "custodia física"
+      ],
+      "activationGate": "Condición física expresamente documentada.",
+      "state": "candidate_not_active"
+    },
+    "obsolescencia": {
+      "label": "Obsolescencia y soporte de hardware",
+      "aliases": [
+        "end-of-life hardware",
+        "EOL hardware",
+        "fin de soporte equipo"
+      ],
+      "activationGate": "Estado o fecha documentados por fuente, no inferir de la antigüedad.",
+      "state": "candidate_not_active"
+    },
+    "ups": {
+      "label": "SAI / UPS",
+      "aliases": [
+        "uninterruptible power supply",
+        "sistema alimentación ininterrumpida"
+      ],
+      "activationGate": "Equipo UPS explícito; siglas UPS requieren contexto.",
+      "state": "candidate_not_active"
+    }
+  },
+  "groups": {
+    "disciplinas": [
+      "datos",
+      "monitorizacion",
+      "riesgos",
+      "sistemas"
+    ],
+    "tipoFuente": [
+      "alertas",
+      "cert",
+      "directorio",
+      "formacion",
+      "proyecto-libre",
+      "vendor"
+    ],
+    "canal": [
+      "api",
+      "canal",
+      "conjunto-datos",
+      "csaf",
+      "rss"
+    ],
+    "estadoDocumental": [
+      "archivo-historico",
+      "cobertura",
+      "hipotesis",
+      "laguna",
+      "observado",
+      "referencia"
+    ],
+    "derechos": [
+      "derechos",
+      "licencias",
+      "procedencia"
+    ],
+    "entidades-productos-editores": [
+      "amd",
+      "bdu",
+      "bosslinux",
+      "cert-eu",
+      "cert-fr",
+      "cert-in",
+      "cisa-kev",
+      "cnnvd",
+      "eff",
+      "intel",
+      "letsencrypt",
+      "mariadb",
+      "mongodb",
+      "mysql",
+      "nvd",
+      "nvidia",
+      "oracle",
+      "postgresql",
+      "redhat"
+    ],
+    "ecosistemas": [
+      "alpine",
+      "altlinux",
+      "debian",
+      "fedora",
+      "kernel",
+      "linux",
+      "openeuler",
+      "software-libre"
+    ],
+    "hardware": [
+      "acceso-fisico",
+      "acpi",
+      "aer-pcie",
+      "arm",
+      "bmc",
+      "checksum",
+      "chipset",
+      "cpu",
+      "desgaste-medios",
+      "ecc",
+      "edac",
+      "edge-ai",
+      "embedded",
+      "energia",
+      "firmware",
+      "gpu",
+      "hardware",
+      "io-almacenamiento",
+      "iommu",
+      "memoria-persistente",
+      "memoria-volatil",
+      "microcodigo",
+      "nic",
+      "npu",
+      "numa",
+      "nvme",
+      "obsolescencia",
+      "particiones",
+      "pcie",
+      "raid",
+      "ras",
+      "refrigeracion",
+      "risc-v",
+      "sanitizacion-medios",
+      "sata-sas",
+      "sensores",
+      "silicio",
+      "smart-disco",
+      "soc",
+      "swap",
+      "throttling",
+      "tpm",
+      "uefi",
+      "ups",
+      "usb",
+      "volumenes",
+      "vram",
+      "x86"
+    ],
+    "tecnologia": [
+      "auditd",
+      "bases-de-datos",
+      "certbot",
+      "certificados",
+      "contenedores",
+      "cron",
+      "fail2ban",
+      "glibc",
+      "grub",
+      "journald",
+      "kubernetes",
+      "nftables",
+      "nginx",
+      "openssh",
+      "openssl",
+      "pam",
+      "paquetes",
+      "prometheus",
+      "red",
+      "rsync",
+      "selinux",
+      "sistemas-archivos",
+      "sudo",
+      "systemd",
+      "virtualizacion",
+      "wireguard"
+    ],
+    "operaciones": [
+      "acceso",
+      "actualizaciones",
+      "anomalias",
+      "arranque",
+      "autenticacion",
+      "capacidad",
+      "configuracion",
+      "continuidad",
+      "control",
+      "dependencia-critica",
+      "dependencias",
+      "disponibilidad",
+      "esquemas-datos",
+      "evaluacion-impacto",
+      "evidencia",
+      "gestion-parches",
+      "identidad",
+      "integridad",
+      "inventario",
+      "lectura-critica",
+      "mantenimiento",
+      "metricas",
+      "observabilidad",
+      "priorizacion",
+      "redundancia",
+      "registros",
+      "remediacion",
+      "respaldo",
+      "restauracion",
+      "retencion",
+      "trazabilidad"
+    ],
+    "temas": [
+      "HNDL",
+      "PostQuantum",
+      "ciencia",
+      "cifrado",
+      "confidencialidad",
+      "criptoagilidad",
+      "criptografia",
+      "denegacion-servicio",
+      "derechos-digitales",
+      "desarrollo-sostenible",
+      "gobernanza-digital",
+      "ia-responsable",
+      "infraestructura-publica-digital",
+      "multilingue",
+      "privacidad",
+      "supply-chain"
+    ],
+    "evaluacionDocumentada": [
+      "cve",
+      "cvss",
+      "cwe",
+      "severidad-alta",
+      "severidad-baja",
+      "severidad-critica",
+      "severidad-media",
+      "severidad-ninguna"
+    ]
+  },
+  "facetOnly": [
+    "alertas",
+    "amd",
+    "api",
+    "archivo-historico",
+    "bdu",
+    "bosslinux",
+    "canal",
+    "cert",
+    "cert-eu",
+    "cert-fr",
+    "cert-in",
+    "cisa-kev",
+    "cnnvd",
+    "cobertura",
+    "conjunto-datos",
+    "csaf",
+    "cve",
+    "cvss",
+    "cwe",
+    "datos",
+    "derechos",
+    "directorio",
+    "eff",
+    "formacion",
+    "hipotesis",
+    "intel",
+    "laguna",
+    "letsencrypt",
+    "licencias",
+    "mariadb",
+    "mongodb",
+    "monitorizacion",
+    "mysql",
+    "nvd",
+    "nvidia",
+    "observado",
+    "oracle",
+    "postgresql",
+    "procedencia",
+    "proyecto-libre",
+    "redhat",
+    "referencia",
+    "riesgos",
+    "rss",
+    "severidad-alta",
+    "severidad-baja",
+    "severidad-critica",
+    "severidad-media",
+    "severidad-ninguna",
+    "sistemas",
+    "vendor"
+  ],
+  "requiresContextTags": [
+    "capacidad",
+    "integridad",
+    "registros",
+    "acceso",
+    "control",
+    "disponibilidad",
+    "dependencias",
+    "identidad",
+    "metricas",
+    "trazabilidad",
+    "configuracion",
+    "mantenimiento",
+    "actualizaciones",
+    "red"
+  ],
+  "branches": {
+    "integridad-copia": {
+      "primaryTags": [
+        "checksum",
+        "ecc",
+        "integridad"
+      ],
+      "relatedTags": [
+        "cifrado",
+        "evidencia",
+        "respaldo",
+        "rsync",
+        "sistemas-archivos",
+        "trazabilidad"
+      ],
+      "discipline": "datos",
+      "label": "Integridad y comprobación de copias",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "integridad",
+      "originalStudyTags": [
+        "integridad",
+        "respaldo",
+        "rsync",
+        "sistemas-archivos",
+        "cifrado"
+      ]
+    },
+    "respaldo-datos": {
+      "primaryTags": [
+        "respaldo",
+        "restauracion"
+      ],
+      "relatedTags": [
+        "continuidad",
+        "integridad",
+        "registros",
+        "rsync",
+        "sistemas-archivos"
+      ],
+      "discipline": "datos",
+      "label": "Respaldo y recuperación",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "respaldo",
+      "originalStudyTags": [
+        "respaldo",
+        "restauracion",
+        "rsync",
+        "continuidad",
+        "sistemas-archivos"
+      ]
+    },
+    "esquemas-datos": {
+      "primaryTags": [
+        "bases-de-datos",
+        "esquemas-datos",
+        "particiones",
+        "volumenes"
+      ],
+      "relatedTags": [
+        "mariadb",
+        "mongodb",
+        "mysql",
+        "oracle",
+        "postgresql",
+        "sistemas-archivos"
+      ],
+      "discipline": "datos",
+      "label": "Esquemas y cambios",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "esquemas-datos",
+      "originalStudyTags": [
+        "esquemas-datos",
+        "bases-de-datos",
+        "postgresql",
+        "mariadb",
+        "mysql",
+        "mongodb"
+      ]
+    },
+    "registro-cambios": {
+      "primaryTags": [
+        "registros",
+        "trazabilidad"
+      ],
+      "relatedTags": [
+        "actualizaciones",
+        "auditd",
+        "configuracion",
+        "inventario",
+        "journald",
+        "retencion"
+      ],
+      "discipline": "datos",
+      "label": "Registro de cambios",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "registros",
+      "originalStudyTags": [
+        "registros",
+        "journald",
+        "auditd",
+        "retencion",
+        "actualizaciones"
+      ]
+    },
+    "fuentes-contraste": {
+      "primaryTags": [
+        "evidencia",
+        "lectura-critica"
+      ],
+      "relatedTags": [
+        "cve",
+        "cvss",
+        "cwe",
+        "derechos",
+        "licencias",
+        "procedencia",
+        "referencia",
+        "trazabilidad"
+      ],
+      "discipline": "datos",
+      "label": "Procedencia y contraste de fuentes",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "procedencia",
+      "originalStudyTags": [
+        "cve",
+        "cwe",
+        "cvss",
+        "referencia",
+        "licencias"
+      ]
+    },
+    "capacidad-datos": {
+      "primaryTags": [
+        "capacidad",
+        "io-almacenamiento",
+        "memoria-persistente",
+        "memoria-volatil",
+        "swap",
+        "vram"
+      ],
+      "relatedTags": [
+        "bases-de-datos",
+        "metricas",
+        "retencion",
+        "sistemas-archivos"
+      ],
+      "discipline": "datos",
+      "label": "Volumen y capacidad",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "capacidad",
+      "originalStudyTags": [
+        "capacidad",
+        "metricas",
+        "sistemas-archivos",
+        "bases-de-datos",
+        "retencion"
+      ]
+    },
+    "hw-memoria-volatil": {
+      "primaryTags": [
+        "memoria-volatil",
+        "swap",
+        "vram"
+      ],
+      "relatedTags": [
+        "capacidad",
+        "ecc",
+        "gpu"
+      ],
+      "discipline": "datos",
+      "label": "Memoria volátil: DRAM, SRAM, caché, VRAM, swap",
+      "layer": "hardware",
+      "anchor": "capacidad-datos",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-memoria-persistente": {
+      "primaryTags": [
+        "memoria-persistente",
+        "nvme",
+        "sata-sas"
+      ],
+      "relatedTags": [
+        "capacidad",
+        "integridad",
+        "sistemas-archivos"
+      ],
+      "discipline": "datos",
+      "label": "Memoria no volátil: ROM, EEPROM, flash, HDD, SSD, eMMC",
+      "layer": "hardware",
+      "anchor": "integridad-copia",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-particiones": {
+      "primaryTags": [
+        "particiones",
+        "volumenes"
+      ],
+      "relatedTags": [
+        "nvme",
+        "respaldo",
+        "sata-sas",
+        "sistemas-archivos"
+      ],
+      "discipline": "datos",
+      "label": "Particiones, sectores, GPT/MBR, volúmenes y montajes",
+      "layer": "hardware",
+      "anchor": "esquemas-datos",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-integridad-medios": {
+      "primaryTags": [
+        "checksum",
+        "ecc",
+        "edac",
+        "smart-disco"
+      ],
+      "relatedTags": [
+        "desgaste-medios",
+        "integridad",
+        "ras"
+      ],
+      "discipline": "datos",
+      "label": "Integridad, ECC, checksum, errores de almacenamiento",
+      "layer": "hardware",
+      "anchor": "integridad-copia",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-io-datos": {
+      "primaryTags": [
+        "io-almacenamiento",
+        "nvme",
+        "pcie",
+        "sata-sas"
+      ],
+      "relatedTags": [
+        "capacidad",
+        "metricas",
+        "raid"
+      ],
+      "discipline": "datos",
+      "label": "Flujo y rendimiento de datos: buses, colas, latencia, ancho de banda",
+      "layer": "hardware",
+      "anchor": "capacidad-datos",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-retencion": {
+      "primaryTags": [
+        "desgaste-medios",
+        "sanitizacion-medios"
+      ],
+      "relatedTags": [
+        "memoria-persistente",
+        "privacidad",
+        "respaldo",
+        "restauracion",
+        "retencion"
+      ],
+      "discipline": "datos",
+      "label": "Ciclo físico de datos, copias, recuperación, retirada y sanitización",
+      "layer": "hardware",
+      "anchor": "respaldo-datos",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "redundancia-servicio": {
+      "primaryTags": [
+        "raid",
+        "redundancia"
+      ],
+      "relatedTags": [
+        "continuidad",
+        "dependencia-critica",
+        "disponibilidad",
+        "kubernetes",
+        "ups",
+        "virtualizacion"
+      ],
+      "discipline": "sistemas",
+      "label": "Redundancia de servicios",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "redundancia",
+      "originalStudyTags": [
+        "redundancia",
+        "continuidad",
+        "disponibilidad",
+        "virtualizacion",
+        "kubernetes"
+      ]
+    },
+    "arranque-configuracion": {
+      "primaryTags": [
+        "acpi",
+        "arranque",
+        "configuracion",
+        "grub",
+        "uefi"
+      ],
+      "relatedTags": [
+        "firmware",
+        "kernel",
+        "microcodigo",
+        "systemd",
+        "tpm"
+      ],
+      "discipline": "sistemas",
+      "label": "Arranque y configuración",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "arranque",
+      "originalStudyTags": [
+        "arranque",
+        "grub",
+        "systemd",
+        "configuracion",
+        "kernel"
+      ]
+    },
+    "dependencia-nodo": {
+      "primaryTags": [
+        "dependencia-critica",
+        "dependencias"
+      ],
+      "relatedTags": [
+        "contenedores",
+        "firmware",
+        "inventario",
+        "kubernetes",
+        "paquetes",
+        "supply-chain",
+        "virtualizacion"
+      ],
+      "discipline": "sistemas",
+      "label": "Dependencias y nodos",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "dependencias",
+      "originalStudyTags": [
+        "dependencias",
+        "supply-chain",
+        "contenedores",
+        "kubernetes",
+        "paquetes",
+        "firmware",
+        "inventario"
+      ]
+    },
+    "actualizacion-sistema": {
+      "primaryTags": [
+        "actualizaciones",
+        "gestion-parches",
+        "microcodigo",
+        "paquetes"
+      ],
+      "relatedTags": [
+        "configuracion",
+        "firmware",
+        "glibc",
+        "kernel",
+        "linux"
+      ],
+      "discipline": "sistemas",
+      "label": "Actualización y compatibilidad",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "actualizaciones",
+      "originalStudyTags": [
+        "actualizaciones",
+        "gestion-parches",
+        "paquetes",
+        "kernel",
+        "glibc"
+      ]
+    },
+    "control-acceso": {
+      "primaryTags": [
+        "acceso",
+        "autenticacion",
+        "control",
+        "identidad"
+      ],
+      "relatedTags": [
+        "certificados",
+        "directorio",
+        "openssh",
+        "pam",
+        "selinux",
+        "sudo"
+      ],
+      "discipline": "sistemas",
+      "label": "Permisos y control de acceso",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "acceso",
+      "originalStudyTags": [
+        "acceso",
+        "autenticacion",
+        "identidad",
+        "sudo",
+        "pam",
+        "selinux",
+        "openssh",
+        "directorio",
+        "certificados"
+      ]
+    },
+    "capacidad-sistema": {
+      "primaryTags": [
+        "capacidad",
+        "cpu",
+        "gpu",
+        "npu"
+      ],
+      "relatedTags": [
+        "contenedores",
+        "edge-ai",
+        "embedded",
+        "energia",
+        "hardware",
+        "memoria-volatil",
+        "metricas",
+        "virtualizacion"
+      ],
+      "discipline": "sistemas",
+      "label": "Recursos y capacidad",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "capacidad",
+      "originalStudyTags": [
+        "capacidad",
+        "metricas",
+        "virtualizacion",
+        "contenedores",
+        "hardware",
+        "embedded",
+        "edge-ai"
+      ]
+    },
+    "hw-arquitectura": {
+      "primaryTags": [
+        "arm",
+        "cpu",
+        "gpu",
+        "npu",
+        "risc-v",
+        "soc",
+        "x86"
+      ],
+      "relatedTags": [
+        "edge-ai",
+        "embedded",
+        "silicio",
+        "vram"
+      ],
+      "discipline": "sistemas",
+      "label": "Arquitecturas CPU/SoC, x86-64, ARM, RISC-V; GPU/NPU",
+      "layer": "hardware",
+      "anchor": "capacidad-sistema",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-placa": {
+      "primaryTags": [
+        "chipset",
+        "ecc",
+        "numa"
+      ],
+      "relatedTags": [
+        "cpu",
+        "firmware",
+        "memoria-volatil",
+        "soc"
+      ],
+      "discipline": "sistemas",
+      "label": "Placa, chipset, DDR/ECC, NUMA y controladores",
+      "layer": "hardware",
+      "anchor": "dependencia-nodo",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-arranque": {
+      "primaryTags": [
+        "acpi",
+        "firmware",
+        "microcodigo",
+        "tpm",
+        "uefi"
+      ],
+      "relatedTags": [
+        "arranque",
+        "control",
+        "grub"
+      ],
+      "discipline": "sistemas",
+      "label": "BIOS/UEFI, firmware, microcódigo, ACPI, TPM y cadena de arranque",
+      "layer": "hardware",
+      "anchor": "arranque-configuracion",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-almacenamiento": {
+      "primaryTags": [
+        "nvme",
+        "raid",
+        "sata-sas"
+      ],
+      "relatedTags": [
+        "desgaste-medios",
+        "memoria-persistente",
+        "redundancia",
+        "respaldo"
+      ],
+      "discipline": "sistemas",
+      "label": "Discos, controladoras SATA/SAS/NVMe, RAID y reposición",
+      "layer": "hardware",
+      "anchor": "redundancia-servicio",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-energia": {
+      "primaryTags": [
+        "energia",
+        "refrigeracion",
+        "ups"
+      ],
+      "relatedTags": [
+        "capacidad",
+        "disponibilidad",
+        "sensores"
+      ],
+      "discipline": "sistemas",
+      "label": "Alimentación, refrigeración, disipación, UPS, rack y entorno",
+      "layer": "hardware",
+      "anchor": "capacidad-sistema",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-perifericos": {
+      "primaryTags": [
+        "embedded",
+        "nic",
+        "pcie",
+        "usb"
+      ],
+      "relatedTags": [
+        "edge-ai",
+        "io-almacenamiento",
+        "virtualizacion"
+      ],
+      "discipline": "sistemas",
+      "label": "PCIe, USB, NIC, interfaces, controladores, virtualización y embedded",
+      "layer": "hardware",
+      "anchor": "actualizacion-sistema",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "metricas-umbral": {
+      "primaryTags": [
+        "metricas",
+        "sensores"
+      ],
+      "relatedTags": [
+        "capacidad",
+        "observabilidad",
+        "prometheus"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Métricas y umbrales",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "metricas",
+      "originalStudyTags": [
+        "metricas",
+        "prometheus",
+        "observabilidad",
+        "capacidad"
+      ]
+    },
+    "alertas-silencios": {
+      "primaryTags": [
+        "anomalias",
+        "observabilidad"
+      ],
+      "relatedTags": [
+        "alertas",
+        "disponibilidad",
+        "fail2ban",
+        "journald",
+        "prometheus",
+        "smart-disco"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Alertas y silencios",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "alertas",
+      "originalStudyTags": [
+        "observabilidad",
+        "anomalias",
+        "fail2ban",
+        "journald",
+        "prometheus"
+      ]
+    },
+    "retencion-registros": {
+      "primaryTags": [
+        "registros",
+        "retencion"
+      ],
+      "relatedTags": [
+        "auditd",
+        "journald",
+        "privacidad",
+        "trazabilidad"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Retención de registros",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "retencion",
+      "originalStudyTags": [
+        "retencion",
+        "registros",
+        "journald",
+        "auditd",
+        "privacidad"
+      ]
+    },
+    "disponibilidad-servicio": {
+      "primaryTags": [
+        "disponibilidad",
+        "redundancia"
+      ],
+      "relatedTags": [
+        "continuidad",
+        "denegacion-servicio",
+        "nic",
+        "red",
+        "wireguard"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Disponibilidad y comprobaciones",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "disponibilidad",
+      "originalStudyTags": [
+        "disponibilidad",
+        "continuidad",
+        "denegacion-servicio",
+        "redundancia"
+      ]
+    },
+    "observabilidad-panel": {
+      "primaryTags": [
+        "observabilidad",
+        "prometheus"
+      ],
+      "relatedTags": [
+        "journald",
+        "metricas",
+        "registros",
+        "sensores"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Observabilidad y paneles",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "observabilidad",
+      "originalStudyTags": [
+        "observabilidad",
+        "metricas",
+        "prometheus",
+        "journald"
+      ]
+    },
+    "anomalias-eventos": {
+      "primaryTags": [
+        "anomalias",
+        "edac",
+        "ras"
+      ],
+      "relatedTags": [
+        "auditd",
+        "cwe",
+        "fail2ban",
+        "observabilidad",
+        "registros",
+        "sensores"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Eventos y anomalías",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "anomalias",
+      "originalStudyTags": [
+        "anomalias",
+        "registros",
+        "auditd",
+        "fail2ban",
+        "observabilidad"
+      ]
+    },
+    "hw-sensores": {
+      "primaryTags": [
+        "energia",
+        "refrigeracion",
+        "sensores"
+      ],
+      "relatedTags": [
+        "bmc",
+        "metricas",
+        "ups"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Sensores físicos: temperatura, tensión, corriente, potencia, ventilación",
+      "layer": "hardware",
+      "anchor": "metricas-umbral",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-ras-memoria": {
+      "primaryTags": [
+        "ecc",
+        "edac",
+        "ras"
+      ],
+      "relatedTags": [
+        "anomalias",
+        "memoria-volatil"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Memoria y RAS: ECC, EDAC, errores corregibles e incorregibles",
+      "layer": "hardware",
+      "anchor": "anomalias-eventos",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-disco-salud": {
+      "primaryTags": [
+        "desgaste-medios",
+        "nvme",
+        "smart-disco"
+      ],
+      "relatedTags": [
+        "alertas",
+        "refrigeracion",
+        "sensores"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Salud HDD/SSD/NVMe: SMART, errores, desgaste y temperatura",
+      "layer": "hardware",
+      "anchor": "alertas-silencios",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-rendimiento": {
+      "primaryTags": [
+        "io-almacenamiento",
+        "throttling",
+        "vram"
+      ],
+      "relatedTags": [
+        "capacidad",
+        "cpu",
+        "energia",
+        "gpu",
+        "metricas"
+      ],
+      "discipline": "monitorizacion",
+      "label": "CPU/GPU: carga, MHz, throttling, energía, VRAM",
+      "layer": "hardware",
+      "anchor": "metricas-umbral",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-buses-red": {
+      "primaryTags": [
+        "aer-pcie",
+        "nic",
+        "pcie"
+      ],
+      "relatedTags": [
+        "disponibilidad",
+        "red",
+        "wireguard"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Buses y enlaces: PCIe AER, NIC, retransmisiones y errores",
+      "layer": "hardware",
+      "anchor": "disponibilidad-servicio",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-baselines": {
+      "primaryTags": [
+        "bmc",
+        "ups"
+      ],
+      "relatedTags": [
+        "mantenimiento",
+        "metricas",
+        "refrigeracion",
+        "registros",
+        "retencion"
+      ],
+      "discipline": "monitorizacion",
+      "label": "Estado del equipo: línea base, reinicios, BMC/UPS y mantenimiento",
+      "layer": "hardware",
+      "anchor": "retencion-registros",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "control-riesgo": {
+      "primaryTags": [
+        "acceso",
+        "autenticacion",
+        "cifrado",
+        "control"
+      ],
+      "relatedTags": [
+        "certificados",
+        "confidencialidad",
+        "identidad",
+        "nftables",
+        "openssl",
+        "privacidad",
+        "selinux",
+        "wireguard"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Controles de riesgo",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "control",
+      "originalStudyTags": [
+        "control",
+        "acceso",
+        "autenticacion",
+        "selinux",
+        "cifrado",
+        "nftables",
+        "openssl",
+        "wireguard",
+        "privacidad",
+        "identidad",
+        "certificados"
+      ]
+    },
+    "impacto": {
+      "primaryTags": [
+        "confidencialidad",
+        "disponibilidad",
+        "evaluacion-impacto",
+        "integridad"
+      ],
+      "relatedTags": [
+        "cve",
+        "cvss",
+        "cwe",
+        "severidad-critica"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Evaluación de impacto",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "evaluacion-impacto",
+      "originalStudyTags": [
+        "evaluacion-impacto",
+        "cvss",
+        "cwe",
+        "confidencialidad",
+        "disponibilidad"
+      ]
+    },
+    "dependencia-critica": {
+      "primaryTags": [
+        "dependencia-critica",
+        "dependencias",
+        "supply-chain"
+      ],
+      "relatedTags": [
+        "firmware",
+        "inventario",
+        "kernel",
+        "proyecto-libre"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Dependencias críticas",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "dependencia-critica",
+      "originalStudyTags": [
+        "dependencia-critica",
+        "supply-chain",
+        "dependencias",
+        "kernel",
+        "firmware"
+      ]
+    },
+    "continuidad-prueba": {
+      "primaryTags": [
+        "continuidad",
+        "redundancia",
+        "restauracion"
+      ],
+      "relatedTags": [
+        "disponibilidad",
+        "evidencia",
+        "respaldo"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Continuidad y pruebas",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "continuidad",
+      "originalStudyTags": [
+        "continuidad",
+        "restauracion",
+        "respaldo",
+        "redundancia"
+      ]
+    },
+    "remediacion": {
+      "primaryTags": [
+        "actualizaciones",
+        "gestion-parches",
+        "remediacion"
+      ],
+      "relatedTags": [
+        "HNDL",
+        "PostQuantum",
+        "certbot",
+        "criptoagilidad",
+        "paquetes"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Mitigación y remediación",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "remediacion",
+      "originalStudyTags": [
+        "remediacion",
+        "gestion-parches",
+        "actualizaciones",
+        "criptoagilidad",
+        "PostQuantum",
+        "certbot"
+      ]
+    },
+    "priorizacion": {
+      "primaryTags": [
+        "evaluacion-impacto",
+        "priorizacion"
+      ],
+      "relatedTags": [
+        "HNDL",
+        "PostQuantum",
+        "cisa-kev",
+        "cvss",
+        "cwe",
+        "severidad-alta",
+        "severidad-critica"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Priorización y riesgo residual",
+      "layer": "fundamentos",
+      "anchor": null,
+      "originalFocusTag": "priorizacion",
+      "originalStudyTags": [
+        "priorizacion",
+        "cvss",
+        "cisa-kev",
+        "evaluacion-impacto",
+        "PostQuantum",
+        "HNDL"
+      ]
+    },
+    "hw-confianza-firmware": {
+      "primaryTags": [
+        "firmware",
+        "microcodigo",
+        "tpm",
+        "uefi"
+      ],
+      "relatedTags": [
+        "control",
+        "supply-chain"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Firmware, microcódigo, cadena de confianza y recuperación",
+      "layer": "hardware",
+      "anchor": "control-riesgo",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-acceso-fisico": {
+      "primaryTags": [
+        "acceso-fisico"
+      ],
+      "relatedTags": [
+        "acceso",
+        "control",
+        "hardware",
+        "inventario",
+        "privacidad"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Acceso físico, inventario, custodia y manipulación",
+      "layer": "hardware",
+      "anchor": "control-riesgo",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-aislamiento": {
+      "primaryTags": [
+        "bmc",
+        "iommu",
+        "usb"
+      ],
+      "relatedTags": [
+        "acceso",
+        "control",
+        "pcie",
+        "virtualizacion"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "DMA/IOMMU, dispositivos externos, BMC y zonas de confianza",
+      "layer": "hardware",
+      "anchor": "dependencia-critica",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-datos-riesgo": {
+      "primaryTags": [
+        "memoria-persistente",
+        "memoria-volatil",
+        "sanitizacion-medios"
+      ],
+      "relatedTags": [
+        "cifrado",
+        "confidencialidad",
+        "privacidad",
+        "retencion"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Datos residuales, memoria, cifrado y retirada de medios",
+      "layer": "hardware",
+      "anchor": "impacto",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-procedencia": {
+      "primaryTags": [
+        "obsolescencia"
+      ],
+      "relatedTags": [
+        "amd",
+        "firmware",
+        "intel",
+        "inventario",
+        "nvidia",
+        "silicio",
+        "supply-chain",
+        "vendor"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Fabricantes, cadena de suministro, PSIRT, obsolescencia y boletines",
+      "layer": "hardware",
+      "anchor": "priorizacion",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    },
+    "hw-resiliencia": {
+      "primaryTags": [
+        "desgaste-medios",
+        "energia",
+        "raid",
+        "refrigeracion",
+        "ups"
+      ],
+      "relatedTags": [
+        "continuidad",
+        "disponibilidad",
+        "redundancia",
+        "sensores"
+      ],
+      "discipline": "analisis_riesgos",
+      "label": "Disponibilidad física: degradación, calor, energía, fallos comunes",
+      "layer": "hardware",
+      "anchor": "continuidad-prueba",
+      "originalFocusTag": null,
+      "originalStudyTags": []
+    }
+  },
+  "connections": [
+    {
+      "from": "integridad-copia",
+      "to": "respaldo-datos",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "esquemas-datos",
+      "to": "hw-particiones",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "fuentes-contraste",
+      "to": "registro-cambios",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "fuentes-contraste",
+      "to": "impacto",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "fuentes-contraste",
+      "to": "hw-buses-red",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "capacidad-sistema",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "metricas-umbral",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "observabilidad-panel",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "hw-memoria-volatil",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "hw-io-datos",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "hw-sensores",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "capacidad-datos",
+      "to": "hw-rendimiento",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-memoria-volatil",
+      "to": "metricas-umbral",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-memoria-persistente",
+      "to": "integridad-copia",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-memoria-persistente",
+      "to": "retencion-registros",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-particiones",
+      "to": "observabilidad-panel",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-integridad-medios",
+      "to": "integridad-copia",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-io-datos",
+      "to": "metricas-umbral",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-retencion",
+      "to": "respaldo-datos",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-retencion",
+      "to": "retencion-registros",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "arranque-configuracion",
+      "to": "hw-arranque",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "arranque-configuracion",
+      "to": "hw-confianza-firmware",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "dependencia-nodo",
+      "to": "hw-placa",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "dependencia-nodo",
+      "to": "hw-aislamiento",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "actualizacion-sistema",
+      "to": "remediacion",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "actualizacion-sistema",
+      "to": "priorizacion",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "actualizacion-sistema",
+      "to": "hw-perifericos",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "actualizacion-sistema",
+      "to": "hw-procedencia",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "control-acceso",
+      "to": "hw-acceso-fisico",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "capacidad-sistema",
+      "to": "metricas-umbral",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "capacidad-sistema",
+      "to": "observabilidad-panel",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "capacidad-sistema",
+      "to": "hw-arquitectura",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "capacidad-sistema",
+      "to": "hw-energia",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "capacidad-sistema",
+      "to": "hw-datos-riesgo",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-arquitectura",
+      "to": "impacto",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-almacenamiento",
+      "to": "redundancia-servicio",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-energia",
+      "to": "impacto",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-perifericos",
+      "to": "remediacion",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "metricas-umbral",
+      "to": "observabilidad-panel",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "alertas-silencios",
+      "to": "hw-disco-salud",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "disponibilidad-servicio",
+      "to": "redundancia-servicio",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "disponibilidad-servicio",
+      "to": "hw-buses-red",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "anomalias-eventos",
+      "to": "hw-integridad-medios",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "anomalias-eventos",
+      "to": "hw-ras-memoria",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-sensores",
+      "to": "metricas-umbral",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-ras-memoria",
+      "to": "integridad-copia",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-disco-salud",
+      "to": "respaldo-datos",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "hw-rendimiento",
+      "to": "metricas-umbral",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-baselines",
+      "to": "retencion-registros",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-baselines",
+      "to": "registro-cambios",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "control-riesgo",
+      "to": "hw-arranque",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "control-riesgo",
+      "to": "hw-confianza-firmware",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "control-riesgo",
+      "to": "hw-acceso-fisico",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "impacto",
+      "to": "registro-cambios",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "dependencia-critica",
+      "to": "dependencia-nodo",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "dependencia-critica",
+      "to": "hw-placa",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "dependencia-critica",
+      "to": "hw-aislamiento",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "continuidad-prueba",
+      "to": "integridad-copia",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "continuidad-prueba",
+      "to": "respaldo-datos",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "continuidad-prueba",
+      "to": "redundancia-servicio",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "continuidad-prueba",
+      "to": "hw-almacenamiento",
+      "kind": "Disciplina complementaria"
+    },
+    {
+      "from": "continuidad-prueba",
+      "to": "disponibilidad-servicio",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "continuidad-prueba",
+      "to": "hw-resiliencia",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "priorizacion",
+      "to": "remediacion",
+      "kind": "Lectura transversal"
+    },
+    {
+      "from": "hw-datos-riesgo",
+      "to": "impacto",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-procedencia",
+      "to": "priorizacion",
+      "kind": "Fundamento asociado"
+    },
+    {
+      "from": "hw-resiliencia",
+      "to": "redundancia-servicio",
+      "kind": "Disciplina complementaria"
+    }
+  ],
+  "tagToBranches": {
+    "datos": {
+      "primary": [],
+      "related": []
+    },
+    "sistemas": {
+      "primary": [],
+      "related": []
+    },
+    "monitorizacion": {
+      "primary": [],
+      "related": []
+    },
+    "riesgos": {
+      "primary": [],
+      "related": []
+    },
+    "cert": {
+      "primary": [],
+      "related": []
+    },
+    "directorio": {
+      "primary": [],
+      "related": [
+        "control-acceso"
+      ]
+    },
+    "alertas": {
+      "primary": [],
+      "related": [
+        "alertas-silencios",
+        "hw-disco-salud"
+      ]
+    },
+    "mantenimiento": {
+      "primary": [],
+      "related": [
+        "hw-baselines"
+      ]
+    },
+    "formacion": {
+      "primary": [],
+      "related": []
+    },
+    "linux": {
+      "primary": [],
+      "related": [
+        "actualizacion-sistema"
+      ]
+    },
+    "silicio": {
+      "primary": [],
+      "related": [
+        "hw-arquitectura",
+        "hw-procedencia"
+      ]
+    },
+    "firmware": {
+      "primary": [
+        "hw-arranque",
+        "hw-confianza-firmware"
+      ],
+      "related": [
+        "actualizacion-sistema",
+        "arranque-configuracion",
+        "dependencia-critica",
+        "dependencia-nodo",
+        "hw-placa",
+        "hw-procedencia"
+      ]
+    },
+    "x86": {
+      "primary": [
+        "hw-arquitectura"
+      ],
+      "related": []
+    },
+    "arm": {
+      "primary": [
+        "hw-arquitectura"
+      ],
+      "related": []
+    },
+    "gpu": {
+      "primary": [
+        "capacidad-sistema",
+        "hw-arquitectura"
+      ],
+      "related": [
+        "hw-memoria-volatil",
+        "hw-rendimiento"
+      ]
+    },
+    "csaf": {
+      "primary": [],
+      "related": []
+    },
+    "rss": {
+      "primary": [],
+      "related": []
+    },
+    "api": {
+      "primary": [],
+      "related": []
+    },
+    "respaldo": {
+      "primary": [
+        "respaldo-datos"
+      ],
+      "related": [
+        "continuidad-prueba",
+        "hw-almacenamiento",
+        "hw-particiones",
+        "hw-retencion",
+        "integridad-copia"
+      ]
+    },
+    "integridad": {
+      "primary": [
+        "impacto",
+        "integridad-copia"
+      ],
+      "related": [
+        "hw-integridad-medios",
+        "hw-memoria-persistente",
+        "respaldo-datos"
+      ]
+    },
+    "continuidad": {
+      "primary": [
+        "continuidad-prueba"
+      ],
+      "related": [
+        "disponibilidad-servicio",
+        "hw-resiliencia",
+        "redundancia-servicio",
+        "respaldo-datos"
+      ]
+    },
+    "configuracion": {
+      "primary": [
+        "arranque-configuracion"
+      ],
+      "related": [
+        "actualizacion-sistema",
+        "registro-cambios"
+      ]
+    },
+    "actualizaciones": {
+      "primary": [
+        "actualizacion-sistema",
+        "remediacion"
+      ],
+      "related": [
+        "registro-cambios"
+      ]
+    },
+    "registros": {
+      "primary": [
+        "registro-cambios",
+        "retencion-registros"
+      ],
+      "related": [
+        "anomalias-eventos",
+        "hw-baselines",
+        "observabilidad-panel",
+        "respaldo-datos"
+      ]
+    },
+    "trazabilidad": {
+      "primary": [
+        "registro-cambios"
+      ],
+      "related": [
+        "fuentes-contraste",
+        "integridad-copia",
+        "retencion-registros"
+      ]
+    },
+    "capacidad": {
+      "primary": [
+        "capacidad-datos",
+        "capacidad-sistema"
+      ],
+      "related": [
+        "hw-energia",
+        "hw-io-datos",
+        "hw-memoria-persistente",
+        "hw-memoria-volatil",
+        "hw-rendimiento",
+        "metricas-umbral"
+      ]
+    },
+    "metricas": {
+      "primary": [
+        "metricas-umbral"
+      ],
+      "related": [
+        "capacidad-datos",
+        "capacidad-sistema",
+        "hw-baselines",
+        "hw-io-datos",
+        "hw-rendimiento",
+        "hw-sensores",
+        "observabilidad-panel"
+      ]
+    },
+    "disponibilidad": {
+      "primary": [
+        "disponibilidad-servicio",
+        "impacto"
+      ],
+      "related": [
+        "alertas-silencios",
+        "continuidad-prueba",
+        "hw-buses-red",
+        "hw-energia",
+        "hw-resiliencia",
+        "redundancia-servicio"
+      ]
+    },
+    "dependencias": {
+      "primary": [
+        "dependencia-critica",
+        "dependencia-nodo"
+      ],
+      "related": []
+    },
+    "acceso": {
+      "primary": [
+        "control-acceso",
+        "control-riesgo"
+      ],
+      "related": [
+        "hw-acceso-fisico",
+        "hw-aislamiento"
+      ]
+    },
+    "autenticacion": {
+      "primary": [
+        "control-acceso",
+        "control-riesgo"
+      ],
+      "related": []
+    },
+    "control": {
+      "primary": [
+        "control-acceso",
+        "control-riesgo"
+      ],
+      "related": [
+        "hw-acceso-fisico",
+        "hw-aislamiento",
+        "hw-arranque",
+        "hw-confianza-firmware"
+      ]
+    },
+    "bases-de-datos": {
+      "primary": [
+        "esquemas-datos"
+      ],
+      "related": [
+        "capacidad-datos"
+      ]
+    },
+    "inventario": {
+      "primary": [],
+      "related": [
+        "dependencia-critica",
+        "dependencia-nodo",
+        "hw-acceso-fisico",
+        "hw-procedencia",
+        "registro-cambios"
+      ]
+    },
+    "criptografia": {
+      "primary": [],
+      "related": []
+    },
+    "red": {
+      "primary": [],
+      "related": [
+        "disponibilidad-servicio",
+        "hw-buses-red"
+      ]
+    },
+    "procedencia": {
+      "primary": [],
+      "related": [
+        "fuentes-contraste"
+      ]
+    },
+    "derechos": {
+      "primary": [],
+      "related": [
+        "fuentes-contraste"
+      ]
+    },
+    "canal": {
+      "primary": [],
+      "related": []
+    },
+    "cobertura": {
+      "primary": [],
+      "related": []
+    },
+    "laguna": {
+      "primary": [],
+      "related": []
+    },
+    "hipotesis": {
+      "primary": [],
+      "related": []
+    },
+    "observado": {
+      "primary": [],
+      "related": []
+    },
+    "vendor": {
+      "primary": [],
+      "related": [
+        "hw-procedencia"
+      ]
+    },
+    "proyecto-libre": {
+      "primary": [],
+      "related": [
+        "dependencia-critica"
+      ]
+    },
+    "hardware": {
+      "primary": [],
+      "related": [
+        "capacidad-sistema",
+        "hw-acceso-fisico"
+      ]
+    },
+    "oracle": {
+      "primary": [],
+      "related": [
+        "esquemas-datos"
+      ]
+    },
+    "mongodb": {
+      "primary": [],
+      "related": [
+        "esquemas-datos"
+      ]
+    },
+    "postgresql": {
+      "primary": [],
+      "related": [
+        "esquemas-datos"
+      ]
+    },
+    "kernel": {
+      "primary": [],
+      "related": [
+        "actualizacion-sistema",
+        "arranque-configuracion",
+        "dependencia-critica"
+      ]
+    },
+    "debian": {
+      "primary": [],
+      "related": []
+    },
+    "redhat": {
+      "primary": [],
+      "related": []
+    },
+    "referencia": {
+      "primary": [],
+      "related": [
+        "fuentes-contraste"
+      ]
+    },
+    "PostQuantum": {
+      "primary": [],
+      "related": [
+        "priorizacion",
+        "remediacion"
+      ]
+    },
+    "HNDL": {
+      "primary": [],
+      "related": [
+        "priorizacion",
+        "remediacion"
+      ]
+    },
+    "confidencialidad": {
+      "primary": [
+        "impacto"
+      ],
+      "related": [
+        "control-riesgo",
+        "hw-datos-riesgo"
+      ]
+    },
+    "criptoagilidad": {
+      "primary": [],
+      "related": [
+        "remediacion"
+      ]
+    },
+    "derechos-digitales": {
+      "primary": [],
+      "related": []
+    },
+    "desarrollo-sostenible": {
+      "primary": [],
+      "related": []
+    },
+    "gobernanza-digital": {
+      "primary": [],
+      "related": []
+    },
+    "ia-responsable": {
+      "primary": [],
+      "related": []
+    },
+    "privacidad": {
+      "primary": [],
+      "related": [
+        "control-riesgo",
+        "hw-acceso-fisico",
+        "hw-datos-riesgo",
+        "hw-retencion",
+        "retencion-registros"
+      ]
+    },
+    "software-libre": {
+      "primary": [],
+      "related": []
+    },
+    "licencias": {
+      "primary": [],
+      "related": [
+        "fuentes-contraste"
+      ]
+    },
+    "infraestructura-publica-digital": {
+      "primary": [],
+      "related": []
+    },
+    "ciencia": {
+      "primary": [],
+      "related": []
+    },
+    "multilingue": {
+      "primary": [],
+      "related": []
+    },
+    "intel": {
+      "primary": [],
+      "related": [
+        "hw-procedencia"
+      ]
+    },
+    "amd": {
+      "primary": [],
+      "related": [
+        "hw-procedencia"
+      ]
+    },
+    "mysql": {
+      "primary": [],
+      "related": [
+        "esquemas-datos"
+      ]
+    },
+    "mariadb": {
+      "primary": [],
+      "related": [
+        "esquemas-datos"
+      ]
+    },
+    "openssl": {
+      "primary": [],
+      "related": [
+        "control-riesgo"
+      ]
+    },
+    "openssh": {
+      "primary": [],
+      "related": [
+        "control-acceso"
+      ]
+    },
+    "nginx": {
+      "primary": [],
+      "related": []
+    },
+    "kubernetes": {
+      "primary": [],
+      "related": [
+        "dependencia-nodo",
+        "redundancia-servicio"
+      ]
+    },
+    "virtualizacion": {
+      "primary": [],
+      "related": [
+        "capacidad-sistema",
+        "dependencia-nodo",
+        "hw-aislamiento",
+        "hw-perifericos",
+        "redundancia-servicio"
+      ]
+    },
+    "contenedores": {
+      "primary": [],
+      "related": [
+        "capacidad-sistema",
+        "dependencia-nodo"
+      ]
+    },
+    "cve": {
+      "primary": [],
+      "related": [
+        "fuentes-contraste",
+        "impacto"
+      ]
+    },
+    "gestion-parches": {
+      "primary": [
+        "actualizacion-sistema",
+        "remediacion"
+      ],
+      "related": []
+    },
+    "denegacion-servicio": {
+      "primary": [],
+      "related": [
+        "disponibilidad-servicio"
+      ]
+    },
+    "certificados": {
+      "primary": [],
+      "related": [
+        "control-acceso",
+        "control-riesgo"
+      ]
+    },
+    "supply-chain": {
+      "primary": [
+        "dependencia-critica"
+      ],
+      "related": [
+        "dependencia-nodo",
+        "hw-confianza-firmware",
+        "hw-procedencia"
+      ]
+    },
+    "identidad": {
+      "primary": [
+        "control-acceso"
+      ],
+      "related": [
+        "control-riesgo"
+      ]
+    },
+    "cert-eu": {
+      "primary": [],
+      "related": []
+    },
+    "cert-fr": {
+      "primary": [],
+      "related": []
+    },
+    "cisa-kev": {
+      "primary": [],
+      "related": [
+        "priorizacion"
+      ]
+    },
+    "conjunto-datos": {
+      "primary": [],
+      "related": []
+    },
+    "eff": {
+      "primary": [],
+      "related": []
+    },
+    "letsencrypt": {
+      "primary": [],
+      "related": []
+    },
+    "nvd": {
+      "primary": [],
+      "related": []
+    },
+    "fedora": {
+      "primary": [],
+      "related": []
+    },
+    "alpine": {
+      "primary": [],
+      "related": []
+    },
+    "openeuler": {
+      "primary": [],
+      "related": []
+    },
+    "altlinux": {
+      "primary": [],
+      "related": []
+    },
+    "bosslinux": {
+      "primary": [],
+      "related": []
+    },
+    "cnnvd": {
+      "primary": [],
+      "related": []
+    },
+    "cert-in": {
+      "primary": [],
+      "related": []
+    },
+    "bdu": {
+      "primary": [],
+      "related": []
+    },
+    "nvidia": {
+      "primary": [],
+      "related": [
+        "hw-procedencia"
+      ]
+    },
+    "edge-ai": {
+      "primary": [],
+      "related": [
+        "capacidad-sistema",
+        "hw-arquitectura",
+        "hw-perifericos"
+      ]
+    },
+    "embedded": {
+      "primary": [
+        "hw-perifericos"
+      ],
+      "related": [
+        "capacidad-sistema",
+        "hw-arquitectura"
+      ]
+    },
+    "esquemas-datos": {
+      "primary": [
+        "esquemas-datos"
+      ],
+      "related": []
+    },
+    "redundancia": {
+      "primary": [
+        "continuidad-prueba",
+        "disponibilidad-servicio",
+        "redundancia-servicio"
+      ],
+      "related": [
+        "hw-almacenamiento",
+        "hw-resiliencia"
+      ]
+    },
+    "arranque": {
+      "primary": [
+        "arranque-configuracion"
+      ],
+      "related": [
+        "hw-arranque"
+      ]
+    },
+    "retencion": {
+      "primary": [
+        "retencion-registros"
+      ],
+      "related": [
+        "capacidad-datos",
+        "hw-baselines",
+        "hw-datos-riesgo",
+        "hw-retencion",
+        "registro-cambios"
+      ]
+    },
+    "observabilidad": {
+      "primary": [
+        "alertas-silencios",
+        "observabilidad-panel"
+      ],
+      "related": [
+        "anomalias-eventos",
+        "metricas-umbral"
+      ]
+    },
+    "anomalias": {
+      "primary": [
+        "alertas-silencios",
+        "anomalias-eventos"
+      ],
+      "related": [
+        "hw-ras-memoria"
+      ]
+    },
+    "evaluacion-impacto": {
+      "primary": [
+        "impacto",
+        "priorizacion"
+      ],
+      "related": []
+    },
+    "dependencia-critica": {
+      "primary": [
+        "dependencia-critica",
+        "dependencia-nodo"
+      ],
+      "related": [
+        "redundancia-servicio"
+      ]
+    },
+    "remediacion": {
+      "primary": [
+        "remediacion"
+      ],
+      "related": []
+    },
+    "priorizacion": {
+      "primary": [
+        "priorizacion"
+      ],
+      "related": []
+    },
+    "cvss": {
+      "primary": [],
+      "related": [
+        "fuentes-contraste",
+        "impacto",
+        "priorizacion"
+      ]
+    },
+    "cwe": {
+      "primary": [],
+      "related": [
+        "anomalias-eventos",
+        "fuentes-contraste",
+        "impacto",
+        "priorizacion"
+      ]
+    },
+    "severidad-critica": {
+      "primary": [],
+      "related": [
+        "impacto",
+        "priorizacion"
+      ]
+    },
+    "severidad-alta": {
+      "primary": [],
+      "related": [
+        "priorizacion"
+      ]
+    },
+    "severidad-media": {
+      "primary": [],
+      "related": []
+    },
+    "severidad-baja": {
+      "primary": [],
+      "related": []
+    },
+    "systemd": {
+      "primary": [],
+      "related": [
+        "arranque-configuracion"
+      ]
+    },
+    "journald": {
+      "primary": [],
+      "related": [
+        "alertas-silencios",
+        "observabilidad-panel",
+        "registro-cambios",
+        "retencion-registros"
+      ]
+    },
+    "rsync": {
+      "primary": [],
+      "related": [
+        "integridad-copia",
+        "respaldo-datos"
+      ]
+    },
+    "grub": {
+      "primary": [
+        "arranque-configuracion"
+      ],
+      "related": [
+        "hw-arranque"
+      ]
+    },
+    "glibc": {
+      "primary": [],
+      "related": [
+        "actualizacion-sistema"
+      ]
+    },
+    "sudo": {
+      "primary": [],
+      "related": [
+        "control-acceso"
+      ]
+    },
+    "fail2ban": {
+      "primary": [],
+      "related": [
+        "alertas-silencios",
+        "anomalias-eventos"
+      ]
+    },
+    "auditd": {
+      "primary": [],
+      "related": [
+        "anomalias-eventos",
+        "registro-cambios",
+        "retencion-registros"
+      ]
+    },
+    "prometheus": {
+      "primary": [
+        "observabilidad-panel"
+      ],
+      "related": [
+        "alertas-silencios",
+        "metricas-umbral"
+      ]
+    },
+    "cron": {
+      "primary": [],
+      "related": []
+    },
+    "selinux": {
+      "primary": [],
+      "related": [
+        "control-acceso",
+        "control-riesgo"
+      ]
+    },
+    "nftables": {
+      "primary": [],
+      "related": [
+        "control-riesgo"
+      ]
+    },
+    "pam": {
+      "primary": [],
+      "related": [
+        "control-acceso"
+      ]
+    },
+    "certbot": {
+      "primary": [],
+      "related": [
+        "remediacion"
+      ]
+    },
+    "wireguard": {
+      "primary": [],
+      "related": [
+        "control-riesgo",
+        "disponibilidad-servicio",
+        "hw-buses-red"
+      ]
+    },
+    "cifrado": {
+      "primary": [
+        "control-riesgo"
+      ],
+      "related": [
+        "hw-datos-riesgo",
+        "integridad-copia"
+      ]
+    },
+    "sistemas-archivos": {
+      "primary": [],
+      "related": [
+        "capacidad-datos",
+        "esquemas-datos",
+        "hw-memoria-persistente",
+        "hw-particiones",
+        "integridad-copia",
+        "respaldo-datos"
+      ]
+    },
+    "paquetes": {
+      "primary": [
+        "actualizacion-sistema"
+      ],
+      "related": [
+        "dependencia-nodo",
+        "remediacion"
+      ]
+    },
+    "archivo-historico": {
+      "primary": [],
+      "related": []
+    },
+    "lectura-critica": {
+      "primary": [
+        "fuentes-contraste"
+      ],
+      "related": []
+    },
+    "evidencia": {
+      "primary": [
+        "fuentes-contraste"
+      ],
+      "related": [
+        "continuidad-prueba",
+        "integridad-copia"
+      ]
+    },
+    "restauracion": {
+      "primary": [
+        "continuidad-prueba",
+        "respaldo-datos"
+      ],
+      "related": [
+        "hw-retencion"
+      ]
+    },
+    "severidad-ninguna": {
+      "primary": [],
+      "related": []
+    },
+    "memoria-volatil": {
+      "primary": [
+        "capacidad-datos",
+        "hw-datos-riesgo",
+        "hw-memoria-volatil"
+      ],
+      "related": [
+        "capacidad-sistema",
+        "hw-placa",
+        "hw-ras-memoria"
+      ]
+    },
+    "memoria-persistente": {
+      "primary": [
+        "capacidad-datos",
+        "hw-datos-riesgo",
+        "hw-memoria-persistente"
+      ],
+      "related": [
+        "hw-almacenamiento",
+        "hw-retencion"
+      ]
+    },
+    "vram": {
+      "primary": [
+        "capacidad-datos",
+        "hw-memoria-volatil",
+        "hw-rendimiento"
+      ],
+      "related": [
+        "hw-arquitectura"
+      ]
+    },
+    "swap": {
+      "primary": [
+        "capacidad-datos",
+        "hw-memoria-volatil"
+      ],
+      "related": []
+    },
+    "particiones": {
+      "primary": [
+        "esquemas-datos",
+        "hw-particiones"
+      ],
+      "related": []
+    },
+    "volumenes": {
+      "primary": [
+        "esquemas-datos",
+        "hw-particiones"
+      ],
+      "related": []
+    },
+    "ecc": {
+      "primary": [
+        "hw-integridad-medios",
+        "hw-placa",
+        "hw-ras-memoria",
+        "integridad-copia"
+      ],
+      "related": [
+        "hw-memoria-volatil"
+      ]
+    },
+    "checksum": {
+      "primary": [
+        "hw-integridad-medios",
+        "integridad-copia"
+      ],
+      "related": []
+    },
+    "io-almacenamiento": {
+      "primary": [
+        "capacidad-datos",
+        "hw-io-datos",
+        "hw-rendimiento"
+      ],
+      "related": [
+        "hw-perifericos"
+      ]
+    },
+    "sanitizacion-medios": {
+      "primary": [
+        "hw-datos-riesgo",
+        "hw-retencion"
+      ],
+      "related": []
+    },
+    "cpu": {
+      "primary": [
+        "capacidad-sistema",
+        "hw-arquitectura"
+      ],
+      "related": [
+        "hw-placa",
+        "hw-rendimiento"
+      ]
+    },
+    "soc": {
+      "primary": [
+        "hw-arquitectura"
+      ],
+      "related": [
+        "hw-placa"
+      ]
+    },
+    "risc-v": {
+      "primary": [
+        "hw-arquitectura"
+      ],
+      "related": []
+    },
+    "npu": {
+      "primary": [
+        "capacidad-sistema",
+        "hw-arquitectura"
+      ],
+      "related": []
+    },
+    "numa": {
+      "primary": [
+        "hw-placa"
+      ],
+      "related": []
+    },
+    "chipset": {
+      "primary": [
+        "hw-placa"
+      ],
+      "related": []
+    },
+    "uefi": {
+      "primary": [
+        "arranque-configuracion",
+        "hw-arranque",
+        "hw-confianza-firmware"
+      ],
+      "related": []
+    },
+    "microcodigo": {
+      "primary": [
+        "actualizacion-sistema",
+        "hw-arranque",
+        "hw-confianza-firmware"
+      ],
+      "related": [
+        "arranque-configuracion"
+      ]
+    },
+    "tpm": {
+      "primary": [
+        "hw-arranque",
+        "hw-confianza-firmware"
+      ],
+      "related": [
+        "arranque-configuracion"
+      ]
+    },
+    "acpi": {
+      "primary": [
+        "arranque-configuracion",
+        "hw-arranque"
+      ],
+      "related": []
+    },
+    "nvme": {
+      "primary": [
+        "hw-almacenamiento",
+        "hw-disco-salud",
+        "hw-io-datos",
+        "hw-memoria-persistente"
+      ],
+      "related": [
+        "hw-particiones"
+      ]
+    },
+    "sata-sas": {
+      "primary": [
+        "hw-almacenamiento",
+        "hw-io-datos",
+        "hw-memoria-persistente"
+      ],
+      "related": [
+        "hw-particiones"
+      ]
+    },
+    "raid": {
+      "primary": [
+        "hw-almacenamiento",
+        "hw-resiliencia",
+        "redundancia-servicio"
+      ],
+      "related": [
+        "hw-io-datos"
+      ]
+    },
+    "energia": {
+      "primary": [
+        "hw-energia",
+        "hw-resiliencia",
+        "hw-sensores"
+      ],
+      "related": [
+        "capacidad-sistema",
+        "hw-rendimiento"
+      ]
+    },
+    "refrigeracion": {
+      "primary": [
+        "hw-energia",
+        "hw-resiliencia",
+        "hw-sensores"
+      ],
+      "related": [
+        "hw-baselines",
+        "hw-disco-salud"
+      ]
+    },
+    "pcie": {
+      "primary": [
+        "hw-buses-red",
+        "hw-io-datos",
+        "hw-perifericos"
+      ],
+      "related": [
+        "hw-aislamiento"
+      ]
+    },
+    "usb": {
+      "primary": [
+        "hw-aislamiento",
+        "hw-perifericos"
+      ],
+      "related": []
+    },
+    "nic": {
+      "primary": [
+        "hw-buses-red",
+        "hw-perifericos"
+      ],
+      "related": [
+        "disponibilidad-servicio"
+      ]
+    },
+    "sensores": {
+      "primary": [
+        "hw-sensores",
+        "metricas-umbral"
+      ],
+      "related": [
+        "anomalias-eventos",
+        "hw-disco-salud",
+        "hw-energia",
+        "hw-resiliencia",
+        "observabilidad-panel"
+      ]
+    },
+    "ras": {
+      "primary": [
+        "anomalias-eventos",
+        "hw-ras-memoria"
+      ],
+      "related": [
+        "hw-integridad-medios"
+      ]
+    },
+    "edac": {
+      "primary": [
+        "anomalias-eventos",
+        "hw-integridad-medios",
+        "hw-ras-memoria"
+      ],
+      "related": []
+    },
+    "smart-disco": {
+      "primary": [
+        "hw-disco-salud",
+        "hw-integridad-medios"
+      ],
+      "related": [
+        "alertas-silencios"
+      ]
+    },
+    "desgaste-medios": {
+      "primary": [
+        "hw-disco-salud",
+        "hw-resiliencia",
+        "hw-retencion"
+      ],
+      "related": [
+        "hw-almacenamiento",
+        "hw-integridad-medios"
+      ]
+    },
+    "throttling": {
+      "primary": [
+        "hw-rendimiento"
+      ],
+      "related": []
+    },
+    "aer-pcie": {
+      "primary": [
+        "hw-buses-red"
+      ],
+      "related": []
+    },
+    "bmc": {
+      "primary": [
+        "hw-aislamiento",
+        "hw-baselines"
+      ],
+      "related": [
+        "hw-sensores"
+      ]
+    },
+    "iommu": {
+      "primary": [
+        "hw-aislamiento"
+      ],
+      "related": []
+    },
+    "acceso-fisico": {
+      "primary": [
+        "hw-acceso-fisico"
+      ],
+      "related": []
+    },
+    "obsolescencia": {
+      "primary": [
+        "hw-procedencia"
+      ],
+      "related": []
+    },
+    "ups": {
+      "primary": [
+        "hw-baselines",
+        "hw-energia",
+        "hw-resiliencia"
+      ],
+      "related": [
+        "hw-sensores",
+        "redundancia-servicio"
+      ]
+    }
+  },
+  "policy": {
+    "allExistingTagsPreserved": true,
+    "entityIdentity": "Same tag may denote publisher, product or mere mention. Role must be stored separately; vendor tag alone cannot establish affected product.",
+    "newTagsActive": false,
+    "primary": "Semantically precise route; requires record-level supporting evidence for a direct candidate. Not gameplay evidence.",
+    "related": "Contextual navigation, never promoted merely by number of tags.",
+    "facet": "Metadata, identity, rights, source or severity may filter but cannot alone create a direct learning branch.",
+    "candidate": "New labels require editorial approval and source-specific rules before classification.",
+    "crossLinks": "Map connection is a suggestion of complementary study, never an assertion of factual causality."
+  }
+}

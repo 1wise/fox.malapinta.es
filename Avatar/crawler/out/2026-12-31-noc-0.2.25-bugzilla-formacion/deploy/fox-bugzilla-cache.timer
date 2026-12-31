@@ -1,0 +1,8 @@
+[Unit]
+Description=FOX Bugzilla documental bajo demanda, sin consultas duplicadas
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=11min
+Unit=fox-bugzilla-cache.service
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,429 @@
+{
+  "schema": "fox.taxonomy.proposals.v1",
+  "status": "proposal-not-active",
+  "baseline": {
+    "version": "1.3",
+    "labels": 140
+  },
+  "disciplineIds": [
+    "datos",
+    "sistemas",
+    "monitorizacion",
+    "riesgos"
+  ],
+  "proposals": [
+    {
+      "id": "bugzilla",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "Identificador Red Hat namespaced de Bodhi o ticket público cotejado"
+    },
+    {
+      "id": "referencias-cruzadas",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "Dos clases de identificadores explícitos distintos; marcar co-cita si no relación causal"
+    },
+    {
+      "id": "correccion-disponible",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "Versión fija y CVE explícitos en registro del editor"
+    },
+    {
+      "id": "cvss-v2",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "CVSS 2.0 publicado"
+    },
+    {
+      "id": "cvss-v3",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "CVSS 3.0/3.1 publicado; mantener versión exacta como subfaceta"
+    },
+    {
+      "id": "cvss-v4",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "CVSS 4.0 publicado"
+    },
+    {
+      "id": "kev-confirmado",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "Coincidencia de CVE exacto con CISA KEV"
+    },
+    {
+      "id": "estado-rechazado",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "vulnStatus NVD Rejected explícito"
+    },
+    {
+      "id": "estado-en-analisis",
+      "priority": 1,
+      "mode": "structured",
+      "evidence": "vulnStatus NVD Undergoing Analysis explícito"
+    },
+    {
+      "id": "interoperabilidad",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "datos",
+      "label": "Interoperabilidad",
+      "aliases": [
+        "interoperability",
+        "interopérabilité",
+        "interoperabilitat"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "portabilidad",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "datos",
+      "label": "Portabilidad",
+      "aliases": [
+        "portability",
+        "portabilité",
+        "portabilitat"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "gestion-cambios",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "datos",
+      "label": "Gestión de cambios",
+      "aliases": [
+        "change management",
+        "gestion des changements",
+        "gestió de canvis"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "soberania-datos",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "datos",
+      "label": "Soberanía de datos",
+      "aliases": [
+        "data sovereignty",
+        "souveraineté des données",
+        "sobirania de dades"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "accesibilidad-digital",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "datos",
+      "label": "Accesibilidad digital",
+      "aliases": [
+        "digital accessibility",
+        "accessibilité numérique",
+        "accessibilitat digital"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "automatizacion",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "sistemas",
+      "label": "Automatización",
+      "aliases": [
+        "automation",
+        "automatisation",
+        "automatització"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "identidades-maquina",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "sistemas",
+      "label": "Identidades de máquina",
+      "aliases": [
+        "machine identity",
+        "workload identity",
+        "identité machine",
+        "identitat de màquina"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "aislamiento",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "sistemas",
+      "label": "Aislamiento técnico",
+      "aliases": [
+        "sandbox isolation",
+        "process isolation",
+        "isolation des processus",
+        "aïllament de processos"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "endurecimiento",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "sistemas",
+      "label": "Endurecimiento",
+      "aliases": [
+        "system hardening",
+        "security baseline",
+        "durcissement système",
+        "enduriment del sistema"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "gestion-secretos",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "sistemas",
+      "label": "Gestión de secretos",
+      "aliases": [
+        "secrets management",
+        "gestion des secrets",
+        "gestió de secrets"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "seguridad-memoria",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "sistemas",
+      "label": "Seguridad de memoria",
+      "aliases": [
+        "memory safety",
+        "sécurité mémoire",
+        "seguretat de memòria"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "telemetria",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "monitorizacion",
+      "label": "Telemetría",
+      "aliases": [
+        "telemetry",
+        "télémétrie",
+        "telemetria"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "respuesta-incidentes",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "monitorizacion",
+      "label": "Respuesta a incidentes",
+      "aliases": [
+        "incident response",
+        "réponse aux incidents",
+        "resposta a incidents"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "forense",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "monitorizacion",
+      "label": "Análisis forense digital",
+      "aliases": [
+        "digital forensics",
+        "criminalistique numérique",
+        "forense digital"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "seguridad-ia",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "riesgos",
+      "label": "Seguridad de IA",
+      "aliases": [
+        "AI security",
+        "sécurité de l’IA",
+        "seguretat de la IA"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "migracion-pqc",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "riesgos",
+      "label": "Migración postcuántica",
+      "aliases": [
+        "post-quantum migration",
+        "PQC migration",
+        "migration post-quantique",
+        "migració postquàntica"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "inventario-criptografico",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "riesgos",
+      "label": "Inventario criptográfico",
+      "aliases": [
+        "cryptographic inventory",
+        "inventaire cryptographique",
+        "inventari criptogràfic"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "ml-kem",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "riesgos",
+      "label": "ML-KEM",
+      "aliases": [
+        "ML-KEM",
+        "module lattice key encapsulation mechanism"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "ml-dsa",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "riesgos",
+      "label": "ML-DSA",
+      "aliases": [
+        "ML-DSA",
+        "module lattice digital signature algorithm"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "slh-dsa",
+      "priority": 2,
+      "mode": "lexical-topic-candidate",
+      "discipline": "riesgos",
+      "label": "SLH-DSA",
+      "aliases": [
+        "SLH-DSA",
+        "stateless hash based digital signature algorithm"
+      ],
+      "evidence": "Coincidencia de frases completas en campo identificado; no evidencia de incidente ni estado"
+    },
+    {
+      "id": "epss",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Valor numérico y fecha de EPSS oficial"
+    },
+    {
+      "id": "vex",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Documento VEX estructurado de proveedor autorizado"
+    },
+    {
+      "id": "cpe",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "CPE validado como identificador en registro fuente"
+    },
+    {
+      "id": "purl",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Package URL validado en metadatos"
+    },
+    {
+      "id": "cna",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "CNA identificado explícitamente"
+    },
+    {
+      "id": "psirt",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Canal PSIRT verificado como tal"
+    },
+    {
+      "id": "ciclo-vida-soporte",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Calendario/estado oficial"
+    },
+    {
+      "id": "fin-soporte",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "EOL fecha/estado explícito de producto"
+    },
+    {
+      "id": "derechos-adaptacion",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Derecho explícito aplicable a registro, no mera disponibilidad pública"
+    },
+    {
+      "id": "derechos-redistribucion",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Derecho explícito aplicable a registro"
+    },
+    {
+      "id": "exposicion-documentada",
+      "priority": 3,
+      "mode": "pending-evidence",
+      "evidence": "Producto y rango de versiones publicado; no exposición local"
+    }
+  ],
+  "aliasesExisting": [
+    {
+      "id": "PostQuantum",
+      "aliases": [
+        "PQC",
+        "post quantum",
+        "postcuántico",
+        "post-quantique",
+        "postquàntic"
+      ]
+    },
+    {
+      "id": "inventario",
+      "aliases": [
+        "SBOM",
+        "software bill of materials"
+      ],
+      "related": "supply-chain"
+    }
+  ],
+  "aggregatesSeparate": [
+    "tendencia-creciente",
+    "reincidencia",
+    "concentracion-fabricante"
+  ],
+  "gates": [
+    "verify source and per-record rights",
+    "compare sample and false positives before activation",
+    "retain 140 existing identifiers",
+    "reindex progressively on /srv",
+    "no corpus counts summed as incidents"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "source": "nvd",
+  "shard": "2002-000001",
+  "recordsProcessed": 6771,
+  "lastRecordId": null,
+  "status": "complete_for_shard",
+  "proposalsFile": "out-nvd-2002-000001/proposals-nvd-2002-000001.jsonl"
+}

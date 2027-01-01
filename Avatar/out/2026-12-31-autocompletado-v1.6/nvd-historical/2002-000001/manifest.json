@@ -1,0 +1,12 @@
+{
+  "schema": "fox.avatar.editorial-batch.v1",
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "taxonomy": "1.6.0",
+  "taxonomyConfigurationSha256": "c2313f1236d7c299020f43d2b322791255058ae3a0264806e4667a4ea20f2995",
+  "source": "nvd",
+  "shard": "2002-000001",
+  "recordsProcessed": 6771,
+  "status": "processed_pending_review",
+  "generatedAt": "2027-01-01T19:12:45.123456Z",
+  "notes": "Mechanical extraction only. Explicit taxonomy application. No invention. Derived recordId for schema compliance from id|rowSha256."
+}

@@ -7,6 +7,6 @@
   "shard": "2002-000001",
   "recordsProcessed": 6771,
   "status": "processed_pending_review",
-  "generatedAt": "2027-01-01T19:12:45.123456Z",
-  "notes": "Mechanical extraction only. Explicit taxonomy application. No invention. Derived recordId for schema compliance from id|rowSha256."
+  "generatedAt": "2027-01-01T19:30:00Z",
+  "notes": "Mechanical extraction. Tags + 48 branches associations in complementary JSONL. Full CVSS conserved. Discipline not forced. Derived recordId = SHA256(id|rowSha256)."
 }

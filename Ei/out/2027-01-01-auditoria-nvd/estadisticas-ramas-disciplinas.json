@@ -1,0 +1,402 @@
+{
+  "schema": "fox.ei.nvd-stats.v1",
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "source": "nvd",
+  "shard": "2002/000001",
+  "totalRecords": 6771,
+  "proposalsEmitted": 56,
+  "pendingUnclassifiable": 6715,
+  "byEditorialDiscipline": {
+    "data": 31,
+    "systems": 23,
+    "monitor": 1,
+    "penetration": 1,
+    "pending_unclassifiable": 6715
+  },
+  "byBranch": [
+    {
+      "branchId": "esquemas-datos",
+      "direct": 22,
+      "requiresReview": 34,
+      "total": 56,
+      "layer": "fundamentos",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-arranque",
+      "direct": 21,
+      "requiresReview": 1,
+      "total": 22,
+      "layer": "hardware",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-confianza-firmware",
+      "direct": 21,
+      "requiresReview": 1,
+      "total": 22,
+      "layer": "hardware",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "respaldo-datos",
+      "direct": 9,
+      "requiresReview": 4,
+      "total": 13,
+      "layer": "fundamentos",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "actualizacion-sistema",
+      "direct": 2,
+      "requiresReview": 470,
+      "total": 472,
+      "layer": "fundamentos",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-aislamiento",
+      "direct": 1,
+      "requiresReview": 37,
+      "total": 38,
+      "layer": "hardware",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "hw-perifericos",
+      "direct": 1,
+      "requiresReview": 0,
+      "total": 1,
+      "layer": "hardware",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "observabilidad-panel",
+      "direct": 1,
+      "requiresReview": 0,
+      "total": 1,
+      "layer": "fundamentos",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "dependencia-critica",
+      "direct": 0,
+      "requiresReview": 117,
+      "total": 117,
+      "layer": "fundamentos",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "arranque-configuracion",
+      "direct": 0,
+      "requiresReview": 110,
+      "total": 110,
+      "layer": "fundamentos",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "disponibilidad-servicio",
+      "direct": 0,
+      "requiresReview": 108,
+      "total": 108,
+      "layer": "fundamentos",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "hw-buses-red",
+      "direct": 0,
+      "requiresReview": 99,
+      "total": 99,
+      "layer": "hardware",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "capacidad-datos",
+      "direct": 0,
+      "requiresReview": 57,
+      "total": 57,
+      "layer": "fundamentos",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-acceso-fisico",
+      "direct": 0,
+      "requiresReview": 57,
+      "total": 57,
+      "layer": "hardware",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "control-riesgo",
+      "direct": 0,
+      "requiresReview": 53,
+      "total": 53,
+      "layer": "fundamentos",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "control-acceso",
+      "direct": 0,
+      "requiresReview": 37,
+      "total": 37,
+      "layer": "fundamentos",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-procedencia",
+      "direct": 0,
+      "requiresReview": 34,
+      "total": 34,
+      "layer": "hardware",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "dependencia-nodo",
+      "direct": 0,
+      "requiresReview": 30,
+      "total": 30,
+      "layer": "fundamentos",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-placa",
+      "direct": 0,
+      "requiresReview": 21,
+      "total": 21,
+      "layer": "hardware",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-retencion",
+      "direct": 0,
+      "requiresReview": 19,
+      "total": 19,
+      "layer": "hardware",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "capacidad-sistema",
+      "direct": 0,
+      "requiresReview": 14,
+      "total": 14,
+      "layer": "fundamentos",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "continuidad-prueba",
+      "direct": 0,
+      "requiresReview": 13,
+      "total": 13,
+      "layer": "fundamentos",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "hw-arquitectura",
+      "direct": 0,
+      "requiresReview": 13,
+      "total": 13,
+      "layer": "hardware",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-particiones",
+      "direct": 0,
+      "requiresReview": 13,
+      "total": 13,
+      "layer": "hardware",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "integridad-copia",
+      "direct": 0,
+      "requiresReview": 13,
+      "total": 13,
+      "layer": "fundamentos",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-almacenamiento",
+      "direct": 0,
+      "requiresReview": 12,
+      "total": 12,
+      "layer": "hardware",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-resiliencia",
+      "direct": 0,
+      "requiresReview": 10,
+      "total": 10,
+      "layer": "hardware",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "redundancia-servicio",
+      "direct": 0,
+      "requiresReview": 10,
+      "total": 10,
+      "layer": "fundamentos",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-datos-riesgo",
+      "direct": 0,
+      "requiresReview": 7,
+      "total": 7,
+      "layer": "hardware",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "retencion-registros",
+      "direct": 0,
+      "requiresReview": 7,
+      "total": 7,
+      "layer": "fundamentos",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "hw-baselines",
+      "direct": 0,
+      "requiresReview": 3,
+      "total": 3,
+      "layer": "hardware",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "alertas-silencios",
+      "direct": 0,
+      "requiresReview": 2,
+      "total": 2,
+      "layer": "fundamentos",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "remediacion",
+      "direct": 0,
+      "requiresReview": 2,
+      "total": 2,
+      "layer": "fundamentos",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "hw-energia",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "hardware",
+      "discipline": "sistemas"
+    },
+    {
+      "branchId": "hw-io-datos",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "hardware",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-memoria-persistente",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "hardware",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-rendimiento",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "hardware",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "hw-sensores",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "hardware",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "impacto",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "fundamentos",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "metricas-umbral",
+      "direct": 0,
+      "requiresReview": 1,
+      "total": 1,
+      "layer": "fundamentos",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "anomalias-eventos",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "fundamentos",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "fuentes-contraste",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "fundamentos",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-disco-salud",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "hardware",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "hw-integridad-medios",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "hardware",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-memoria-volatil",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "hardware",
+      "discipline": "datos"
+    },
+    {
+      "branchId": "hw-ras-memoria",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "hardware",
+      "discipline": "monitorizacion"
+    },
+    {
+      "branchId": "priorizacion",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "fundamentos",
+      "discipline": "analisis_riesgos"
+    },
+    {
+      "branchId": "registro-cambios",
+      "direct": 0,
+      "requiresReview": 0,
+      "total": 0,
+      "layer": "fundamentos",
+      "discipline": "datos"
+    }
+  ]
+}

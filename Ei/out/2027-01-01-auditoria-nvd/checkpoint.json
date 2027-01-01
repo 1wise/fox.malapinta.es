@@ -1,0 +1,15 @@
+{
+  "schema": "fox.ei.checkpoint.v1",
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "source": "nvd",
+  "shard": "2002/000001",
+  "inputFile": "feeds/fox-archivo/current/records/nvd/2002/000001.jsonl",
+  "inputSha256": "6be5ddc044b1d6dee4276b70dc8c0d69afc1998b80c0d0d1ab74709c5049de56",
+  "derivationManifestSha256": "42f3389f1c6b93fddc2969b09368ecb045374107faa97d508cc4811af6f499aa",
+  "recordsProcessed": 6771,
+  "proposalsEmitted": 56,
+  "pendingUnclassifiable": 6715,
+  "lastOriginalId": "CVE-2002-2446",
+  "lastRecordId": "7932366777c263daab044688cce312b5bbba12bf6ad66b6d223c9ee35ed37ef8",
+  "status": "verified_local_pending_publish"
+}

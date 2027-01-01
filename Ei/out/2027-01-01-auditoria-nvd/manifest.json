@@ -1,0 +1,56 @@
+{
+  "schema": "fox.ei.nvd-audit-batch.v1",
+  "status": "pending_human_review",
+  "countsAsGameplayEvidence": false,
+  "publicationState": {
+    "localGenerationVerified": true,
+    "publishedToGitHubFromSandbox": false,
+    "targetBranch": "propuestas/ei/4faa9fe030c6d92729d692ab149356c6245863a9",
+    "targetDirectory": "Ei/out/2027-01-01-auditoria-nvd/"
+  },
+  "generatedAt": "2027-01-01T20:50:00Z",
+  "pins": {
+    "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+    "inputShardPath": "feeds/fox-archivo/current/records/nvd/2002/000001.jsonl",
+    "inputShardSha256": "6be5ddc044b1d6dee4276b70dc8c0d69afc1998b80c0d0d1ab74709c5049de56",
+    "contractCommit": "d82aa695783cdb81fcb157e82bd316b5d5de483f",
+    "contractPath": "Avatar/crawler/out/2026-12-31-noc-0.2.29-hardware",
+    "derivationManifestSha256": "42f3389f1c6b93fddc2969b09368ecb045374107faa97d508cc4811af6f499aa",
+    "derivationFilesSha256": {
+      "data/fox-mechanical-map-v1.6.json": "7d7310d5a6a7f0fc87fde1da918d7a5ba3d7f55b289ee6900a8c4aa7fa6cd95d",
+      "data/tag-rules.json": "4811fbdceaf8861b62a7a5f5090c5bad640f17463aad34d92a4bd81b228204c9",
+      "data/rag-tags-v1.3.json": "45fe7eef1af5796a8921c7795a0e247aa40fc4c98528855954ab30c10ddd7b9f",
+      "mechanical/mechanical-intelligence.ts": "abe203bfd6b3a39b5223365a11b43455092b5e5aff07c0fd2c1b373d05434432"
+    },
+    "mapSha256": "dcfc224b00f3cdf61ca26dad920467b21f12e44e50e74f1e3d22859ab64ead35",
+    "taxonomyVersion": "1.6.0",
+    "taxonomyConfigurationSha256": "c2313f1236d7c299020f43d2b322791255058ae3a0264806e4667a4ea20f2995"
+  },
+  "identityPolicy": {
+    "originalIdPreserved": true,
+    "rowSha256Preserved": true,
+    "provisionalRecordIdFormula": "sha256(originalId|rowSha256)",
+    "collisionsDetected": 0
+  },
+  "determinismCheck": {
+    "runsExecuted": 2,
+    "identicalByteForByte": true,
+    "proposalsGlobalSha256": "47f7af0e269ac3230cd2c977c98780d4714a8e60b8259e368527ee233b774b7d",
+    "associationsGlobalSha256": "6d605115dd76ddd86a91e5707b8b1d7aa161750df43901d60227b4f3e20c190e",
+    "pendingGlobalSha256": "e7084f1a45b948be47332184286475baf1c4abcc76c74b9e6fa793c1582d5641"
+  },
+  "counts": {
+    "totalRecords": 6771,
+    "proposalsEmitted": 56,
+    "pendingUnclassifiable": 6715,
+    "associationsEmitted": 6771,
+    "byEditorialDiscipline": {
+      "data": 31,
+      "systems": 23,
+      "monitor": 1,
+      "penetration": 1,
+      "pending_unclassifiable": 6715
+    }
+  },
+  "partsIndexFile": "PARTS.json"
+}

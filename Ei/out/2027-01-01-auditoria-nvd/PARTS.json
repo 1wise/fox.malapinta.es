@@ -1,0 +1,184 @@
+{
+  "schema": "fox.ei.parts-index.v1",
+  "inputCommit": "4faa9fe030c6d92729d692ab149356c6245863a9",
+  "source": "nvd",
+  "shard": "2002/000001",
+  "concatenationRule": "Concatenate parts in ascending numeric order (part-001, part-002, ...) to reproduce globalSha256.",
+  "streams": {
+    "proposals": {
+      "directory": "parts/proposals",
+      "totalLines": 56,
+      "globalSha256": "47f7af0e269ac3230cd2c977c98780d4714a8e60b8259e368527ee233b774b7d",
+      "parts": [
+        {
+          "file": "proposals-nvd-2002-000001.part-001.jsonl",
+          "lines": 56,
+          "bytes": 57164,
+          "sha256": "47f7af0e269ac3230cd2c977c98780d4714a8e60b8259e368527ee233b774b7d",
+          "order": 1
+        }
+      ]
+    },
+    "associations": {
+      "directory": "parts/associations",
+      "totalLines": 6771,
+      "globalSha256": "6d605115dd76ddd86a91e5707b8b1d7aa161750df43901d60227b4f3e20c190e",
+      "parts": [
+        {
+          "file": "associations-nvd-2002-000001.part-001.jsonl",
+          "lines": 500,
+          "bytes": 1268357,
+          "sha256": "076954ffbf996b8dcd23fc3a236d9a06a137cdb6599cd008189f2bc8e216fd28",
+          "order": 1
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-002.jsonl",
+          "lines": 500,
+          "bytes": 1243323,
+          "sha256": "0c718b36b55718492c6dbcea1ddad182490435adaecfb5b468d55eaa9028d68f",
+          "order": 2
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-003.jsonl",
+          "lines": 500,
+          "bytes": 1252409,
+          "sha256": "65a1cba64ed731ea544e48220c011602bbf835f0c9b1117bfabc467382b00ee1",
+          "order": 3
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-004.jsonl",
+          "lines": 500,
+          "bytes": 1267161,
+          "sha256": "676cf5ee6735d02b1c23b1755c004f19d6255b305babf086afcf8fedfe3b6c3d",
+          "order": 4
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-005.jsonl",
+          "lines": 500,
+          "bytes": 1269816,
+          "sha256": "6b1be6e63972d0c7ce3893dbee71639f483d5b27e005f8157a5c39ba91be3235",
+          "order": 5
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-006.jsonl",
+          "lines": 500,
+          "bytes": 1274455,
+          "sha256": "9d1a87c9ac18ffa93c0c2194153c1456d787f35f360d9436f0aaef435fffb888",
+          "order": 6
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-007.jsonl",
+          "lines": 500,
+          "bytes": 1247935,
+          "sha256": "64a16b6ad8acbb9a2af23a0ab99866927f60a98ecec5c07e9299270ea36c2875",
+          "order": 7
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-008.jsonl",
+          "lines": 500,
+          "bytes": 1276845,
+          "sha256": "fb87c969c8ee3b2b8fb7666dc63d6cbe7715f631ed200211a5e7c88ca217353d",
+          "order": 8
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-009.jsonl",
+          "lines": 500,
+          "bytes": 1280333,
+          "sha256": "c9b3c3fae0c72f53deb95b6a3d0fec6ae1a9942aadf8c402fad7db22a80d5752",
+          "order": 9
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-010.jsonl",
+          "lines": 500,
+          "bytes": 1237588,
+          "sha256": "4476b5c63e27193b3796f344d1976f241e8b3ff524c0eccbf47f67da1fb20a8a",
+          "order": 10
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-011.jsonl",
+          "lines": 500,
+          "bytes": 1263864,
+          "sha256": "b5eb9722ac35d5ed5fcf6d4fda7707c86d7aa492de5200fa0b435d15677c9d82",
+          "order": 11
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-012.jsonl",
+          "lines": 500,
+          "bytes": 1255061,
+          "sha256": "2e8dd7e60282b2d6a3792f4e474d179d38b1b3574fa56335392b9f5280f78487",
+          "order": 12
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-013.jsonl",
+          "lines": 500,
+          "bytes": 1252660,
+          "sha256": "afd18897dbbafd185d715fc76bc6b31880c0d291e74ec69ae6418c545fe1a740",
+          "order": 13
+        },
+        {
+          "file": "associations-nvd-2002-000001.part-014.jsonl",
+          "lines": 271,
+          "bytes": 683169,
+          "sha256": "7cb827de3067934ed94e0aa7f62f9d780659244e4332e1ef5ce18295ccf81138",
+          "order": 14
+        }
+      ]
+    },
+    "pending": {
+      "directory": "parts/pending",
+      "totalLines": 6715,
+      "globalSha256": "e7084f1a45b948be47332184286475baf1c4abcc76c74b9e6fa793c1582d5641",
+      "parts": [
+        {
+          "file": "pending-nvd-2002-000001.part-001.jsonl",
+          "lines": 1000,
+          "bytes": 891764,
+          "sha256": "8c107c3cf94f4d3fad4fb68c9589ecf614c27c6afeb2786e23f071fc528d327d",
+          "order": 1
+        },
+        {
+          "file": "pending-nvd-2002-000001.part-002.jsonl",
+          "lines": 1000,
+          "bytes": 889261,
+          "sha256": "2cc269c1fecff688b7ea3a686770b3b0fc8a2dd9118905f6d28d9b8e3806e85f",
+          "order": 2
+        },
+        {
+          "file": "pending-nvd-2002-000001.part-003.jsonl",
+          "lines": 1000,
+          "bytes": 896321,
+          "sha256": "67591e09d886e9f9a777d9c32c6ec61e5def52660bae6cc9f5638008cba41277",
+          "order": 3
+        },
+        {
+          "file": "pending-nvd-2002-000001.part-004.jsonl",
+          "lines": 1000,
+          "bytes": 891286,
+          "sha256": "8debc3715bb20f2aca6af77e255ce155231e408df0f15d7b35361e0c521997c0",
+          "order": 4
+        },
+        {
+          "file": "pending-nvd-2002-000001.part-005.jsonl",
+          "lines": 1000,
+          "bytes": 895070,
+          "sha256": "a41491815bb864eb5c9f67b978fa93e4883614f2363021d0c3883d2981422605",
+          "order": 5
+        },
+        {
+          "file": "pending-nvd-2002-000001.part-006.jsonl",
+          "lines": 1000,
+          "bytes": 892856,
+          "sha256": "5032cf459a94c279d5808088bd93e3f825e9c1b66ad8f7f028f5c59607306d4f",
+          "order": 6
+        },
+        {
+          "file": "pending-nvd-2002-000001.part-007.jsonl",
+          "lines": 715,
+          "bytes": 637162,
+          "sha256": "0ff8a9fbd36d7b75eaa725c997522127f5e000ec31c7cca2ce782bb70e49d64f",
+          "order": 7
+        }
+      ]
+    }
+  }
+}
